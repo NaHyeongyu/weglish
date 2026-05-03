@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">One Day One Word</string>
+    <string name="word_widget_name">One Day One Word</string>
+    <string name="word_widget_description">Shows the daily English word.</string>
+</resources>
