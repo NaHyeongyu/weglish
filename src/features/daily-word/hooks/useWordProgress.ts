@@ -66,10 +66,10 @@ export function useWordProgress() {
     [updateProgress],
   );
 
-  const markAgain = useCallback(
+  const moveToPending = useCallback(
     (wordId: string) => {
       updateProgress(currentProgress =>
-        setWordStatus(currentProgress, wordId, 'again'),
+        setWordStatus(currentProgress, wordId, 'pending'),
       );
     },
     [updateProgress],
@@ -85,10 +85,10 @@ export function useWordProgress() {
 
   return {
     achievedWords: wordLists?.achievedWords ?? [],
-    againWords: wordLists?.againWords ?? [],
+    inProgressWords: wordLists?.againWords ?? [],
     isLoading,
     markAchieved,
-    markAgain,
+    moveToPending,
     pendingCount: wordLists?.pendingCount ?? 0,
     todayStatus,
     todayWord,

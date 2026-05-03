@@ -8,8 +8,8 @@ Use `scripts/generate_word_bank.py` to export only the compact fields needed by 
 
 Each word has one derived local state:
 
-- `pending`: waiting to be shown.
-- `again`: shown or returned to review.
+- `pending`: waiting to be shown, including completed words the user sends back for future study.
+- `again`: shown but not completed yet.
 - `achieve`: learning completed.
 
 The app stores only user progress locally:
@@ -25,4 +25,4 @@ Pending is the default and is not written for every word, keeping storage small.
 
 Daily selection uses the local seed plus the current date to choose one pending word. Served pending words are not selected again until the pending pool is exhausted.
 
-Review lists show `again` words first. `achieve` words stay available so the user can move them back to review.
+When the user sends an `achieve` word back for study, the app removes its stored status and served id so it returns to the pending daily pool instead of a separate review-only list.

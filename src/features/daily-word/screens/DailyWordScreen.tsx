@@ -17,10 +17,10 @@ export function DailyWordScreen() {
   const [activeView, setActiveView] = useState<DailyWordView>('today');
   const {
     achievedWords,
-    againWords,
+    inProgressWords,
     isLoading,
     markAchieved,
-    markAgain,
+    moveToPending,
     pendingCount,
     todayStatus,
     todayWord,
@@ -46,7 +46,7 @@ export function DailyWordScreen() {
           ) : activeView === 'today' ? (
             <DailyWordCard
               onMarkAchieved={() => markAchieved(todayWord.id)}
-              onMarkAgain={() => markAgain(todayWord.id)}
+              onMoveToPending={() => moveToPending(todayWord.id)}
               onOpenReview={() => setActiveView('review')}
               status={todayStatus}
               word={todayWord}
@@ -54,9 +54,9 @@ export function DailyWordScreen() {
           ) : (
             <ReviewWordList
               achievedWords={achievedWords}
-              againWords={againWords}
+              inProgressWords={inProgressWords}
               onMarkAchieved={markAchieved}
-              onMarkAgain={markAgain}
+              onMoveToPending={moveToPending}
               pendingCount={pendingCount}
             />
           )}

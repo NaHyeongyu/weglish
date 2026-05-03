@@ -6,23 +6,23 @@ import { spacing } from '../../../shared/theme/spacing';
 import { AppText, Button, Pill, Surface } from '../../../shared/ui';
 
 type DailyWordCardProps = {
-  onMarkAgain: () => void;
   onMarkAchieved: () => void;
+  onMoveToPending: () => void;
   onOpenReview: () => void;
   status: LearningStatus;
   word: DailyWord;
 };
 
 export function DailyWordCard({
-  onMarkAgain,
   onMarkAchieved,
+  onMoveToPending,
   onOpenReview,
   status,
   word,
 }: DailyWordCardProps) {
   const isAchieved = status === 'achieve';
   const handleReviewPress = () => {
-    onMarkAgain();
+    onMoveToPending();
     onOpenReview();
   };
 
@@ -73,7 +73,7 @@ export function DailyWordCard({
           variant={isAchieved ? 'soft' : 'primary'}
         />
         <Button
-          label={isAchieved ? '다시 복습' : '복습하기'}
+          label={isAchieved ? '다시 학습' : '나중에 다시'}
           onPress={handleReviewPress}
           style={styles.actionButton}
           variant="secondary"

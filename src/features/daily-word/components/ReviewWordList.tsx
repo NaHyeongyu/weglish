@@ -6,17 +6,17 @@ import { AppText, Button, Surface } from '../../../shared/ui';
 
 type ReviewWordListProps = {
   achievedWords: DailyWord[];
-  againWords: DailyWord[];
+  inProgressWords: DailyWord[];
   onMarkAchieved: (wordId: string) => void;
-  onMarkAgain: (wordId: string) => void;
+  onMoveToPending: (wordId: string) => void;
   pendingCount: number;
 };
 
 export function ReviewWordList({
   achievedWords,
-  againWords,
+  inProgressWords,
   onMarkAchieved,
-  onMarkAgain,
+  onMoveToPending,
   pendingCount,
 }: ReviewWordListProps) {
   return (
@@ -34,23 +34,23 @@ export function ReviewWordList({
       </View>
 
       <View style={styles.summaryRow}>
-        <SummaryPill label="어게인" value={againWords.length} />
+        <SummaryPill label="학습중" value={inProgressWords.length} />
         <SummaryPill label="어치브" value={achievedWords.length} />
         <SummaryPill label="펜딩" value={pendingCount} />
       </View>
 
       <WordSection
         actionLabel="학습완료"
-        emptyText="지금 복습할 표현이 없어요."
+        emptyText="아직 진행 중인 표현이 없어요."
         onAction={onMarkAchieved}
-        title="어게인"
-        words={againWords}
+        title="학습중"
+        words={inProgressWords}
       />
 
       <WordSection
-        actionLabel="복습"
+        actionLabel="다시 학습"
         emptyText="아직 학습완료한 표현이 없어요."
-        onAction={onMarkAgain}
+        onAction={onMoveToPending}
         title="어치브"
         words={achievedWords}
       />

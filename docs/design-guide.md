@@ -16,8 +16,8 @@ Build only the essential loop first:
 - Show today's word in the home-screen widget.
 - Show today's word on the lock screen where the platform supports it.
 - Let users review previous words.
-- Let users mark a word as memorized.
-- Let users send a memorized word back into review.
+- Let users mark a word as completed.
+- Let users send a completed word back into the pending study pool.
 
 Everything else is out of scope until the core loop feels excellent. This includes lessons, quizzes, social features, achievements, feeds, articles, leaderboards, and large browse/search surfaces.
 
@@ -28,14 +28,14 @@ Everything else is out of scope until the core loop feels excellent. This includ
 - Keep sessions short. A normal app visit should be useful in under 30 seconds.
 - Make review feel light. Reviewing is a small maintenance action, not a test.
 - Avoid guilt. Do not overemphasize missed days, streak loss, or completion pressure.
-- Prefer direct state labels: `Today's word`, `Review`, `Memorized`.
+- Prefer direct state labels: `Today`, `Review`, `Pending`, `Completed`.
 
 ## Information Architecture
 
 Start with two main areas:
 
-- `Today`: the current word, pronunciation, meaning, example, and memorized action.
-- `Review`: previous words that are not memorized, plus a quiet way to see memorized words and move them back to review.
+- `Today`: the current word, pronunciation, meaning, example, and completed action.
+- `Review`: in-progress words plus completed words, with a quiet way to move completed words back to the pending daily pool.
 
 The app can grow into tabs later, but the first implementation should not require a heavy navigation system. A segmented control or simple two-view switch is enough.
 
@@ -48,7 +48,7 @@ The first screen should show:
 - Pronunciation.
 - Short meaning.
 - One example sentence.
-- Primary action: mark as memorized.
+- Primary action: mark as completed.
 - Secondary action: review previous words.
 
 Do not show multiple word cards, recommendations, progress dashboards, long explanations, or promotional content on this screen.
@@ -59,9 +59,9 @@ Review should be a calm list of words. Each item should show only enough to reco
 
 - Word.
 - Short meaning.
-- Memorized state.
+- Completed state.
 
-Tapping a review item can open the same detail treatment as today's word. Memorized words should not disappear permanently; they should move to a lower-priority memorized section where the user can return them to review.
+Tapping a review item can open the same detail treatment as today's word later. Completed words should not disappear permanently; they should move to a lower-priority completed section where the user can return them to the pending daily pool.
 
 ## Widget And Lock Screen
 

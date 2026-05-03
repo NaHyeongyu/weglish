@@ -118,10 +118,21 @@ export function buildWordLists(progress: WordProgress) {
 export function setWordStatus(
   progress: WordProgress,
   wordId: string,
-  status: StoredLearningStatus,
+  status: LearningStatus,
 ): WordProgress {
   if (!validWordIds.has(wordId)) {
     return progress;
+  }
+
+  if (status === 'pending') {
+    const statuses = { ...progress.statuses };
+    delete statuses[wordId];
+
+    return {
+      ...progress,
+      servedIds: progress.servedIds.filter(id => id !== wordId),
+      statuses,
+    };
   }
 
   return {

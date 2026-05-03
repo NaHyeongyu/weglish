@@ -37,7 +37,7 @@ describe('word scheduling', () => {
     expect(selectedIds.size).toBe(40);
   });
 
-  it('moves words between again and achieve locally', () => {
+  it('moves achieved words back into the pending daily pool', () => {
     let progress = {
       ...createInitialProgress(),
       seed: 'status-test-seed',
@@ -57,9 +57,14 @@ describe('word scheduling', () => {
     ).toBe(true);
 
     progress = setWordStatus(progress, wordId, 'again');
+    expect(getWordStatus(progress, wordId)).toBe('again');
+
+    progress = setWordStatus(progress, wordId, 'pending');
     const lists = buildWordLists(progress);
 
-    expect(lists.againWords.some(word => word.id === wordId)).toBe(true);
+    expect(getWordStatus(progress, wordId)).toBe('pending');
+    expect(progress.servedIds.includes(wordId)).toBe(false);
+    expect(lists.againWords.some(word => word.id === wordId)).toBe(false);
     expect(lists.achievedWords.some(word => word.id === wordId)).toBe(false);
   });
 });
