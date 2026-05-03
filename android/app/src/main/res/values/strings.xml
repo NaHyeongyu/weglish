@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">One Day One Word</string>
-    <string name="word_widget_name">One Day One Word</string>
+    <string name="app_name">위글리시</string>
+    <string name="word_widget_name">위글리시</string>
     <string name="word_widget_description">Shows the daily English word.</string>
 </resources>

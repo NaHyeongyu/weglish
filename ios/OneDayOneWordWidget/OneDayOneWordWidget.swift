@@ -125,7 +125,7 @@ struct OneDayOneWordWidget: Widget {
     StaticConfiguration(kind: kind, provider: WordProvider()) { entry in
       OneDayOneWordWidgetView(entry: entry)
     }
-      .configurationDisplayName("One Day One Word")
+      .configurationDisplayName("위글리시")
       .description("Shows today's English word.")
   }
 }
