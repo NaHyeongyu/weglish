@@ -49,14 +49,14 @@ private fun WordWidgetContent(isKeyguardWidget: Boolean) {
         modifier = GlanceModifier
             .fillMaxSize()
             .appWidgetBackground()
-            .background(ColorProvider(Color(0xFFF3F7EF)))
+            .background(ColorProvider(WidgetColors.Background))
             .padding(16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
             text = "TODAY",
             style = TextStyle(
-                color = ColorProvider(Color(0xFF53635A)),
+                color = ColorProvider(WidgetColors.Accent),
                 fontSize = 12.sp,
                 fontWeight = FontWeight.Bold,
             ),
@@ -66,7 +66,7 @@ private fun WordWidgetContent(isKeyguardWidget: Boolean) {
         Text(
             text = "Serendipity",
             style = TextStyle(
-                color = ColorProvider(Color(0xFF162119)),
+                color = ColorProvider(WidgetColors.TextPrimary),
                 fontSize = 24.sp,
                 fontWeight = FontWeight.Bold,
             ),
@@ -76,7 +76,7 @@ private fun WordWidgetContent(isKeyguardWidget: Boolean) {
             Text(
                 text = "/ser-uhn-DIP-i-tee/",
                 style = TextStyle(
-                    color = ColorProvider(Color(0xFF53635A)),
+                    color = ColorProvider(WidgetColors.TextMuted),
                     fontSize = 12.sp,
                 ),
                 maxLines = 1,
@@ -85,10 +85,18 @@ private fun WordWidgetContent(isKeyguardWidget: Boolean) {
         Text(
             text = "A pleasant discovery that happens by chance.",
             style = TextStyle(
-                color = ColorProvider(Color(0xFF203428)),
+                color = ColorProvider(WidgetColors.TextSecondary),
                 fontSize = 14.sp,
             ),
             maxLines = 2,
         )
     }
+}
+
+private object WidgetColors {
+    val Accent = Color(0xFF0064FF)
+    val Background = Color(0xFFF9FAFB)
+    val TextMuted = Color(0xFF8B95A1)
+    val TextPrimary = Color(0xFF191F28)
+    val TextSecondary = Color(0xFF4E5968)
 }

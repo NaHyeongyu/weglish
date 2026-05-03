@@ -75,22 +75,22 @@ struct OneDayOneWordWidgetView: View {
       Text("TODAY")
         .font(.caption2)
         .fontWeight(.bold)
-        .foregroundStyle(Color(red: 0.33, green: 0.39, blue: 0.35))
+        .foregroundStyle(WidgetColors.accent)
       Text(entry.word)
         .font(.title2)
         .fontWeight(.bold)
-        .foregroundStyle(Color(red: 0.09, green: 0.13, blue: 0.10))
+        .foregroundStyle(WidgetColors.textPrimary)
       Text(entry.pronunciation)
         .font(.caption)
-        .foregroundStyle(Color(red: 0.33, green: 0.39, blue: 0.35))
+        .foregroundStyle(WidgetColors.textMuted)
       Text(entry.meaning)
         .font(.footnote)
-        .foregroundStyle(Color(red: 0.13, green: 0.20, blue: 0.16))
+        .foregroundStyle(WidgetColors.textSecondary)
         .lineLimit(2)
       if includeExample {
         Text(entry.example)
           .font(.caption2)
-          .foregroundStyle(Color(red: 0.29, green: 0.33, blue: 0.31))
+          .foregroundStyle(WidgetColors.textMuted)
           .lineLimit(2)
           .padding(.top, 2)
       }
@@ -134,9 +134,17 @@ private extension View {
   @ViewBuilder
   func widgetCardBackground() -> some View {
     if #available(iOSApplicationExtension 17.0, *) {
-      containerBackground(Color(red: 0.96, green: 0.98, blue: 0.94), for: .widget)
+      containerBackground(WidgetColors.background, for: .widget)
     } else {
-      background(Color(red: 0.96, green: 0.98, blue: 0.94))
+      background(WidgetColors.background)
     }
   }
+}
+
+private enum WidgetColors {
+  static let accent = Color(red: 0.0, green: 0.392, blue: 1.0)
+  static let background = Color(red: 0.976, green: 0.98, blue: 0.984)
+  static let textMuted = Color(red: 0.545, green: 0.584, blue: 0.631)
+  static let textPrimary = Color(red: 0.098, green: 0.122, blue: 0.157)
+  static let textSecondary = Color(red: 0.306, green: 0.349, blue: 0.408)
 }
