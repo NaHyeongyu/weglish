@@ -14,8 +14,8 @@ struct WordProvider: TimelineProvider {
     date: Date(),
     word: "Serendipity",
     pronunciation: "/ser-uhn-DIP-i-tee/",
-    meaning: "A lucky discovery made by chance.",
-    example: "Finding that quiet cafe was pure serendipity."
+    meaning: "A pleasant discovery that happens by chance.",
+    example: "Finding that tiny coffee shop on a rainy morning was pure serendipity."
   )
 
   func placeholder(in context: Context) -> WordEntry {
@@ -34,9 +34,43 @@ struct WordProvider: TimelineProvider {
 }
 
 struct OneDayOneWordWidgetView: View {
+  @Environment(\.widgetFamily) private var family
+
   let entry: WordEntry
 
   var body: some View {
+    switch family {
+    case .accessoryInline:
+      Text("\(entry.word): \(entry.meaning)")
+        .font(.caption)
+        .widgetAccentable()
+    case .accessoryCircular:
+      VStack(spacing: 2) {
+        Text(String(entry.word.prefix(1)))
+          .font(.title3)
+          .fontWeight(.bold)
+        Text("Word")
+          .font(.caption2)
+      }
+      .widgetAccentable()
+    case .accessoryRectangular:
+      VStack(alignment: .leading, spacing: 3) {
+        Text(entry.word)
+          .font(.headline)
+          .fontWeight(.semibold)
+        Text(entry.meaning)
+          .font(.caption2)
+          .lineLimit(2)
+      }
+      .widgetAccentable()
+    case .systemMedium:
+      systemWidgetView(includeExample: true)
+    default:
+      systemWidgetView(includeExample: false)
+    }
+  }
+
+  private func systemWidgetView(includeExample: Bool) -> some View {
     VStack(alignment: .leading, spacing: 6) {
       Text("TODAY")
         .font(.caption2)
@@ -53,6 +87,13 @@ struct OneDayOneWordWidgetView: View {
         .font(.footnote)
         .foregroundStyle(Color(red: 0.13, green: 0.20, blue: 0.16))
         .lineLimit(2)
+      if includeExample {
+        Text(entry.example)
+          .font(.caption2)
+          .foregroundStyle(Color(red: 0.29, green: 0.33, blue: 0.31))
+          .lineLimit(2)
+          .padding(.top, 2)
+      }
     }
     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
     .padding()
@@ -65,12 +106,27 @@ struct OneDayOneWordWidget: Widget {
   let kind = "OneDayOneWordWidget"
 
   var body: some WidgetConfiguration {
+    if #available(iOSApplicationExtension 16.0, *) {
+      baseConfiguration
+        .supportedFamilies([
+          .systemSmall,
+          .systemMedium,
+          .accessoryInline,
+          .accessoryCircular,
+          .accessoryRectangular,
+        ])
+    } else {
+      baseConfiguration
+        .supportedFamilies([.systemSmall, .systemMedium])
+    }
+  }
+
+  private var baseConfiguration: some WidgetConfiguration {
     StaticConfiguration(kind: kind, provider: WordProvider()) { entry in
       OneDayOneWordWidgetView(entry: entry)
     }
-    .configurationDisplayName("One Day One Word")
-    .description("Shows today's English word.")
-    .supportedFamilies([.systemSmall, .systemMedium])
+      .configurationDisplayName("One Day One Word")
+      .description("Shows today's English word.")
   }
 }
 

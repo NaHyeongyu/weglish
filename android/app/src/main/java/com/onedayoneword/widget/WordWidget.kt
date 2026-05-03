@@ -1,5 +1,7 @@
 package com.onedayoneword.widget
 
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProviderInfo
 import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
@@ -9,6 +11,7 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
+import androidx.glance.appwidget.LocalAppWidgetOptions
 import androidx.glance.appwidget.appWidgetBackground
 import androidx.glance.appwidget.provideContent
 import androidx.glance.background
@@ -26,7 +29,12 @@ import androidx.glance.unit.ColorProvider
 class WordWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         provideContent {
-            WordWidgetContent()
+            val widgetCategory = LocalAppWidgetOptions.current
+                .getInt(AppWidgetManager.OPTION_APPWIDGET_HOST_CATEGORY)
+            val isKeyguardWidget =
+                widgetCategory and AppWidgetProviderInfo.WIDGET_CATEGORY_KEYGUARD != 0
+
+            WordWidgetContent(isKeyguardWidget = isKeyguardWidget)
         }
     }
 }
@@ -36,7 +44,7 @@ class WordWidgetReceiver : GlanceAppWidgetReceiver() {
 }
 
 @Composable
-private fun WordWidgetContent() {
+private fun WordWidgetContent(isKeyguardWidget: Boolean) {
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
@@ -64,8 +72,18 @@ private fun WordWidgetContent() {
             ),
             maxLines = 1,
         )
+        if (!isKeyguardWidget) {
+            Text(
+                text = "/ser-uhn-DIP-i-tee/",
+                style = TextStyle(
+                    color = ColorProvider(Color(0xFF53635A)),
+                    fontSize = 12.sp,
+                ),
+                maxLines = 1,
+            )
+        }
         Text(
-            text = "A lucky discovery made by chance.",
+            text = "A pleasant discovery that happens by chance.",
             style = TextStyle(
                 color = ColorProvider(Color(0xFF203428)),
                 fontSize = 14.sp,
