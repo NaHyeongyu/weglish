@@ -6,16 +6,16 @@ struct WordEntry: TimelineEntry {
   let word: String
   let pronunciation: String
   let meaning: String
-  let example: String
+  let category: String
 }
 
 struct WordProvider: TimelineProvider {
   private let sampleEntry = WordEntry(
     date: Date(),
-    word: "Serendipity",
-    pronunciation: "/ser-uhn-DIP-i-tee/",
-    meaning: "A pleasant discovery that happens by chance.",
-    example: "Finding that tiny coffee shop on a rainy morning was pure serendipity."
+    word: "ask for",
+    pronunciation: "ask + for + thing",
+    meaning: "~을 요청하다",
+    category: "Work"
   )
 
   func placeholder(in context: Context) -> WordEntry {
@@ -41,63 +41,129 @@ struct OneDayOneWordWidgetView: View {
   var body: some View {
     switch family {
     case .accessoryInline:
-      Text("\(entry.word): \(entry.meaning)")
+      Text("\(entry.word) · \(entry.meaning)")
         .font(.caption)
         .widgetAccentable()
     case .accessoryCircular:
-      VStack(spacing: 2) {
-        Text(String(entry.word.prefix(1)))
-          .font(.title3)
-          .fontWeight(.bold)
-        Text("Word")
-          .font(.caption2)
-      }
-      .widgetAccentable()
+      circularAccessoryView
     case .accessoryRectangular:
-      VStack(alignment: .leading, spacing: 3) {
-        Text(entry.word)
-          .font(.headline)
-          .fontWeight(.semibold)
-        Text(entry.meaning)
-          .font(.caption2)
-          .lineLimit(2)
-      }
-      .widgetAccentable()
+      rectangularAccessoryView
     case .systemMedium:
-      systemWidgetView(includeExample: true)
+      mediumWidgetView
     default:
-      systemWidgetView(includeExample: false)
+      smallWidgetView
     }
   }
 
-  private func systemWidgetView(includeExample: Bool) -> some View {
-    VStack(alignment: .leading, spacing: 6) {
-      Text("TODAY")
-        .font(.caption2)
-        .fontWeight(.bold)
-        .foregroundStyle(WidgetColors.accent)
+  private var smallWidgetView: some View {
+    VStack(alignment: .leading, spacing: 10) {
+      widgetHeader
+
+      Spacer(minLength: 4)
+
       Text(entry.word)
-        .font(.title2)
-        .fontWeight(.bold)
+        .font(.system(size: 31, weight: .bold, design: .rounded))
         .foregroundStyle(WidgetColors.textPrimary)
-      Text(entry.pronunciation)
-        .font(.caption)
-        .foregroundStyle(WidgetColors.textMuted)
+        .lineLimit(2)
+        .minimumScaleFactor(0.76)
+        .multilineTextAlignment(.leading)
+
       Text(entry.meaning)
-        .font(.footnote)
+        .font(.system(.footnote, design: .rounded, weight: .semibold))
         .foregroundStyle(WidgetColors.textSecondary)
         .lineLimit(2)
-      if includeExample {
-        Text(entry.example)
-          .font(.caption2)
+        .minimumScaleFactor(0.82)
+    }
+    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+    .padding(16)
+    .widgetCardBackground()
+  }
+
+  private var mediumWidgetView: some View {
+    HStack(alignment: .top, spacing: 16) {
+      VStack(alignment: .leading, spacing: 8) {
+        widgetHeader
+
+        Text(entry.word)
+          .font(.system(size: 34, weight: .bold, design: .rounded))
+          .foregroundStyle(WidgetColors.textPrimary)
+          .lineLimit(1)
+          .minimumScaleFactor(0.7)
+
+        Text(entry.pronunciation)
+          .font(.system(.caption, design: .rounded, weight: .semibold))
           .foregroundStyle(WidgetColors.textMuted)
+          .lineLimit(1)
+
+        Text(entry.meaning)
+          .font(.system(.subheadline, design: .rounded, weight: .semibold))
+          .foregroundStyle(WidgetColors.textSecondary)
           .lineLimit(2)
           .padding(.top, 2)
       }
+
+      Spacer(minLength: 0)
+
+      VStack(alignment: .trailing, spacing: 8) {
+        Text(entry.category)
+          .font(.system(.caption2, design: .rounded, weight: .bold))
+          .foregroundStyle(WidgetColors.accent)
+          .padding(.horizontal, 8)
+          .padding(.vertical, 5)
+          .background(WidgetColors.accentSoft, in: Capsule())
+
+        Spacer(minLength: 0)
+
+        HStack(spacing: 5) {
+          Text("Open")
+          Image(systemName: "chevron.right")
+            .font(.caption2.weight(.bold))
+        }
+        .font(.system(.caption, design: .rounded, weight: .bold))
+        .foregroundStyle(WidgetColors.accent)
+      }
     }
     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-    .padding()
+    .padding(18)
     .widgetCardBackground()
+  }
+
+  private var circularAccessoryView: some View {
+    ZStack {
+      Circle()
+        .fill(WidgetColors.accentSoft)
+      Text(String(entry.word.prefix(1)).uppercased())
+        .font(.system(.title3, design: .rounded, weight: .bold))
+        .foregroundStyle(WidgetColors.accent)
+    }
+    .widgetAccentable()
+  }
+
+  private var rectangularAccessoryView: some View {
+    VStack(alignment: .leading, spacing: 3) {
+      Text("TODAY")
+        .font(.caption2.weight(.bold))
+        .foregroundStyle(WidgetColors.accent)
+      Text(entry.word)
+        .font(.headline.weight(.bold))
+        .lineLimit(1)
+      Text(entry.meaning)
+        .font(.caption2)
+        .foregroundStyle(.secondary)
+        .lineLimit(1)
+    }
+    .widgetAccentable()
+  }
+
+  private var widgetHeader: some View {
+    HStack(spacing: 7) {
+      Image(systemName: "sparkle")
+        .font(.caption.weight(.bold))
+      Text("TODAY")
+        .font(.system(.caption2, design: .rounded, weight: .bold))
+        .tracking(0.5)
+    }
+    .foregroundStyle(WidgetColors.accent)
   }
 }
 
@@ -106,19 +172,14 @@ struct OneDayOneWordWidget: Widget {
   let kind = "OneDayOneWordWidget"
 
   var body: some WidgetConfiguration {
-    if #available(iOSApplicationExtension 16.0, *) {
-      baseConfiguration
-        .supportedFamilies([
-          .systemSmall,
-          .systemMedium,
-          .accessoryInline,
-          .accessoryCircular,
-          .accessoryRectangular,
-        ])
-    } else {
-      baseConfiguration
-        .supportedFamilies([.systemSmall, .systemMedium])
-    }
+    baseConfiguration
+      .supportedFamilies([
+        .systemSmall,
+        .systemMedium,
+        .accessoryInline,
+        .accessoryCircular,
+        .accessoryRectangular,
+      ])
   }
 
   private var baseConfiguration: some WidgetConfiguration {
@@ -126,7 +187,7 @@ struct OneDayOneWordWidget: Widget {
       OneDayOneWordWidgetView(entry: entry)
     }
       .configurationDisplayName("위글리시")
-      .description("Shows today's English word.")
+      .description("오늘의 영어 표현을 홈 화면과 잠금 화면에서 보여줍니다.")
   }
 }
 
@@ -134,7 +195,9 @@ private extension View {
   @ViewBuilder
   func widgetCardBackground() -> some View {
     if #available(iOSApplicationExtension 17.0, *) {
-      containerBackground(WidgetColors.background, for: .widget)
+      containerBackground(for: .widget) {
+        WidgetColors.background
+      }
     } else {
       background(WidgetColors.background)
     }
@@ -143,6 +206,7 @@ private extension View {
 
 private enum WidgetColors {
   static let accent = Color(red: 0.0, green: 0.392, blue: 1.0)
+  static let accentSoft = Color(red: 0.91, green: 0.956, blue: 1.0)
   static let background = Color(red: 0.976, green: 0.98, blue: 0.984)
   static let textMuted = Color(red: 0.545, green: 0.584, blue: 0.631)
   static let textPrimary = Color(red: 0.098, green: 0.122, blue: 0.157)

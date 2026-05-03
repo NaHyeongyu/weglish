@@ -1,14 +1,27 @@
 import { wordBank } from './dailyWord';
 import {
+  availableCategories,
   buildWordLists,
   createInitialProgress,
   ensureTodayWord,
   getWordStatus,
+  setApplicationSentence,
+  setSelectedCategories,
   setWordStatus,
 } from './wordScheduling';
 
 function testDate(dayOffset: number) {
   return new Date(2026, 4, 3 + dayOffset, 9);
+}
+
+function createProgressWithAllCategories(seed: string) {
+  return setSelectedCategories(
+    {
+      ...createInitialProgress(),
+      seed,
+    },
+    availableCategories,
+  );
 }
 
 describe('word scheduling', () => {
@@ -19,11 +32,16 @@ describe('word scheduling', () => {
     expect(ids.size).toBe(wordBank.length);
   });
 
+  it('waits for category selection before choosing a today word', () => {
+    const progress = ensureTodayWord(createInitialProgress(), testDate(0));
+
+    expect(progress.selectedCategories).toEqual([]);
+    expect(progress.todayWordId).toBe('');
+    expect(buildWordLists(progress).totalCount).toBe(0);
+  });
+
   it('selects new pending words without repeats', () => {
-    let progress = {
-      ...createInitialProgress(),
-      seed: 'fixed-test-seed',
-    };
+    let progress = createProgressWithAllCategories('fixed-test-seed');
     const selectedIds = new Set<string>();
 
     for (let offset = 0; offset < 40; offset += 1) {
@@ -38,10 +56,7 @@ describe('word scheduling', () => {
   });
 
   it('moves achieved words back into the pending daily pool', () => {
-    let progress = {
-      ...createInitialProgress(),
-      seed: 'status-test-seed',
-    };
+    let progress = createProgressWithAllCategories('status-test-seed');
 
     progress = ensureTodayWord(progress, testDate(0));
     const wordId = progress.todayWordId;
@@ -66,5 +81,49 @@ describe('word scheduling', () => {
     expect(progress.servedIds.includes(wordId)).toBe(false);
     expect(lists.againWords.some(word => word.id === wordId)).toBe(false);
     expect(lists.achievedWords.some(word => word.id === wordId)).toBe(false);
+  });
+
+  it('stores and clears application sentences by word id', () => {
+    let progress = createProgressWithAllCategories('application-sentence-seed');
+
+    progress = ensureTodayWord(progress, testDate(0));
+    const wordId = progress.todayWordId;
+
+    progress = setApplicationSentence(
+      progress,
+      wordId,
+      'My team specializes in customer support.',
+    );
+    expect(progress.applicationSentences[wordId]).toBe(
+      'My team specializes in customer support.',
+    );
+
+    progress = setWordStatus(progress, wordId, 'achieve');
+    expect(progress.applicationSentences[wordId]).toBe(
+      'My team specializes in customer support.',
+    );
+
+    progress = setApplicationSentence(progress, wordId, '');
+    expect(progress.applicationSentences[wordId]).toBeUndefined();
+  });
+
+  it('limits today word selection to chosen categories', () => {
+    let progress = setSelectedCategories(
+      {
+        ...createInitialProgress(),
+        seed: 'category-filter-seed',
+      },
+      ['Work'],
+    );
+
+    for (let offset = 0; offset < 20; offset += 1) {
+      progress = ensureTodayWord(progress, testDate(offset));
+      const selectedWord = wordBank.find(
+        word => word.id === progress.todayWordId,
+      );
+
+      expect(selectedWord).toBeDefined();
+      expect(selectedWord!.category).toBe('Work');
+    }
   });
 });

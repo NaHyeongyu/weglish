@@ -14,7 +14,14 @@ export type DailyWord = {
   note: string;
 };
 
+export type CategoryOption = {
+  category: string;
+  count: number;
+};
+
 export type WordProgress = {
+  applicationSentences: Record<string, string>;
+  selectedCategories: string[];
   version: 1;
   seed: string;
   todayDate: string;

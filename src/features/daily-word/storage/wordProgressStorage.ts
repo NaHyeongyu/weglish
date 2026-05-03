@@ -18,8 +18,13 @@ export async function loadWordProgress(): Promise<WordProgress | null> {
       typeof value.todayDate !== 'string' ||
       typeof value.todayWordId !== 'string' ||
       !Array.isArray(value.servedIds) ||
+      (value.selectedCategories !== undefined &&
+        !Array.isArray(value.selectedCategories)) ||
       typeof value.statuses !== 'object' ||
-      value.statuses === null
+      value.statuses === null ||
+      (value.applicationSentences !== undefined &&
+        (typeof value.applicationSentences !== 'object' ||
+          value.applicationSentences === null))
     ) {
       return null;
     }

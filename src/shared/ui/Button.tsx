@@ -11,6 +11,7 @@ type ButtonSize = 'medium' | 'small';
 
 type ButtonProps = {
   disabled?: boolean;
+  icon?: string;
   label: string;
   onPress: PressableProps['onPress'];
   size?: ButtonSize;
@@ -20,6 +21,7 @@ type ButtonProps = {
 
 export function Button({
   disabled = false,
+  icon,
   label,
   onPress,
   size = 'medium',
@@ -29,6 +31,7 @@ export function Button({
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityState={{ disabled }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [
@@ -40,7 +43,23 @@ export function Button({
         style,
       ]}
     >
-      <AppText color={textColorByVariant[variant]} variant="button">
+      {icon ? (
+        <AppText
+          color={textColorByVariant[variant]}
+          style={styles.icon}
+          variant="button"
+        >
+          {icon}
+        </AppText>
+      ) : null}
+      <AppText
+        adjustsFontSizeToFit
+        color={textColorByVariant[variant]}
+        minimumFontScale={0.86}
+        numberOfLines={1}
+        style={styles.label}
+        variant="button"
+      >
         {label}
       </AppText>
     </Pressable>
@@ -57,10 +76,20 @@ const styles = StyleSheet.create({
   base: {
     alignItems: 'center',
     borderRadius: radii.md,
+    flexDirection: 'row',
+    gap: spacing.xs,
     justifyContent: 'center',
   },
   disabled: {
     opacity: 0.45,
+  },
+  label: {
+    flexShrink: 1,
+    textAlign: 'center',
+  },
+  icon: {
+    flexShrink: 0,
+    lineHeight: 22,
   },
   pressed: {
     opacity: 0.78,

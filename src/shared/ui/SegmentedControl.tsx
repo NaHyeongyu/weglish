@@ -32,6 +32,7 @@ export function SegmentedControl<Value extends string>({
         return (
           <Pressable
             accessibilityRole="button"
+            accessibilityState={{ selected: isActive }}
             key={option.value}
             onPress={() => onChange(option.value)}
             style={({ pressed }) => [

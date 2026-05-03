@@ -4,8 +4,11 @@ import {
   buildWordLists,
   createInitialProgress,
   ensureTodayWord,
+  getCategoryOptions,
   getWordById,
   getWordStatus,
+  setApplicationSentence,
+  setSelectedCategories,
   setWordStatus,
 } from '../data/wordScheduling';
 import type { WordProgress } from '../model/DailyWord';
@@ -58,10 +61,19 @@ export function useWordProgress() {
   );
 
   const markAchieved = useCallback(
-    (wordId: string) => {
-      updateProgress(currentProgress =>
-        setWordStatus(currentProgress, wordId, 'achieve'),
-      );
+    (wordId: string, applicationSentence?: string) => {
+      updateProgress(currentProgress => {
+        const progressWithSentence =
+          applicationSentence === undefined
+            ? currentProgress
+            : setApplicationSentence(
+                currentProgress,
+                wordId,
+                applicationSentence,
+              );
+
+        return setWordStatus(progressWithSentence, wordId, 'achieve');
+      });
     },
     [updateProgress],
   );
@@ -75,6 +87,24 @@ export function useWordProgress() {
     [updateProgress],
   );
 
+  const updateApplicationSentence = useCallback(
+    (wordId: string, sentence: string) => {
+      updateProgress(currentProgress =>
+        setApplicationSentence(currentProgress, wordId, sentence),
+      );
+    },
+    [updateProgress],
+  );
+
+  const updateSelectedCategories = useCallback(
+    (categories: string[]) => {
+      updateProgress(currentProgress =>
+        ensureTodayWord(setSelectedCategories(currentProgress, categories)),
+      );
+    },
+    [updateProgress],
+  );
+
   const wordLists = useMemo(
     () => (progress ? buildWordLists(progress) : null),
     [progress],
@@ -82,16 +112,31 @@ export function useWordProgress() {
   const todayWord = progress ? getWordById(progress.todayWordId) : undefined;
   const todayStatus =
     progress && todayWord ? getWordStatus(progress, todayWord.id) : 'pending';
+  const todayDate = progress?.todayDate ?? '';
+  const applicationSentences = progress?.applicationSentences ?? {};
+  const selectedCategories = progress?.selectedCategories ?? [];
+  const needsCategorySelection = !isLoading && selectedCategories.length === 0;
+  const todayApplicationSentence = todayWord
+    ? applicationSentences[todayWord.id] ?? ''
+    : '';
 
   return {
     achievedWords: wordLists?.achievedWords ?? [],
+    applicationSentences,
+    categoryOptions: getCategoryOptions(),
     inProgressWords: wordLists?.againWords ?? [],
     isLoading,
     markAchieved,
     moveToPending,
+    needsCategorySelection,
     pendingCount: wordLists?.pendingCount ?? 0,
+    selectedCategories,
+    todayApplicationSentence,
+    todayDate,
     todayStatus,
     todayWord,
     totalCount: wordLists?.totalCount ?? 0,
+    updateApplicationSentence,
+    updateSelectedCategories,
   };
 }
