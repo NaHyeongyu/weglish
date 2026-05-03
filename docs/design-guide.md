@@ -4,7 +4,7 @@ The app should feel like a quiet daily ritual, not a full study platform. The pr
 
 ## Reference App
 
-Use Headspace as the primary design reference. Borrow the calm pacing, generous whitespace, warm color mood, and low-pressure daily routine feeling. Do not copy its brand, illustrations, or exact UI.
+Use Toss as the primary UI reference. Borrow the clear hierarchy, bright neutral surfaces, strong blue primary action, compact controls, and low-friction financial-app polish. Do not copy Toss branding, exact screens, illustrations, or proprietary assets.
 
 Avoid using game-first language learning apps as the main reference. Points, streak pressure, dense cards, and large content libraries can make this product feel heavier than it needs to be.
 
@@ -75,11 +75,12 @@ Do not put review controls, long examples, or multiple words into widgets. The w
 
 ## Visual Direction
 
-- Mood: warm, calm, focused.
+- Mood: clean, direct, calm, and trustworthy.
 - Layout: centered reading surfaces with generous margins.
 - Cards: use sparingly. Prefer whitespace and subtle dividers.
-- Color: warm neutral background, deep readable text, muted support text, one restrained accent.
+- Color: cool neutral background, deep readable text, muted support text, and one clear Toss-like blue accent.
 - Typography: one strong display treatment for the word; everything else should be quiet and easy to scan.
+- Components: compose screens from shared primitives in `src/shared/ui` before adding feature-local UI.
 - Motion: subtle state changes only. No reward animations until the core flow is proven.
 
 ## Content Rules
@@ -89,12 +90,12 @@ Do not put review controls, long examples, or multiple words into widgets. The w
 - Avoid showing more than one learning objective at a time.
 - A word can have richer metadata internally, but the UI should reveal only what helps the current task.
 
-## Initial Design Tokens
+## Design Tokens
 
-- Background: warm off-white.
-- Text: near-black green or charcoal.
-- Muted text: desaturated green-gray.
-- Border: low-contrast warm gray.
-- Accent: calm green or amber, used only for actions and selected states.
+- Background: `gray50`.
+- Surface: `white` or `gray100`.
+- Text: `gray900`, `gray800`, `gray700`, `gray500`.
+- Border: `gray200`.
+- Accent: `blue500`, with `blue50` for soft selected states.
 
 These tokens should live in `src/shared/theme` and evolve from actual UI needs.

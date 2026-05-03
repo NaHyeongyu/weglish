@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { DailyWordCard } from '../components/DailyWordCard';
@@ -11,6 +11,7 @@ import { ReviewWordList } from '../components/ReviewWordList';
 import { useWordProgress } from '../hooks/useWordProgress';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
+import { AppText } from '../../../shared/ui';
 
 export function DailyWordScreen() {
   const [activeView, setActiveView] = useState<DailyWordView>('today');
@@ -24,15 +25,23 @@ export function DailyWordScreen() {
     todayStatus,
     todayWord,
   } = useWordProgress();
+  const shouldCenterContent = isLoading || !todayWord || activeView === 'today';
 
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.container}>
-        <View style={styles.content}>
+        <View
+          style={[
+            styles.content,
+            shouldCenterContent ? styles.contentCentered : styles.contentTop,
+          ]}
+        >
           {isLoading || !todayWord ? (
             <View style={styles.loading}>
               <ActivityIndicator color={colors.accent} />
-              <Text style={styles.loadingText}>오늘의 표현을 고르는 중</Text>
+              <AppText color="textMuted" variant="label">
+                오늘의 표현을 고르는 중
+              </AppText>
             </View>
           ) : activeView === 'today' ? (
             <DailyWordCard
@@ -70,17 +79,17 @@ const styles = StyleSheet.create({
   },
   content: {
     flex: 1,
-    justifyContent: 'center',
     paddingBottom: spacing.lg,
+  },
+  contentCentered: {
+    justifyContent: 'center',
+  },
+  contentTop: {
+    paddingTop: spacing.xl,
   },
   loading: {
     alignItems: 'center',
     gap: spacing.sm,
     justifyContent: 'center',
-  },
-  loadingText: {
-    color: colors.textMuted,
-    fontSize: 15,
-    fontWeight: '700',
   },
 });

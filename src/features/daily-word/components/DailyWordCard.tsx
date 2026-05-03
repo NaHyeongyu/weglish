@@ -1,8 +1,9 @@
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import type { DailyWord, LearningStatus } from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
+import { AppText, Button, Pill, Surface } from '../../../shared/ui';
 
 type DailyWordCardProps = {
   onMarkAgain: () => void;
@@ -28,57 +29,55 @@ export function DailyWordCard({
   return (
     <View style={styles.container}>
       <View style={styles.headerRow}>
-        <Text style={styles.eyebrow}>TODAY'S PATTERN</Text>
-        <Text style={styles.status}>{getStatusLabel(status)}</Text>
+        <AppText color="textMuted" variant="label">
+          TODAY'S PATTERN
+        </AppText>
+        <Pill label={getStatusLabel(status)} tone={getStatusTone(status)} />
       </View>
       <View style={styles.wordBlock}>
-        <Text
+        <AppText
           adjustsFontSizeToFit
           minimumFontScale={0.72}
           numberOfLines={1}
-          style={styles.word}
+          style={styles.wordText}
+          variant="display"
         >
           {word.phrase}
-        </Text>
-        <Text style={styles.metadata}>
-          {word.level} · {word.category}
-        </Text>
+        </AppText>
+        <View style={styles.metadataRow}>
+          <Pill label={word.level} />
+          <Pill label={word.category} />
+        </View>
       </View>
-      <Text style={styles.meaning}>{word.meaningKo}</Text>
-      <Text style={styles.example}>{word.example}</Text>
-      <Text style={styles.exampleKo}>{word.exampleKo}</Text>
-      {word.note ? <Text style={styles.note}>{word.note}</Text> : null}
+      <AppText color="textStrong" style={styles.meaning} variant="sectionTitle">
+        {word.meaningKo}
+      </AppText>
+      <Surface style={styles.exampleSurface} variant="muted">
+        <AppText color="textPrimary" variant="bodyStrong">
+          {word.example}
+        </AppText>
+        <AppText color="textMuted" style={styles.exampleKo} variant="body">
+          {word.exampleKo}
+        </AppText>
+      </Surface>
+      {word.note ? (
+        <AppText color="textMuted" style={styles.note} variant="caption">
+          {word.note}
+        </AppText>
+      ) : null}
       <View style={styles.actions}>
-        <Pressable
-          accessibilityRole="button"
+        <Button
+          label="학습완료"
           onPress={onMarkAchieved}
-          style={({ pressed }) => [
-            styles.primaryButton,
-            isAchieved && styles.primaryButtonDone,
-            pressed && styles.primaryButtonPressed,
-          ]}
-        >
-          <Text
-            style={[
-              styles.primaryButtonText,
-              isAchieved && styles.primaryButtonTextDone,
-            ]}
-          >
-            학습완료
-          </Text>
-        </Pressable>
-        <Pressable
-          accessibilityRole="button"
+          style={styles.actionButton}
+          variant={isAchieved ? 'soft' : 'primary'}
+        />
+        <Button
+          label={isAchieved ? '다시 복습' : '복습하기'}
           onPress={handleReviewPress}
-          style={({ pressed }) => [
-            styles.secondaryButton,
-            pressed && styles.secondaryButtonPressed,
-          ]}
-        >
-          <Text style={styles.secondaryButtonText}>
-            {isAchieved ? '다시 복습' : '복습하기'}
-          </Text>
-        </Pressable>
+          style={styles.actionButton}
+          variant="secondary"
+        />
       </View>
     </View>
   );
@@ -94,7 +93,17 @@ function getStatusLabel(status: LearningStatus) {
   return '펜딩';
 }
 
+function getStatusTone(status: LearningStatus) {
+  if (status === 'pending') {
+    return 'neutral';
+  }
+  return 'accent';
+}
+
 const styles = StyleSheet.create({
+  actionButton: {
+    flex: 1,
+  },
   actions: {
     flexDirection: 'row',
     gap: spacing.s,
@@ -103,22 +112,11 @@ const styles = StyleSheet.create({
   container: {
     width: '100%',
   },
-  eyebrow: {
-    color: colors.textMuted,
-    fontSize: 13,
-    fontWeight: '700',
-  },
-  example: {
-    color: colors.textSecondary,
-    fontSize: 17,
-    lineHeight: 26,
-    marginTop: spacing.sm,
-  },
   exampleKo: {
-    color: colors.textMuted,
-    fontSize: 16,
-    lineHeight: 24,
     marginTop: spacing.xs,
+  },
+  exampleSurface: {
+    marginTop: spacing.lg,
   },
   headerRow: {
     alignItems: 'center',
@@ -127,77 +125,22 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   meaning: {
-    color: colors.textStrong,
-    fontSize: 22,
-    fontWeight: '700',
-    lineHeight: 30,
     marginTop: spacing.xl,
   },
-  primaryButton: {
-    alignItems: 'center',
-    backgroundColor: colors.accent,
-    borderRadius: 8,
-    flex: 1,
-    justifyContent: 'center',
-    minHeight: 52,
-    paddingHorizontal: spacing.base,
-  },
-  primaryButtonDone: {
-    backgroundColor: colors.accentSoft,
-  },
-  primaryButtonPressed: {
-    opacity: 0.86,
-  },
-  primaryButtonText: {
-    color: colors.white,
-    fontSize: 16,
-    fontWeight: '700',
-  },
-  primaryButtonTextDone: {
-    color: colors.accentPressed,
-  },
-  metadata: {
-    color: colors.textMuted,
-    fontSize: 18,
-    marginTop: spacing.xs,
-  },
-  note: {
-    color: colors.textMuted,
-    fontSize: 15,
-    lineHeight: 22,
+  metadataRow: {
+    flexDirection: 'row',
+    gap: spacing.xs,
     marginTop: spacing.sm,
   },
-  secondaryButton: {
-    alignItems: 'center',
-    borderColor: colors.border,
-    borderRadius: 8,
-    borderWidth: 1,
-    flex: 1,
-    justifyContent: 'center',
-    minHeight: 52,
-    paddingHorizontal: spacing.base,
-  },
-  secondaryButtonPressed: {
-    backgroundColor: colors.surfaceMuted,
-  },
-  secondaryButtonText: {
-    color: colors.textStrong,
-    fontSize: 16,
-    fontWeight: '700',
-  },
-  status: {
-    color: colors.accent,
-    fontSize: 13,
-    fontWeight: '700',
+  note: {
+    marginTop: spacing.sm,
   },
   wordBlock: {
     borderBottomColor: colors.border,
     borderBottomWidth: StyleSheet.hairlineWidth,
     paddingBottom: spacing.lg,
   },
-  word: {
-    color: colors.textPrimary,
-    fontSize: 54,
-    fontWeight: '800',
+  wordText: {
+    letterSpacing: 0,
   },
 });
