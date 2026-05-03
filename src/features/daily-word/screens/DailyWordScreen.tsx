@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { useState } from 'react';
+import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { DailyWordCard } from '../components/DailyWordCard';
@@ -8,66 +8,47 @@ import {
   SegmentedControl,
 } from '../components/SegmentedControl';
 import { ReviewWordList } from '../components/ReviewWordList';
-import { previousWords, todayWord } from '../data/dailyWord';
+import { useWordProgress } from '../hooks/useWordProgress';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
 
 export function DailyWordScreen() {
   const [activeView, setActiveView] = useState<DailyWordView>('today');
-  const [memorizedWordIds, setMemorizedWordIds] = useState<Set<string>>(
-    () => new Set(),
-  );
-
-  const reviewWords = useMemo(
-    () => previousWords.filter(word => !memorizedWordIds.has(word.id)),
-    [memorizedWordIds],
-  );
-  const memorizedWords = useMemo(
-    () =>
-      [todayWord, ...previousWords].filter(word =>
-        memorizedWordIds.has(word.id),
-      ),
-    [memorizedWordIds],
-  );
-  const isTodayMemorized = memorizedWordIds.has(todayWord.id);
-
-  const markMemorized = (wordId: string) => {
-    setMemorizedWordIds(current => {
-      const next = new Set(current);
-      next.add(wordId);
-      return next;
-    });
-  };
-
-  const restoreToReview = (wordId: string) => {
-    setMemorizedWordIds(current => {
-      const next = new Set(current);
-      next.delete(wordId);
-      return next;
-    });
-  };
+  const {
+    achievedWords,
+    againWords,
+    isLoading,
+    markAchieved,
+    markAgain,
+    pendingCount,
+    todayStatus,
+    todayWord,
+  } = useWordProgress();
 
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.container}>
         <View style={styles.content}>
-          {activeView === 'today' ? (
+          {isLoading || !todayWord ? (
+            <View style={styles.loading}>
+              <ActivityIndicator color={colors.accent} />
+              <Text style={styles.loadingText}>오늘의 표현을 고르는 중</Text>
+            </View>
+          ) : activeView === 'today' ? (
             <DailyWordCard
-              isMemorized={isTodayMemorized}
+              onMarkAchieved={() => markAchieved(todayWord.id)}
+              onMarkAgain={() => markAgain(todayWord.id)}
               onOpenReview={() => setActiveView('review')}
-              onToggleMemorized={() =>
-                isTodayMemorized
-                  ? restoreToReview(todayWord.id)
-                  : markMemorized(todayWord.id)
-              }
+              status={todayStatus}
               word={todayWord}
             />
           ) : (
             <ReviewWordList
-              memorizedWords={memorizedWords}
-              onMarkMemorized={markMemorized}
-              onRestoreToReview={restoreToReview}
-              reviewWords={reviewWords}
+              achievedWords={achievedWords}
+              againWords={againWords}
+              onMarkAchieved={markAchieved}
+              onMarkAgain={markAgain}
+              pendingCount={pendingCount}
             />
           )}
         </View>
@@ -91,5 +72,15 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     paddingBottom: spacing.lg,
+  },
+  loading: {
+    alignItems: 'center',
+    gap: spacing.sm,
+    justifyContent: 'center',
+  },
+  loadingText: {
+    color: colors.textMuted,
+    fontSize: 15,
+    fontWeight: '700',
   },
 });

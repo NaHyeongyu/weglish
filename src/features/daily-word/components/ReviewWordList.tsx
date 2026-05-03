@@ -5,17 +5,19 @@ import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
 
 type ReviewWordListProps = {
-  memorizedWords: DailyWord[];
-  onMarkMemorized: (wordId: string) => void;
-  onRestoreToReview: (wordId: string) => void;
-  reviewWords: DailyWord[];
+  achievedWords: DailyWord[];
+  againWords: DailyWord[];
+  onMarkAchieved: (wordId: string) => void;
+  onMarkAgain: (wordId: string) => void;
+  pendingCount: number;
 };
 
 export function ReviewWordList({
-  memorizedWords,
-  onMarkMemorized,
-  onRestoreToReview,
-  reviewWords,
+  achievedWords,
+  againWords,
+  onMarkAchieved,
+  onMarkAgain,
+  pendingCount,
 }: ReviewWordListProps) {
   return (
     <ScrollView
@@ -24,32 +26,29 @@ export function ReviewWordList({
     >
       <View style={styles.header}>
         <Text style={styles.eyebrow}>REVIEW</Text>
-        <Text style={styles.title}>가볍게 다시 보기</Text>
-        <Text style={styles.description}>
-          아직 외우지 않은 단어만 먼저 보여줍니다. 외운 단어도 언제든 다시
-          복습으로 돌릴 수 있어요.
-        </Text>
+        <Text style={styles.title}>다시 볼 표현</Text>
       </View>
 
       <View style={styles.summaryRow}>
-        <SummaryPill label="복습" value={reviewWords.length} />
-        <SummaryPill label="외움" value={memorizedWords.length} />
+        <SummaryPill label="어게인" value={againWords.length} />
+        <SummaryPill label="어치브" value={achievedWords.length} />
+        <SummaryPill label="펜딩" value={pendingCount} />
       </View>
 
       <WordSection
-        actionLabel="외웠어요"
-        emptyText="지금 복습할 단어가 없어요."
-        onAction={onMarkMemorized}
-        title="복습할 단어"
-        words={reviewWords}
+        actionLabel="학습완료"
+        emptyText="지금 복습할 표현이 없어요."
+        onAction={onMarkAchieved}
+        title="어게인"
+        words={againWords}
       />
 
       <WordSection
-        actionLabel="다시 복습"
-        emptyText="아직 외운 단어가 없어요."
-        onAction={onRestoreToReview}
-        title="외운 단어"
-        words={memorizedWords}
+        actionLabel="복습"
+        emptyText="아직 학습완료한 표현이 없어요."
+        onAction={onMarkAgain}
+        title="어치브"
+        words={achievedWords}
       />
     </ScrollView>
   );
@@ -114,13 +113,16 @@ function WordListItem({ actionLabel, onAction, word }: WordListItemProps) {
     <View style={styles.item}>
       <View style={styles.itemText}>
         <Text numberOfLines={1} style={styles.itemWord}>
-          {word.word}
+          {word.phrase}
         </Text>
         <Text numberOfLines={1} style={styles.itemPronunciation}>
-          {word.pronunciation}
+          {word.level} · {word.category}
         </Text>
         <Text numberOfLines={2} style={styles.itemMeaning}>
-          {word.meaning}
+          {word.meaningKo}
+        </Text>
+        <Text numberOfLines={1} style={styles.itemExample}>
+          {word.example}
         </Text>
       </View>
       <Pressable
@@ -140,12 +142,6 @@ function WordListItem({ actionLabel, onAction, word }: WordListItemProps) {
 const styles = StyleSheet.create({
   content: {
     paddingBottom: spacing.xxl,
-  },
-  description: {
-    color: colors.textSecondary,
-    fontSize: 16,
-    lineHeight: 24,
-    marginTop: spacing.xs,
   },
   emptyText: {
     color: colors.textMuted,
@@ -178,7 +174,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     justifyContent: 'center',
     minHeight: 38,
-    minWidth: 84,
+    minWidth: 96,
     paddingHorizontal: spacing.s,
   },
   itemActionPressed: {
@@ -193,6 +189,12 @@ const styles = StyleSheet.create({
     color: colors.textSecondary,
     fontSize: 14,
     lineHeight: 20,
+    marginTop: spacing.xxs,
+  },
+  itemExample: {
+    color: colors.textMuted,
+    fontSize: 13,
+    lineHeight: 18,
     marginTop: spacing.xxs,
   },
   itemPronunciation: {

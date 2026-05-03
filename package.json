@@ -7,6 +7,7 @@
     "check": "npm run lint && npm run typecheck && npm test -- --watch=false",
     "format": "prettier --write \"*.js\" \"App.tsx\" \"__tests__/**/*.tsx\" \"src/**/*.{ts,tsx}\"",
     "format:check": "prettier --check \"*.js\" \"App.tsx\" \"__tests__/**/*.tsx\" \"src/**/*.{ts,tsx}\"",
+    "generate:word-bank": "python3 scripts/generate_word_bank.py",
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
@@ -14,9 +15,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native/new-app-screen": "0.85.2",
     "react": "19.2.3",
     "react-native": "0.85.2",
-    "@react-native/new-app-screen": "0.85.2",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {

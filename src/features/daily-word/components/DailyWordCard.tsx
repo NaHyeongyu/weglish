@@ -1,27 +1,35 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import type { DailyWord } from '../model/DailyWord';
+import type { DailyWord, LearningStatus } from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
 
 type DailyWordCardProps = {
-  isMemorized: boolean;
+  onMarkAgain: () => void;
+  onMarkAchieved: () => void;
   onOpenReview: () => void;
-  onToggleMemorized: () => void;
+  status: LearningStatus;
   word: DailyWord;
 };
 
 export function DailyWordCard({
-  isMemorized,
+  onMarkAgain,
+  onMarkAchieved,
   onOpenReview,
-  onToggleMemorized,
+  status,
   word,
 }: DailyWordCardProps) {
+  const isAchieved = status === 'achieve';
+  const handleReviewPress = () => {
+    onMarkAgain();
+    onOpenReview();
+  };
+
   return (
     <View style={styles.container}>
       <View style={styles.headerRow}>
-        <Text style={styles.eyebrow}>TODAY'S WORD</Text>
-        {isMemorized ? <Text style={styles.status}>Memorized</Text> : null}
+        <Text style={styles.eyebrow}>TODAY'S PATTERN</Text>
+        <Text style={styles.status}>{getStatusLabel(status)}</Text>
       </View>
       <View style={styles.wordBlock}>
         <Text
@@ -30,44 +38,60 @@ export function DailyWordCard({
           numberOfLines={1}
           style={styles.word}
         >
-          {word.word}
+          {word.phrase}
         </Text>
-        <Text style={styles.pronunciation}>{word.pronunciation}</Text>
+        <Text style={styles.metadata}>
+          {word.level} · {word.category}
+        </Text>
       </View>
-      <Text style={styles.meaning}>{word.meaning}</Text>
+      <Text style={styles.meaning}>{word.meaningKo}</Text>
       <Text style={styles.example}>{word.example}</Text>
+      <Text style={styles.exampleKo}>{word.exampleKo}</Text>
+      {word.note ? <Text style={styles.note}>{word.note}</Text> : null}
       <View style={styles.actions}>
         <Pressable
           accessibilityRole="button"
-          onPress={onToggleMemorized}
+          onPress={onMarkAchieved}
           style={({ pressed }) => [
             styles.primaryButton,
-            isMemorized && styles.primaryButtonDone,
+            isAchieved && styles.primaryButtonDone,
             pressed && styles.primaryButtonPressed,
           ]}
         >
           <Text
             style={[
               styles.primaryButtonText,
-              isMemorized && styles.primaryButtonTextDone,
+              isAchieved && styles.primaryButtonTextDone,
             ]}
           >
-            {isMemorized ? '외운 단어' : '외웠어요'}
+            학습완료
           </Text>
         </Pressable>
         <Pressable
           accessibilityRole="button"
-          onPress={onOpenReview}
+          onPress={handleReviewPress}
           style={({ pressed }) => [
             styles.secondaryButton,
             pressed && styles.secondaryButtonPressed,
           ]}
         >
-          <Text style={styles.secondaryButtonText}>복습하기</Text>
+          <Text style={styles.secondaryButtonText}>
+            {isAchieved ? '다시 복습' : '복습하기'}
+          </Text>
         </Pressable>
       </View>
     </View>
   );
+}
+
+function getStatusLabel(status: LearningStatus) {
+  if (status === 'achieve') {
+    return '어치브';
+  }
+  if (status === 'again') {
+    return '어게인';
+  }
+  return '펜딩';
 }
 
 const styles = StyleSheet.create({
@@ -89,6 +113,12 @@ const styles = StyleSheet.create({
     fontSize: 17,
     lineHeight: 26,
     marginTop: spacing.sm,
+  },
+  exampleKo: {
+    color: colors.textMuted,
+    fontSize: 16,
+    lineHeight: 24,
+    marginTop: spacing.xs,
   },
   headerRow: {
     alignItems: 'center',
@@ -126,10 +156,16 @@ const styles = StyleSheet.create({
   primaryButtonTextDone: {
     color: colors.accentPressed,
   },
-  pronunciation: {
+  metadata: {
     color: colors.textMuted,
     fontSize: 18,
     marginTop: spacing.xs,
+  },
+  note: {
+    color: colors.textMuted,
+    fontSize: 15,
+    lineHeight: 22,
+    marginTop: spacing.sm,
   },
   secondaryButton: {
     alignItems: 'center',
