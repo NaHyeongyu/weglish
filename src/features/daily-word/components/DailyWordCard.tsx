@@ -1,27 +1,17 @@
-import { useEffect, useState } from 'react';
-import {
-  LayoutAnimation,
-  Platform,
-  Pressable,
-  StyleSheet,
-  TextInput,
-  UIManager,
-  View,
-} from 'react-native';
+import { useState } from 'react';
+import { StyleSheet, TextInput, View } from 'react-native';
 
 import {
   type CategoryBadgeTone,
   getCategoryBadgeTone,
   getCategoryLabel,
 } from './categoryMeta';
+import { WordExpressionCard } from './WordExpressionCard';
+import { WordTipCard } from './WordTipCard';
 import type { DailyWord } from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
-import { AppText, CopyableText, SpeechButton } from '../../../shared/ui';
-
-if (Platform.OS === 'android') {
-  UIManager.setLayoutAnimationEnabledExperimental?.(true);
-}
+import { AppText } from '../../../shared/ui';
 
 type DailyWordCardProps = {
   applicationSentence: string;
@@ -42,19 +32,8 @@ export function DailyWordCard({
 }: DailyWordCardProps) {
   const [isApplicationInputFocused, setIsApplicationInputFocused] =
     useState(false);
-  const [isTipExpanded, setIsTipExpanded] = useState(false);
   const applicationLength = applicationSentence.length;
   const tipText = buildWhenAndHowText(word);
-  const canToggleTip = tipText.length > 70;
-
-  useEffect(() => {
-    setIsTipExpanded(false);
-  }, [word.id]);
-
-  const handleToggleTip = () => {
-    LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
-    setIsTipExpanded(value => !value);
-  };
 
   return (
     <View style={styles.container}>
@@ -79,95 +58,14 @@ export function DailyWordCard({
         </View>
       </View>
 
-      <View style={[styles.expressionGroup, styles.heroShadow]}>
-        <View style={styles.heroCard}>
-          <View style={styles.wordBlock}>
-            <View style={styles.wordTextWrap}>
-              <CopyableText
-                numberOfLines={2}
-                onCopyText={onCopyText}
-                style={styles.wordText}
-                variant="title"
-              >
-                {word.phrase}
-              </CopyableText>
-            </View>
-            <SpeechButton
-              accessibilityLabel={`${word.phrase} 발음 듣기`}
-              onSpeakText={onSpeakText}
-              size="regular"
-              style={styles.wordSpeechButton}
-              text={word.phrase}
-            />
-          </View>
-          <AppText color="textStrong" style={styles.meaning} variant="body">
-            {word.meaningKo}
-          </AppText>
-        </View>
-
-        <View style={styles.connectedExampleCard}>
-          <View style={styles.cardHeader}>
-            <SectionLabel icon="↳" label="Example" tone="accent" />
-          </View>
-          <View style={styles.exampleTextRow}>
-            <View style={styles.exampleSentence}>
-              <CopyableText
-                color="textPrimary"
-                onCopyText={onCopyText}
-                style={styles.exampleText}
-                variant="bodyStrong"
-              >
-                {word.example}
-              </CopyableText>
-            </View>
-            <SpeechButton
-              accessibilityLabel="예문 발음 듣기"
-              onSpeakText={onSpeakText}
-              size="small"
-              style={styles.exampleSpeechButton}
-              text={word.example}
-            />
-          </View>
-          <AppText color="textMuted" style={styles.exampleKo} variant="body">
-            {word.exampleKo}
-          </AppText>
-        </View>
-      </View>
+      <WordExpressionCard
+        onCopyText={onCopyText}
+        onSpeakText={onSpeakText}
+        word={word}
+      />
 
       <View style={styles.infoSection}>
-        <View style={styles.tipCard}>
-          <View style={styles.sectionHeader}>
-            <SectionLabel icon="i" label="Tip" />
-          </View>
-          <AppText
-            color="textSecondary"
-            ellipsizeMode="tail"
-            numberOfLines={canToggleTip && !isTipExpanded ? 2 : undefined}
-            style={styles.guideText}
-            variant="body"
-          >
-            {tipText}
-          </AppText>
-          {canToggleTip ? (
-            <Pressable
-              accessibilityLabel={isTipExpanded ? 'Tip 접기' : 'Tip 더보기'}
-              accessibilityRole="button"
-              onPress={handleToggleTip}
-              style={({ pressed }) => [
-                styles.tipToggleButton,
-                pressed && styles.tipTogglePressed,
-              ]}
-            >
-              <AppText
-                color="textPrimary"
-                style={styles.tipToggleText}
-                variant="label"
-              >
-                {isTipExpanded ? '접기' : '더보기'}
-              </AppText>
-            </Pressable>
-          ) : null}
-        </View>
+        <WordTipCard collapsible resetKey={word.id} text={tipText} />
       </View>
 
       <View style={styles.infoSection}>
@@ -227,7 +125,9 @@ function SectionLabel({ icon, label, tone = 'muted' }: SectionLabelProps) {
         >
           {icon}
         </AppText>
-      ) : null}
+      ) : (
+        <View style={[styles.sectionLabelDot, labelDotToneStyles[tone]]} />
+      )}
       <AppText
         style={[styles.sectionLabel, labelToneStyles[tone]]}
         variant="label"
@@ -296,11 +196,11 @@ function splitBadgeLabel(label: string) {
   };
 }
 
-function buildWhenAndHowText(word: DailyWord) {
+export function buildWhenAndHowText(word: DailyWord) {
   const usageNuance = word.usageNuance.trim();
 
   if (usageNuance) {
-    return `${usageNuance} ${buildPatternText(word)}`;
+    return usageNuance;
   }
 
   return `${buildUsageText(word)} ${buildPatternText(word)}`;
@@ -625,11 +525,11 @@ const styles = StyleSheet.create({
     lineHeight: 22,
   },
   connectedExampleCard: {
-    borderTopColor: '#EDF1F5',
+    backgroundColor: colors.surface,
+    borderTopColor: colors.border,
     borderTopWidth: StyleSheet.hairlineWidth,
-    gap: spacing.sm,
-    paddingHorizontal: spacing.xl,
-    paddingVertical: spacing.md,
+    gap: spacing.xs,
+    padding: spacing.base,
   },
   exampleText: {
     flex: 1,
@@ -637,16 +537,16 @@ const styles = StyleSheet.create({
     lineHeight: 25,
   },
   exampleSentence: {
-    alignItems: 'center',
     flex: 1,
+    minWidth: 0,
   },
   exampleSpeechButton: {
-    transform: [{ translateY: 1 }],
+    transform: [{ translateY: 0 }],
   },
   exampleTextRow: {
     alignItems: 'center',
     flexDirection: 'row',
-    gap: spacing.s,
+    gap: spacing.sm,
   },
   infoSection: {
     gap: spacing.xs,
@@ -737,6 +637,11 @@ const styles = StyleSheet.create({
     letterSpacing: 0,
     lineHeight: 19,
   },
+  sectionLabelDot: {
+    borderRadius: 4,
+    height: 8,
+    width: 8,
+  },
   sectionIcon: {
     fontSize: 17,
     fontWeight: '800',
@@ -804,5 +709,17 @@ const labelToneStyles = StyleSheet.create({
   },
   warning: {
     color: '#B45309',
+  },
+});
+
+const labelDotToneStyles = StyleSheet.create({
+  accent: {
+    backgroundColor: colors.accentPressed,
+  },
+  muted: {
+    backgroundColor: colors.textMuted,
+  },
+  warning: {
+    backgroundColor: '#F5B800',
   },
 });

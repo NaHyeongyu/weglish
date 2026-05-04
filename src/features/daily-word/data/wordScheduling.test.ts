@@ -5,6 +5,7 @@ import {
   createInitialProgress,
   ensureTodayWord,
   getWordStatus,
+  moveWordToPending,
   selectNextTodayWord,
   setApplicationSentence,
   setSelectedCategories,
@@ -39,8 +40,8 @@ describe('word scheduling', () => {
     expect(wordBank).toHaveLength(1290);
     expect(ids.size).toBe(wordBank.length);
     expect(categoryCounts).toEqual({
-      Basic: 270,
-      Daily: 500,
+      Basic: 249,
+      Daily: 521,
       Travel: 70,
       Work: 450,
     });
@@ -140,6 +141,21 @@ describe('word scheduling', () => {
     );
 
     progress = setApplicationSentence(progress, wordId, '');
+    expect(progress.applicationSentences[wordId]).toBeUndefined();
+  });
+
+  it('clears the application sentence when a completed word returns to pending', () => {
+    let progress = createProgressWithAllCategories('retry-clears-sentence');
+
+    progress = ensureTodayWord(progress, testDate(0));
+    const wordId = progress.todayWordId;
+    progress = setApplicationSentence(progress, wordId, 'I will look into it.');
+    progress = setWordStatus(progress, wordId, 'achieve', testDate(1));
+
+    progress = moveWordToPending(progress, wordId);
+
+    expect(getWordStatus(progress, wordId)).toBe('pending');
+    expect(progress.achievedDates[wordId]).toBeUndefined();
     expect(progress.applicationSentences[wordId]).toBeUndefined();
   });
 

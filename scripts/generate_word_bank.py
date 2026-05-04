@@ -9,8 +9,8 @@ from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "weglish_v1_dataset_4_categories.xlsx"
-SOURCE_SHEET = "App Dataset 4 Categories"
+SOURCE = ROOT / "weglish_v1_app_dataset_cleaned_no_notes.xlsx"
+SOURCE_SHEET = "App Dataset"
 OUTPUT = ROOT / "src/features/daily-word/data/wordBank.generated.ts"
 NS = {
     "a": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
@@ -115,8 +115,7 @@ def main() -> None:
         "Level",
         "Main Sentence",
         "Sentence Meaning",
-        "Usage Nuance / Situation (KO)",
-        "Notes",
+        "Tip (KO)",
     ]
     missing_headers = [header for header in required_headers if header not in index]
     if missing_headers:
@@ -153,8 +152,8 @@ def main() -> None:
                 "level": get_row_value(row, "Level"),
                 "example": get_row_value(row, "Main Sentence"),
                 "exampleKo": get_row_value(row, "Sentence Meaning"),
-                "usageNuance": get_row_value(row, "Usage Nuance / Situation (KO)"),
-                "note": get_row_value(row, "Notes"),
+                "usageNuance": get_row_value(row, "Tip (KO)"),
+                "note": "",
             }
         )
 

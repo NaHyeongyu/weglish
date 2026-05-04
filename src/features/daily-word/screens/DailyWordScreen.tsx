@@ -1,7 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ClipboardStatic } from 'react-native';
 import {
-  ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
   Pressable,
@@ -20,13 +19,14 @@ import {
   getCategoryLabel,
 } from '../components/categoryMeta';
 import { DailyWordCard } from '../components/DailyWordCard';
+import { DailyWordLoadingState } from '../components/DailyWordLoadingState';
 import {
   type DailyWordView,
   SegmentedControl,
 } from '../components/SegmentedControl';
 import { ReviewWordList } from '../components/ReviewWordList';
 import { useWordProgress } from '../hooks/useWordProgress';
-import type { CategoryOption } from '../model/DailyWord';
+import type { AchievedWordGroup, CategoryOption } from '../model/DailyWord';
 import { speakEnglish } from '../../../shared/native/englishSpeech';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
@@ -60,8 +60,10 @@ export function DailyWordScreen() {
     updateSelectedCategories,
   } = useWordProgress();
   const shouldCenterContent =
-    isLoading ||
-    (!needsCategorySelection && activeView === 'today' && !todayWord);
+    !isLoading &&
+    !needsCategorySelection &&
+    activeView === 'today' &&
+    !todayWord;
   const keyboardBehavior = Platform.OS === 'ios' ? 'padding' : 'height';
   const bottomNavPadding = insets.bottom;
   const floatingActionBottom = bottomNavPadding + 68;
@@ -154,6 +156,12 @@ export function DailyWordScreen() {
 
     markAchieved(todayWord.id, todayApplicationSentence);
   }, [markAchieved, todayApplicationSentence, todayWord]);
+  const handleContentRequestPress = useCallback(() => {
+    showToast('콘텐츠 추가 요청은 곧 연결할게요.');
+  }, [showToast]);
+  const handleDeveloperSupportPress = useCallback(() => {
+    showToast('개발자 후원은 곧 연결할게요.');
+  }, [showToast]);
 
   return (
     <SafeAreaView edges={['top', 'left', 'right']} style={styles.safeArea}>
@@ -169,12 +177,12 @@ export function DailyWordScreen() {
             ]}
           >
             {isLoading ? (
-              <View style={styles.loading}>
-                <ActivityIndicator color={colors.accent} />
-                <AppText color="textMuted" variant="label">
-                  오늘의 표현을 고르는 중
-                </AppText>
-              </View>
+              <ScrollView
+                contentContainerStyle={styles.loadingContent}
+                showsVerticalScrollIndicator={false}
+              >
+                <DailyWordLoadingState />
+              </ScrollView>
             ) : needsCategorySelection ? (
               <ScrollView
                 contentContainerStyle={styles.selectionContent}
@@ -223,7 +231,6 @@ export function DailyWordScreen() {
                 inProgressWords={inProgressWords}
                 onAddCategory={handleAddCategory}
                 onCopyText={handleCopyText}
-                onMarkAchieved={markAchieved}
                 onMoveToPending={moveToPending}
                 onSpeakText={handleSpeakText}
                 pendingCount={pendingCount}
@@ -232,6 +239,9 @@ export function DailyWordScreen() {
             ) : (
               <MyPage
                 achievedCount={achievedWords.length}
+                achievedWordGroups={achievedWordGroups}
+                onContentRequestPress={handleContentRequestPress}
+                onDeveloperSupportPress={handleDeveloperSupportPress}
                 pendingCount={pendingCount}
                 selectedCategories={selectedCategories}
                 totalCount={totalCount}
@@ -246,7 +256,7 @@ export function DailyWordScreen() {
               onSecondaryPress={handleTodaySecondaryPress}
             />
           ) : null}
-          {needsCategorySelection ? null : (
+          {isLoading || needsCategorySelection ? null : (
             <SegmentedControl
               activeView={activeView}
               onChange={setActiveView}
@@ -272,6 +282,9 @@ export function DailyWordScreen() {
 
 type MyPageProps = {
   achievedCount: number;
+  achievedWordGroups: AchievedWordGroup[];
+  onContentRequestPress: () => void;
+  onDeveloperSupportPress: () => void;
   pendingCount: number;
   selectedCategories: string[];
   totalCount: number;
@@ -346,10 +359,18 @@ function TodayActionBar({
 
 function MyPage({
   achievedCount,
+  achievedWordGroups,
+  onContentRequestPress,
+  onDeveloperSupportPress,
   pendingCount,
   selectedCategories,
   totalCount,
 }: MyPageProps) {
+  const activityWeeks = useMemo(
+    () => buildActivityWeeks(achievedWordGroups),
+    [achievedWordGroups],
+  );
+
   return (
     <ScrollView
       contentContainerStyle={styles.myPageContent}
@@ -360,6 +381,22 @@ function MyPage({
           마이페이지
         </AppText>
       </View>
+
+      <View style={styles.myPageCompletionCard}>
+        <View>
+          <AppText color="textMuted" variant="label">
+            학습 완료
+          </AppText>
+          <View style={styles.completionCountRow}>
+            <AppText style={styles.completionCount}>{achievedCount}</AppText>
+            <AppText color="textSecondary" style={styles.completionUnit}>
+              개
+            </AppText>
+          </View>
+        </View>
+      </View>
+
+      <LearningGrass activityWeeks={activityWeeks} />
 
       <View style={styles.myPageSummary}>
         <MyPageStat label="학습 범위" value={totalCount} />
@@ -377,7 +414,139 @@ function MyPage({
           ))}
         </View>
       </View>
+
+      <View style={styles.myPageSection}>
+        <AppText color="textStrong" variant="sectionTitle">
+          더 보기
+        </AppText>
+        <View style={styles.myPageActionList}>
+          <MyPageActionButton
+            description="필요한 표현이나 카테고리를 알려주세요."
+            icon="+"
+            label="콘텐츠 추가 요청"
+            onPress={onContentRequestPress}
+          />
+          <MyPageActionButton
+            description="앱을 계속 다듬는 데 힘이 됩니다."
+            icon="♡"
+            label="개발자 후원"
+            onPress={onDeveloperSupportPress}
+          />
+        </View>
+      </View>
     </ScrollView>
+  );
+}
+
+type ActivityDay = {
+  count: number;
+  dateKey: string;
+  isFuture: boolean;
+  isToday: boolean;
+};
+
+type ActivityWeek = {
+  days: ActivityDay[];
+  key: string;
+  monthLabel: string;
+};
+
+type LearningGrassProps = {
+  activityWeeks: ActivityWeek[];
+};
+
+function LearningGrass({ activityWeeks }: LearningGrassProps) {
+  const [selectedDay, setSelectedDay] = useState<ActivityDay | null>(null);
+
+  return (
+    <View style={styles.grassCard}>
+      <View style={styles.grassHeader}>
+        <AppText color="textStrong" variant="sectionTitle">
+          학습 잔디
+        </AppText>
+        <View style={styles.grassLegend}>
+          <AppText color="textMuted" variant="caption">
+            적음
+          </AppText>
+          {[0, 1, 2, 4].map(count => (
+            <View
+              key={count}
+              style={[
+                styles.grassLegendCell,
+                { backgroundColor: getActivityColor(count, false) },
+              ]}
+            />
+          ))}
+          <AppText color="textMuted" variant="caption">
+            많음
+          </AppText>
+        </View>
+      </View>
+      <View style={styles.grassMonthRow}>
+        {activityWeeks.map(week => (
+          <AppText
+            color="textMuted"
+            key={week.key}
+            numberOfLines={1}
+            style={styles.grassMonthLabel}
+            variant="caption"
+          >
+            {week.monthLabel}
+          </AppText>
+        ))}
+      </View>
+      <View style={styles.grassGrid}>
+        {activityWeeks.map(week => (
+          <View key={week.key} style={styles.grassWeek}>
+            {week.days.map(day => (
+              <Pressable
+                accessibilityLabel={`${formatActivityDateLabel(day.dateKey)} ${
+                  day.count
+                }개 완료`}
+                accessibilityRole="button"
+                key={day.dateKey}
+                onPress={() => setSelectedDay(day)}
+                style={[
+                  styles.grassCell,
+                  {
+                    backgroundColor: getActivityColor(day.count, day.isFuture),
+                  },
+                  day.isToday && styles.grassCellToday,
+                  selectedDay?.dateKey === day.dateKey &&
+                    styles.grassCellSelected,
+                ]}
+              />
+            ))}
+          </View>
+        ))}
+      </View>
+      {selectedDay ? (
+        <View style={styles.grassSelectedInfo}>
+          <View
+            style={[
+              styles.grassSelectedDot,
+              {
+                backgroundColor: getActivityColor(
+                  selectedDay.count,
+                  selectedDay.isFuture,
+                ),
+              },
+            ]}
+          />
+          <AppText color="textSecondary" style={styles.grassSelectedText}>
+            {formatActivityDateLabel(selectedDay.dateKey)} · {selectedDay.count}
+            개 완료
+          </AppText>
+        </View>
+      ) : (
+        <View style={styles.grassSelectedInfo}>
+          <View style={styles.grassSelectedDotEmpty} />
+          <AppText color="textMuted" style={styles.grassSelectedText}>
+            칸을 누르면 날짜별 완료 수를 볼 수 있어요.
+          </AppText>
+        </View>
+      )}
+    </View>
   );
 }
 
@@ -419,6 +588,167 @@ function SelectedCategoryPill({ category }: Pick<CategoryOption, 'category'>) {
   );
 }
 
+type MyPageActionButtonProps = {
+  description: string;
+  icon: string;
+  label: string;
+  onPress: () => void;
+};
+
+function MyPageActionButton({
+  description,
+  icon,
+  label,
+  onPress,
+}: MyPageActionButtonProps) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      onPress={onPress}
+      style={({ pressed }) => [
+        styles.myPageActionButton,
+        pressed && styles.floatingActionPressed,
+      ]}
+    >
+      <View style={styles.myPageActionIcon}>
+        <AppText color="accentPressed" style={styles.myPageActionIconText}>
+          {icon}
+        </AppText>
+      </View>
+      <View style={styles.myPageActionText}>
+        <AppText color="textPrimary" variant="bodyStrong">
+          {label}
+        </AppText>
+        <AppText color="textMuted" variant="caption">
+          {description}
+        </AppText>
+      </View>
+      <View style={styles.myPageActionChevron} />
+    </Pressable>
+  );
+}
+
+function buildActivityWeeks(groups: AchievedWordGroup[]): ActivityWeek[] {
+  const countsByDate = groups.reduce<Record<string, number>>(
+    (counts, group) => {
+      counts[group.date] = (counts[group.date] ?? 0) + group.words.length;
+      return counts;
+    },
+    {},
+  );
+  const today = startOfDay(new Date());
+  const startDate = addDays(startOfWeek(today), -77);
+
+  return Array.from({ length: 12 }, (_, weekIndex) => {
+    const weekStart = addDays(startDate, weekIndex * 7);
+    const days = Array.from({ length: 7 }, (_day, dayIndex) => {
+      const date = addDays(weekStart, dayIndex);
+      const dateKey = getDateKey(date);
+
+      return {
+        count: countsByDate[dateKey] ?? 0,
+        dateKey,
+        isFuture: date.getTime() > today.getTime(),
+        isToday: dateKey === getDateKey(today),
+      };
+    });
+
+    return {
+      key: getDateKey(weekStart),
+      days,
+      monthLabel: getWeekMonthLabel(days, weekIndex),
+    };
+  });
+}
+
+function getActivityColor(count: number, isFuture: boolean) {
+  if (isFuture) {
+    return '#EEF1F4';
+  }
+
+  if (count >= 4) {
+    return '#1F7A3F';
+  }
+
+  if (count >= 3) {
+    return '#35A85C';
+  }
+
+  if (count >= 2) {
+    return '#72C98D';
+  }
+
+  if (count >= 1) {
+    return '#B7E3C4';
+  }
+
+  return colors.gray100;
+}
+
+function startOfDay(date: Date) {
+  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+}
+
+function startOfWeek(date: Date) {
+  return addDays(date, -date.getDay());
+}
+
+function addDays(date: Date, days: number) {
+  const nextDate = new Date(date);
+  nextDate.setDate(date.getDate() + days);
+  return nextDate;
+}
+
+function getDateKey(date: Date) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+
+  return `${year}-${month}-${day}`;
+}
+
+function getWeekMonthLabel(days: ActivityDay[], weekIndex: number) {
+  const firstDayOfMonth = days.find(day => {
+    const date = parseDateKey(day.dateKey);
+    return date?.getDate() === 1;
+  });
+
+  if (firstDayOfMonth) {
+    return formatMonthLabel(firstDayOfMonth.dateKey);
+  }
+
+  if (weekIndex === 0) {
+    return formatMonthLabel(days[0].dateKey);
+  }
+
+  return '';
+}
+
+function formatMonthLabel(dateKey: string) {
+  const date = parseDateKey(dateKey);
+
+  if (!date) {
+    return '';
+  }
+
+  return `${date.getMonth() + 1}월`;
+}
+
+function formatActivityDateLabel(dateKey: string) {
+  const [year, month, day] = dateKey.split('-');
+  return `${Number(year)}년 ${Number(month)}월 ${Number(day)}일`;
+}
+
+function parseDateKey(dateKey: string) {
+  const [year, month, day] = dateKey.split('-').map(Number);
+
+  if (!year || !month || !day) {
+    return null;
+  }
+
+  return new Date(year, month - 1, day);
+}
+
 function writeToClipboard(text: string) {
   const { Clipboard } = require('react-native') as {
     Clipboard: ClipboardStatic;
@@ -453,10 +783,31 @@ const styles = StyleSheet.create({
   contentTop: {
     paddingTop: 0,
   },
+  completionCount: {
+    color: colors.textPrimary,
+    fontSize: 42,
+    fontWeight: '800',
+    lineHeight: 48,
+  },
+  completionCountRow: {
+    alignItems: 'flex-end',
+    flexDirection: 'row',
+    gap: spacing.xxs,
+    marginTop: spacing.xs,
+  },
+  completionUnit: {
+    fontSize: 16,
+    fontWeight: '700',
+    lineHeight: 25,
+    paddingBottom: 5,
+  },
   loading: {
     alignItems: 'center',
     gap: spacing.sm,
     justifyContent: 'center',
+  },
+  loadingContent: {
+    paddingBottom: 96,
   },
   myPageCategoryGrid: {
     flexDirection: 'row',
@@ -464,11 +815,66 @@ const styles = StyleSheet.create({
     gap: spacing.s,
     marginTop: spacing.s,
   },
+  myPageActionButton: {
+    alignItems: 'center',
+    backgroundColor: colors.surface,
+    borderColor: colors.border,
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    gap: spacing.sm,
+    minHeight: 74,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
+  },
+  myPageActionChevron: {
+    borderRightColor: colors.textMuted,
+    borderRightWidth: 2,
+    borderTopColor: colors.textMuted,
+    borderTopWidth: 2,
+    height: 9,
+    marginRight: spacing.xxs,
+    transform: [{ rotate: '45deg' }],
+    width: 9,
+  },
+  myPageActionIcon: {
+    alignItems: 'center',
+    backgroundColor: colors.accentSoft,
+    borderRadius: 16,
+    height: 32,
+    justifyContent: 'center',
+    width: 32,
+  },
+  myPageActionIconText: {
+    fontSize: 17,
+    fontWeight: '800',
+    lineHeight: 20,
+  },
+  myPageActionList: {
+    gap: spacing.xs,
+    marginTop: spacing.s,
+  },
+  myPageActionText: {
+    flex: 1,
+    gap: spacing.xxs,
+    minWidth: 0,
+  },
   myPageContent: {
     paddingBottom: 96,
   },
   myPageHeader: {
     marginBottom: spacing.lg,
+  },
+  myPageCompletionCard: {
+    alignItems: 'flex-start',
+    backgroundColor: colors.surface,
+    borderColor: colors.border,
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: spacing.sm,
+    padding: spacing.base,
   },
   myPageSection: {
     marginTop: spacing.xl,
@@ -497,6 +903,92 @@ const styles = StyleSheet.create({
     minHeight: 30,
     paddingHorizontal: spacing.s,
     paddingVertical: spacing.xxs,
+  },
+  grassCard: {
+    backgroundColor: colors.surface,
+    borderColor: colors.border,
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
+    gap: spacing.base,
+    marginBottom: spacing.sm,
+    padding: spacing.base,
+  },
+  grassCell: {
+    borderRadius: 3,
+    height: 12,
+    width: 12,
+  },
+  grassCellToday: {
+    borderColor: colors.accentPressed,
+    borderWidth: 1.5,
+  },
+  grassCellSelected: {
+    borderColor: colors.gray900,
+    borderWidth: 1.5,
+  },
+  grassGrid: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: 5,
+    justifyContent: 'space-between',
+  },
+  grassHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: spacing.sm,
+    justifyContent: 'space-between',
+  },
+  grassLegend: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: 5,
+  },
+  grassLegendCell: {
+    borderRadius: 3,
+    height: 10,
+    width: 10,
+  },
+  grassMonthLabel: {
+    fontSize: 10,
+    height: 14,
+    lineHeight: 14,
+    overflow: 'visible',
+    width: 12,
+  },
+  grassMonthRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: 5,
+    justifyContent: 'space-between',
+    marginBottom: -spacing.xs,
+  },
+  grassSelectedDot: {
+    borderRadius: 4,
+    height: 8,
+    width: 8,
+  },
+  grassSelectedDotEmpty: {
+    backgroundColor: colors.gray200,
+    borderRadius: 4,
+    height: 8,
+    width: 8,
+  },
+  grassSelectedInfo: {
+    alignItems: 'center',
+    backgroundColor: colors.gray50,
+    borderRadius: 8,
+    flexDirection: 'row',
+    gap: spacing.xs,
+    minHeight: 36,
+    paddingHorizontal: spacing.sm,
+  },
+  grassSelectedText: {
+    flex: 1,
+    fontSize: 13,
+    lineHeight: 18,
+  },
+  grassWeek: {
+    gap: 5,
   },
   copyToast: {
     alignSelf: 'center',

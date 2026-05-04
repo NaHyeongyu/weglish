@@ -215,6 +215,17 @@ export function setApplicationSentence(
   };
 }
 
+export function moveWordToPending(
+  progress: WordProgress,
+  wordId: string,
+): WordProgress {
+  return setApplicationSentence(
+    setWordStatus(progress, wordId, 'pending'),
+    wordId,
+    '',
+  );
+}
+
 export function setSelectedCategories(
   progress: WordProgress,
   categories: string[],

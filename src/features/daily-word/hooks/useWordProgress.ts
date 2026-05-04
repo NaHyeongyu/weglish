@@ -7,6 +7,7 @@ import {
   getCategoryOptions,
   getWordById,
   getWordStatus,
+  moveWordToPending,
   selectNextTodayWord,
   setApplicationSentence,
   setSelectedCategories,
@@ -90,11 +91,7 @@ export function useWordProgress() {
   const moveToPending = useCallback(
     (wordId: string) => {
       updateProgress(currentProgress => {
-        const progressWithStatus = setWordStatus(
-          currentProgress,
-          wordId,
-          'pending',
-        );
+        const progressWithStatus = moveWordToPending(currentProgress, wordId);
 
         return currentProgress.todayWordId === wordId
           ? selectNextTodayWord(progressWithStatus)
