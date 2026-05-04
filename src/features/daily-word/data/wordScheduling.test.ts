@@ -5,6 +5,7 @@ import {
   createInitialProgress,
   ensureTodayWord,
   getWordStatus,
+  selectNextTodayWord,
   setApplicationSentence,
   setSelectedCategories,
   setWordStatus,
@@ -58,17 +59,20 @@ describe('word scheduling', () => {
     const selectedIds = new Set<string>();
 
     for (let offset = 0; offset < 40; offset += 1) {
-      progress = ensureTodayWord(progress, testDate(offset));
+      progress =
+        offset === 0
+          ? ensureTodayWord(progress, testDate(offset))
+          : selectNextTodayWord(progress, testDate(offset));
 
       expect(selectedIds.has(progress.todayWordId)).toBe(false);
       selectedIds.add(progress.todayWordId);
-      expect(getWordStatus(progress, progress.todayWordId)).toBe('again');
+      expect(getWordStatus(progress, progress.todayWordId)).toBe('pending');
     }
 
     expect(selectedIds.size).toBe(40);
   });
 
-  it('moves achieved words back into the pending daily pool', () => {
+  it('moves achieved words into completed and back into the pending pool', () => {
     let progress = createProgressWithAllCategories('status-test-seed');
 
     progress = ensureTodayWord(progress, testDate(0));
@@ -92,18 +96,27 @@ describe('word scheduling', () => {
       words: [expect.objectContaining({ id: wordId })],
     });
 
-    progress = setWordStatus(progress, wordId, 'again');
-    expect(getWordStatus(progress, wordId)).toBe('again');
-    expect(progress.achievedDates[wordId]).toBeUndefined();
-
     progress = setWordStatus(progress, wordId, 'pending');
     const lists = buildWordLists(progress);
 
     expect(getWordStatus(progress, wordId)).toBe('pending');
     expect(progress.achievedDates[wordId]).toBeUndefined();
-    expect(progress.servedIds.includes(wordId)).toBe(false);
-    expect(lists.againWords.some(word => word.id === wordId)).toBe(false);
+    expect(lists.againWords.some(word => word.id === wordId)).toBe(true);
     expect(lists.achievedWords.some(word => word.id === wordId)).toBe(false);
+  });
+
+  it('advances to another pending word after completing the current word', () => {
+    let progress = createProgressWithAllCategories('advance-test-seed');
+
+    progress = ensureTodayWord(progress, testDate(0));
+    const firstWordId = progress.todayWordId;
+
+    progress = setWordStatus(progress, firstWordId, 'achieve', testDate(0));
+    progress = selectNextTodayWord(progress, testDate(0));
+
+    expect(getWordStatus(progress, firstWordId)).toBe('achieve');
+    expect(progress.todayWordId).not.toBe(firstWordId);
+    expect(getWordStatus(progress, progress.todayWordId)).toBe('pending');
   });
 
   it('stores and clears application sentences by word id', () => {

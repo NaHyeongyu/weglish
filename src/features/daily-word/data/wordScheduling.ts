@@ -50,59 +50,66 @@ export function ensureTodayWord(
 ): WordProgress {
   const todayDate = getTodayDateKey(date);
   const normalizedProgress = normalizeProgress(progress);
-  const eligibleWords = getEligibleWords(normalizedProgress);
+  const pendingWords = getPendingWords(normalizedProgress);
 
-  if (eligibleWords.length === 0) {
+  if (pendingWords.length === 0) {
     return {
       ...normalizedProgress,
       todayDate: '',
       todayWordId: '',
-      servedIds: [],
     };
   }
 
+  const currentWord = wordById.get(normalizedProgress.todayWordId);
   if (
-    normalizedProgress.todayDate === todayDate &&
-    wordById.has(normalizedProgress.todayWordId)
+    currentWord !== undefined &&
+    isEligibleWord(normalizedProgress, currentWord) &&
+    getWordStatus(normalizedProgress, currentWord.id) !== 'achieve'
   ) {
-    return normalizedProgress;
+    return {
+      ...normalizedProgress,
+      todayDate,
+    };
   }
 
   const servedIdSet = new Set(normalizedProgress.servedIds);
   let nextServedIds = normalizedProgress.servedIds;
-  let pendingCandidates = eligibleWords.filter(
-    word =>
-      getWordStatus(normalizedProgress, word.id) === 'pending' &&
-      !servedIdSet.has(word.id),
+  let pendingCandidates = pendingWords.filter(
+    word => !servedIdSet.has(word.id),
   );
 
   if (pendingCandidates.length === 0) {
     nextServedIds = [];
-    pendingCandidates = eligibleWords.filter(
-      word => getWordStatus(normalizedProgress, word.id) === 'pending',
-    );
+    pendingCandidates = pendingWords;
   }
 
-  const fallbackCandidates = eligibleWords.filter(
-    word => getWordStatus(normalizedProgress, word.id) !== 'achieve',
-  );
-  const candidates =
-    pendingCandidates.length > 0 ? pendingCandidates : fallbackCandidates;
   const selectedWord =
-    chooseWord(candidates, normalizedProgress.seed, todayDate) ?? wordBank[0];
-
-  const statuses = { ...normalizedProgress.statuses };
-  if (statuses[selectedWord.id] === undefined) {
-    statuses[selectedWord.id] = 'again';
-  }
+    chooseWord(
+      pendingCandidates,
+      normalizedProgress.seed,
+      `${todayDate}:${nextServedIds.length}:${normalizedProgress.todayWordId}`,
+    ) ?? wordBank[0];
 
   return {
     ...normalizedProgress,
     todayDate,
     todayWordId: selectedWord.id,
     servedIds: uniqueIds([...nextServedIds, selectedWord.id]),
-    statuses,
   };
+}
+
+export function selectNextTodayWord(
+  progress: WordProgress,
+  date = new Date(),
+): WordProgress {
+  return ensureTodayWord(
+    {
+      ...progress,
+      todayDate: '',
+      todayWordId: '',
+    },
+    date,
+  );
 }
 
 export function getCategoryOptions(): CategoryOption[] {
@@ -125,11 +132,8 @@ export function getWordById(wordId: string): DailyWord | undefined {
 
 export function buildWordLists(progress: WordProgress) {
   const eligibleWords = getEligibleWords(progress);
-  const againWords = shuffleWords(
-    eligibleWords.filter(word => getWordStatus(progress, word.id) === 'again'),
-    progress.seed,
-    'again',
-  );
+  const pendingWords = getPendingWords(progress);
+  const againWords = shuffleWords(pendingWords, progress.seed, 'pending');
   const achievedWords = shuffleWords(
     eligibleWords.filter(
       word => getWordStatus(progress, word.id) === 'achieve',
@@ -137,11 +141,7 @@ export function buildWordLists(progress: WordProgress) {
     progress.seed,
     'achieve',
   );
-  const pendingCount = eligibleWords.reduce(
-    (count, word) =>
-      getWordStatus(progress, word.id) === 'pending' ? count + 1 : count,
-    0,
-  );
+  const pendingCount = pendingWords.length;
 
   return {
     achievedWordGroups: groupAchievedWordsByDate(achievedWords, progress),
@@ -172,7 +172,6 @@ export function setWordStatus(
     return {
       ...progress,
       achievedDates,
-      servedIds: progress.servedIds.filter(id => id !== wordId),
       statuses,
     };
   }
@@ -248,11 +247,20 @@ function normalizeProgress(progress: WordProgress): WordProgress {
   );
   const selectedCategorySet = new Set(selectedCategories);
   const statuses = Object.fromEntries(
-    Object.entries(progress.statuses).filter(
-      ([wordId, status]) =>
-        validWordIds.has(wordId) &&
-        (status === 'again' || status === 'achieve'),
-    ),
+    Object.entries(progress.statuses)
+      .filter(
+        ([wordId, status]) =>
+          validWordIds.has(wordId) &&
+          (status === 'again' || status === 'achieve'),
+      )
+      .map(([wordId, status]) => [
+        wordId,
+        status === 'again' ? undefined : status,
+      ])
+      .filter(
+        (entry): entry is [string, StoredLearningStatus] =>
+          entry[1] !== undefined,
+      ),
   ) as Record<string, StoredLearningStatus>;
   const applicationSentences = Object.fromEntries(
     Object.entries(progress.applicationSentences ?? {}).filter(
@@ -316,6 +324,16 @@ function getEligibleWords(progress: WordProgress) {
 
   const selectedCategorySet = new Set(progress.selectedCategories);
   return wordBank.filter(word => selectedCategorySet.has(word.category));
+}
+
+function getPendingWords(progress: WordProgress) {
+  return getEligibleWords(progress).filter(
+    word => getWordStatus(progress, word.id) !== 'achieve',
+  );
+}
+
+function isEligibleWord(progress: WordProgress, word: DailyWord) {
+  return progress.selectedCategories.includes(word.category);
 }
 
 function chooseWord(

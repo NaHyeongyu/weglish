@@ -145,12 +145,8 @@ export function DailyWordScreen() {
       return;
     }
 
-    if (isTodayAchieved) {
-      moveToPending(todayWord.id);
-    }
-
-    setActiveView('review');
-  }, [isTodayAchieved, moveToPending, todayWord]);
+    moveToPending(todayWord.id);
+  }, [moveToPending, todayWord]);
   const handleTodayAchievedPress = useCallback(() => {
     if (!todayWord) {
       return;

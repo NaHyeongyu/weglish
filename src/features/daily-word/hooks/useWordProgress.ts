@@ -7,6 +7,7 @@ import {
   getCategoryOptions,
   getWordById,
   getWordStatus,
+  selectNextTodayWord,
   setApplicationSentence,
   setSelectedCategories,
   setWordStatus,
@@ -72,7 +73,15 @@ export function useWordProgress() {
                 applicationSentence,
               );
 
-        return setWordStatus(progressWithSentence, wordId, 'achieve');
+        const progressWithStatus = setWordStatus(
+          progressWithSentence,
+          wordId,
+          'achieve',
+        );
+
+        return currentProgress.todayWordId === wordId
+          ? selectNextTodayWord(progressWithStatus)
+          : progressWithStatus;
       });
     },
     [updateProgress],
@@ -80,9 +89,17 @@ export function useWordProgress() {
 
   const moveToPending = useCallback(
     (wordId: string) => {
-      updateProgress(currentProgress =>
-        setWordStatus(currentProgress, wordId, 'pending'),
-      );
+      updateProgress(currentProgress => {
+        const progressWithStatus = setWordStatus(
+          currentProgress,
+          wordId,
+          'pending',
+        );
+
+        return currentProgress.todayWordId === wordId
+          ? selectNextTodayWord(progressWithStatus)
+          : progressWithStatus;
+      });
     },
     [updateProgress],
   );

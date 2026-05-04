@@ -156,8 +156,7 @@ function PendingReview({
   return (
     <View>
       <View style={styles.summaryStrip}>
-        <SummaryStat label="대기중" value={inProgressWords.length} />
-        <SummaryStat label="아직 안 본 표현" value={pendingCount} />
+        <SummaryStat label="대기중인 표현" value={pendingCount} />
       </View>
 
       <View style={styles.section}>
