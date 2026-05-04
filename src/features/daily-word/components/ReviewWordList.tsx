@@ -9,7 +9,13 @@ import type {
 } from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
-import { AppText, Button, CopyableText, Pill } from '../../../shared/ui';
+import {
+  AppText,
+  Button,
+  CopyableText,
+  Pill,
+  SpeechButton,
+} from '../../../shared/ui';
 
 type ReviewTab = 'pending' | 'achieved';
 
@@ -22,6 +28,7 @@ type ReviewWordListProps = {
   onCopyText: (text: string) => void;
   onMarkAchieved: (wordId: string) => void;
   onMoveToPending: (wordId: string) => void;
+  onSpeakText: (text: string) => void;
   pendingCount: number;
   unselectedCategoryOptions: CategoryOption[];
 };
@@ -35,6 +42,7 @@ export function ReviewWordList({
   onCopyText,
   onMarkAchieved,
   onMoveToPending,
+  onSpeakText,
   pendingCount,
   unselectedCategoryOptions,
 }: ReviewWordListProps) {
@@ -72,6 +80,7 @@ export function ReviewWordList({
           onAddCategory={onAddCategory}
           onCopyText={onCopyText}
           onMarkAchieved={onMarkAchieved}
+          onSpeakText={onSpeakText}
           pendingCount={pendingCount}
           unselectedCategoryOptions={unselectedCategoryOptions}
         />
@@ -81,6 +90,7 @@ export function ReviewWordList({
           applicationSentences={applicationSentences}
           onCopyText={onCopyText}
           onMoveToPending={onMoveToPending}
+          onSpeakText={onSpeakText}
         />
       )}
     </ScrollView>
@@ -128,6 +138,7 @@ type PendingReviewProps = {
   onAddCategory: (category: string) => void;
   onCopyText: (text: string) => void;
   onMarkAchieved: (wordId: string) => void;
+  onSpeakText: (text: string) => void;
   pendingCount: number;
   unselectedCategoryOptions: CategoryOption[];
 };
@@ -138,6 +149,7 @@ function PendingReview({
   onAddCategory,
   onCopyText,
   onMarkAchieved,
+  onSpeakText,
   pendingCount,
   unselectedCategoryOptions,
 }: PendingReviewProps) {
@@ -167,6 +179,7 @@ function PendingReview({
                 key={word.id}
                 onAction={() => onMarkAchieved(word.id)}
                 onCopyText={onCopyText}
+                onSpeakText={onSpeakText}
                 statusLabel="대기중"
                 word={word}
               />
@@ -211,6 +224,7 @@ type AchievedReviewProps = {
   applicationSentences: Record<string, string>;
   onCopyText: (text: string) => void;
   onMoveToPending: (wordId: string) => void;
+  onSpeakText: (text: string) => void;
 };
 
 function AchievedReview({
@@ -218,6 +232,7 @@ function AchievedReview({
   applicationSentences,
   onCopyText,
   onMoveToPending,
+  onSpeakText,
 }: AchievedReviewProps) {
   if (achievedWordGroups.length === 0) {
     return (
@@ -249,6 +264,7 @@ function AchievedReview({
                 key={word.id}
                 onAction={() => onMoveToPending(word.id)}
                 onCopyText={onCopyText}
+                onSpeakText={onSpeakText}
                 statusLabel="완료"
                 word={word}
               />
@@ -320,6 +336,7 @@ type WordListItemProps = {
   applicationSentence: string;
   onAction: () => void;
   onCopyText: (text: string) => void;
+  onSpeakText: (text: string) => void;
   statusLabel: string;
   word: DailyWord;
 };
@@ -329,6 +346,7 @@ function WordListItem({
   applicationSentence,
   onAction,
   onCopyText,
+  onSpeakText,
   statusLabel,
   word,
 }: WordListItemProps) {
@@ -345,6 +363,12 @@ function WordListItem({
             {word.phrase}
           </CopyableText>
           <Pill label={statusLabel} />
+          <SpeechButton
+            accessibilityLabel={`${word.phrase} 발음 듣기`}
+            onSpeakText={onSpeakText}
+            size="small"
+            text={word.phrase}
+          />
         </View>
         <AppText color="textSecondary" numberOfLines={2} variant="caption">
           {word.meaningKo}
@@ -433,7 +457,7 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
   content: {
-    paddingBottom: 140,
+    paddingBottom: 96,
   },
   emptyState: {
     backgroundColor: colors.surfaceMuted,
@@ -470,6 +494,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     flexDirection: 'row',
     gap: spacing.xs,
+    minHeight: 30,
   },
   list: {
     marginTop: spacing.xs,

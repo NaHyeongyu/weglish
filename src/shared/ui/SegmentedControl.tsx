@@ -2,7 +2,6 @@ import type { StyleProp, ViewStyle } from 'react-native';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { colors } from '../theme/colors';
-import { radii } from '../theme/radii';
 import { spacing } from '../theme/spacing';
 import { AppText } from './AppText';
 
@@ -37,7 +36,6 @@ export function SegmentedControl<Value extends string>({
             onPress={() => onChange(option.value)}
             style={({ pressed }) => [
               styles.option,
-              isActive && styles.optionActive,
               pressed && styles.optionPressed,
             ]}
           >
@@ -47,6 +45,12 @@ export function SegmentedControl<Value extends string>({
             >
               {option.label}
             </AppText>
+            <View
+              style={[
+                styles.activeIndicator,
+                isActive && styles.activeIndicatorVisible,
+              ]}
+            />
           </Pressable>
         );
       })}
@@ -55,22 +59,27 @@ export function SegmentedControl<Value extends string>({
 }
 
 const styles = StyleSheet.create({
+  activeIndicator: {
+    backgroundColor: 'transparent',
+    borderRadius: 999,
+    height: 3,
+    marginTop: spacing.xxs,
+    width: 18,
+  },
+  activeIndicatorVisible: {
+    backgroundColor: colors.accent,
+  },
   container: {
-    backgroundColor: colors.surfaceMuted,
-    borderRadius: radii.md,
+    borderTopColor: colors.border,
+    borderTopWidth: StyleSheet.hairlineWidth,
     flexDirection: 'row',
-    gap: spacing.xxs,
-    padding: spacing.xxs,
+    paddingTop: spacing.xxs,
   },
   option: {
     alignItems: 'center',
-    borderRadius: radii.sm,
     flex: 1,
     justifyContent: 'center',
     minHeight: 44,
-  },
-  optionActive: {
-    backgroundColor: colors.surface,
   },
   optionPressed: {
     opacity: 0.78,

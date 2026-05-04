@@ -1,23 +1,33 @@
-import { StyleSheet, TextInput, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import {
+  LayoutAnimation,
+  Platform,
+  Pressable,
+  StyleSheet,
+  TextInput,
+  UIManager,
+  View,
+} from 'react-native';
 
 import {
   type CategoryBadgeTone,
   getCategoryBadgeTone,
   getCategoryLabel,
 } from './categoryMeta';
-import type { DailyWord, LearningStatus } from '../model/DailyWord';
+import type { DailyWord } from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
-import { AppText, Button, CopyableText, Surface } from '../../../shared/ui';
+import { AppText, CopyableText, SpeechButton } from '../../../shared/ui';
+
+if (Platform.OS === 'android') {
+  UIManager.setLayoutAnimationEnabledExperimental?.(true);
+}
 
 type DailyWordCardProps = {
   applicationSentence: string;
   onApplicationSentenceChange: (sentence: string) => void;
   onCopyText: (text: string) => void;
-  onMarkAchieved: () => void;
-  onMoveToPending: () => void;
-  onOpenReview: () => void;
-  status: LearningStatus;
+  onSpeakText: (text: string) => void;
   todayDate: string;
   word: DailyWord;
 };
@@ -26,28 +36,40 @@ export function DailyWordCard({
   applicationSentence,
   onApplicationSentenceChange,
   onCopyText,
-  onMarkAchieved,
-  onMoveToPending,
-  onOpenReview,
-  status,
+  onSpeakText,
   todayDate,
   word,
 }: DailyWordCardProps) {
-  const isAchieved = status === 'achieve';
-  const handleSecondaryPress = () => {
-    if (isAchieved) {
-      onMoveToPending();
-    }
-    onOpenReview();
+  const [isApplicationInputFocused, setIsApplicationInputFocused] =
+    useState(false);
+  const [isTipExpanded, setIsTipExpanded] = useState(false);
+  const applicationLength = applicationSentence.length;
+  const tipText = buildWhenAndHowText(word);
+  const canToggleTip = tipText.length > 70;
+
+  useEffect(() => {
+    setIsTipExpanded(false);
+  }, [word.id]);
+
+  const handleToggleTip = () => {
+    LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
+    setIsTipExpanded(value => !value);
   };
 
   return (
     <View style={styles.container}>
       <View style={styles.headerRow}>
         <View style={styles.headerText}>
-          <AppText color="textSecondary" style={styles.dateText} variant="body">
-            {formatTodayDate(todayDate)}
-          </AppText>
+          <View style={styles.dateRow}>
+            <CalendarGlyph />
+            <AppText
+              color="textSecondary"
+              style={styles.dateText}
+              variant="body"
+            >
+              {formatTodayDate(todayDate)}
+            </AppText>
+          </View>
         </View>
         <View style={styles.headerPills}>
           <MetaBadge
@@ -57,80 +79,172 @@ export function DailyWordCard({
         </View>
       </View>
 
-      <View style={styles.wordBlock}>
-        <CopyableText
-          adjustsFontSizeToFit
-          minimumFontScale={0.78}
-          numberOfLines={1}
-          onCopyText={onCopyText}
-          style={styles.wordText}
-          variant="title"
-        >
-          {word.phrase}
-        </CopyableText>
-      </View>
-
-      <AppText color="textStrong" style={styles.meaning} variant="sectionTitle">
-        {word.meaningKo}
-      </AppText>
-
-      <Surface style={styles.exampleSurface}>
-        <View style={styles.exampleHeader}>
-          <View style={styles.exampleMarker} />
-          <AppText color="textMuted" variant="label">
-            EXAMPLE
+      <View style={[styles.expressionGroup, styles.heroShadow]}>
+        <View style={styles.heroCard}>
+          <View style={styles.wordBlock}>
+            <View style={styles.wordTextWrap}>
+              <CopyableText
+                numberOfLines={2}
+                onCopyText={onCopyText}
+                style={styles.wordText}
+                variant="title"
+              >
+                {word.phrase}
+              </CopyableText>
+            </View>
+            <SpeechButton
+              accessibilityLabel={`${word.phrase} 발음 듣기`}
+              onSpeakText={onSpeakText}
+              size="regular"
+              style={styles.wordSpeechButton}
+              text={word.phrase}
+            />
+          </View>
+          <AppText color="textStrong" style={styles.meaning} variant="body">
+            {word.meaningKo}
           </AppText>
         </View>
-        <CopyableText
-          color="textPrimary"
-          onCopyText={onCopyText}
-          variant="bodyStrong"
+
+        <View style={styles.connectedExampleCard}>
+          <View style={styles.cardHeader}>
+            <SectionLabel icon="↳" label="Example" tone="accent" />
+          </View>
+          <View style={styles.exampleTextRow}>
+            <View style={styles.exampleSentence}>
+              <CopyableText
+                color="textPrimary"
+                onCopyText={onCopyText}
+                style={styles.exampleText}
+                variant="bodyStrong"
+              >
+                {word.example}
+              </CopyableText>
+            </View>
+            <SpeechButton
+              accessibilityLabel="예문 발음 듣기"
+              onSpeakText={onSpeakText}
+              size="small"
+              style={styles.exampleSpeechButton}
+              text={word.example}
+            />
+          </View>
+          <AppText color="textMuted" style={styles.exampleKo} variant="body">
+            {word.exampleKo}
+          </AppText>
+        </View>
+      </View>
+
+      <View style={styles.infoSection}>
+        <View style={styles.tipCard}>
+          <View style={styles.sectionHeader}>
+            <SectionLabel icon="i" label="Tip" />
+          </View>
+          <AppText
+            color="textSecondary"
+            ellipsizeMode="tail"
+            numberOfLines={canToggleTip && !isTipExpanded ? 2 : undefined}
+            style={styles.guideText}
+            variant="body"
+          >
+            {tipText}
+          </AppText>
+          {canToggleTip ? (
+            <Pressable
+              accessibilityLabel={isTipExpanded ? 'Tip 접기' : 'Tip 더보기'}
+              accessibilityRole="button"
+              onPress={handleToggleTip}
+              style={({ pressed }) => [
+                styles.tipToggleButton,
+                pressed && styles.tipTogglePressed,
+              ]}
+            >
+              <AppText
+                color="textPrimary"
+                style={styles.tipToggleText}
+                variant="label"
+              >
+                {isTipExpanded ? '접기' : '더보기'}
+              </AppText>
+            </Pressable>
+          ) : null}
+        </View>
+      </View>
+
+      <View style={styles.infoSection}>
+        <View
+          style={[
+            styles.applicationInputBox,
+            isApplicationInputFocused && styles.applicationInputBoxFocused,
+          ]}
         >
-          {word.example}
-        </CopyableText>
-        <AppText color="textMuted" style={styles.exampleKo} variant="body">
-          {word.exampleKo}
+          <View style={styles.applicationInputHeader}>
+            <SectionLabel icon="✎" label="응용문장 만들기" tone="accent" />
+          </View>
+          <View style={styles.applicationInputInner}>
+            <TextInput
+              accessibilityLabel="응용문장 만들기"
+              autoCapitalize="sentences"
+              blurOnSubmit={false}
+              maxLength={200}
+              multiline
+              onBlur={() => setIsApplicationInputFocused(false)}
+              onChangeText={onApplicationSentenceChange}
+              onFocus={() => setIsApplicationInputFocused(true)}
+              placeholder="오늘 표현을 사용해서 내 문장을 만들어보세요."
+              placeholderTextColor={colors.textMuted}
+              returnKeyType="default"
+              style={styles.applicationInput}
+              textAlignVertical="top"
+              value={applicationSentence}
+            />
+            <AppText
+              color="textMuted"
+              style={styles.characterCount}
+              variant="caption"
+            >
+              {applicationLength} / 200
+            </AppText>
+          </View>
+        </View>
+      </View>
+    </View>
+  );
+}
+
+type SectionLabelProps = {
+  icon?: string;
+  label: string;
+  tone?: 'accent' | 'muted' | 'warning';
+};
+
+function SectionLabel({ icon, label, tone = 'muted' }: SectionLabelProps) {
+  return (
+    <View style={styles.sectionLabelRow}>
+      {icon ? (
+        <AppText
+          style={[styles.sectionIcon, labelToneStyles[tone]]}
+          variant="body"
+        >
+          {icon}
         </AppText>
-      </Surface>
+      ) : null}
+      <AppText
+        style={[styles.sectionLabel, labelToneStyles[tone]]}
+        variant="label"
+      >
+        {label}
+      </AppText>
+    </View>
+  );
+}
 
-      <Surface style={styles.guideSurface} variant="muted">
-        <GuideItem title="When and how" body={buildWhenAndHowText(word)} />
-      </Surface>
-
-      <Surface style={styles.applicationSurface}>
-        <AppText color="textMuted" variant="label">
-          응용문장 만들기
-        </AppText>
-        <TextInput
-          accessibilityLabel="응용문장 만들기"
-          autoCapitalize="sentences"
-          multiline
-          onChangeText={onApplicationSentenceChange}
-          placeholder="이 표현으로 내 문장을 써보세요."
-          placeholderTextColor={colors.textMuted}
-          returnKeyType="default"
-          style={styles.applicationInput}
-          textAlignVertical="top"
-          value={applicationSentence}
-        />
-      </Surface>
-
-      <View style={styles.actions}>
-        <Button
-          icon="↻"
-          label="한번 더 볼래요"
-          onPress={handleSecondaryPress}
-          style={styles.actionButton}
-          variant="secondary"
-        />
-        <Button
-          disabled={isAchieved}
-          icon="✓"
-          label="이해했어요"
-          onPress={onMarkAchieved}
-          style={styles.actionButton}
-          variant={isAchieved ? 'soft' : 'primary'}
-        />
+function CalendarGlyph() {
+  return (
+    <View style={styles.calendarGlyph}>
+      <View style={styles.calendarGlyphTop} />
+      <View style={styles.calendarGlyphBody}>
+        <View style={styles.calendarGlyphLine} />
+        <View style={styles.calendarGlyphLineShort} />
       </View>
     </View>
   );
@@ -142,8 +256,17 @@ type MetaBadgeProps = {
 };
 
 function MetaBadge({ label, tone }: MetaBadgeProps) {
+  const { icon, text } = splitBadgeLabel(label);
+
   return (
     <View style={[styles.metaBadge, { backgroundColor: tone.background }]}>
+      {icon ? (
+        <View style={styles.metaBadgeIconBox}>
+          <AppText style={styles.metaBadgeIcon} variant="caption">
+            {icon}
+          </AppText>
+        </View>
+      ) : null}
       <AppText
         adjustsFontSizeToFit
         minimumFontScale={0.84}
@@ -151,28 +274,26 @@ function MetaBadge({ label, tone }: MetaBadgeProps) {
         style={[styles.metaBadgeText, { color: tone.text }]}
         variant="label"
       >
-        {label}
+        {text}
       </AppText>
     </View>
   );
 }
 
-type GuideItemProps = {
-  body: string;
-  title: string;
-};
+function splitBadgeLabel(label: string) {
+  const [iconCandidate, ...textParts] = label.split(' ');
 
-function GuideItem({ body, title }: GuideItemProps) {
-  return (
-    <View style={styles.guideItem}>
-      <AppText color="textMuted" variant="label">
-        {title}
-      </AppText>
-      <AppText color="textStrong" style={styles.guideText} variant="body">
-        {body}
-      </AppText>
-    </View>
-  );
+  if (textParts.length === 0) {
+    return {
+      icon: '',
+      text: label,
+    };
+  }
+
+  return {
+    icon: iconCandidate,
+    text: textParts.join(' '),
+  };
 }
 
 function buildWhenAndHowText(word: DailyWord) {
@@ -411,56 +532,129 @@ const prepositions = new Set([
 ]);
 
 const styles = StyleSheet.create({
-  actionButton: {
-    flex: 1,
-  },
-  actions: {
-    flexDirection: 'row',
-    gap: spacing.s,
-    marginTop: spacing.lg,
+  heroShadow: {
+    elevation: 4,
+    shadowColor: colors.gray900,
+    shadowOffset: {
+      height: 14,
+      width: 0,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 28,
   },
   container: {
     width: '100%',
   },
   applicationInput: {
     color: colors.textPrimary,
-    fontSize: 17,
-    lineHeight: 25,
-    minHeight: 88,
+    fontSize: 16,
+    lineHeight: 23,
+    minHeight: 74,
     paddingHorizontal: 0,
-    paddingTop: spacing.sm,
+    paddingVertical: 0,
   },
-  applicationSurface: {
-    marginTop: spacing.lg,
+  applicationInputBox: {
+    backgroundColor: colors.surface,
+    borderColor: '#EDF1F5',
+    borderRadius: 8,
+    borderWidth: 1,
+    gap: spacing.sm,
+    minHeight: 154,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.base,
   },
-  exampleKo: {
-    marginTop: spacing.xs,
+  applicationInputBoxFocused: {
+    borderColor: colors.accent,
   },
-  exampleHeader: {
+  applicationInputHeader: {
     alignItems: 'center',
     flexDirection: 'row',
-    gap: spacing.xs,
-    marginBottom: spacing.sm,
+    gap: spacing.s,
+    justifyContent: 'space-between',
   },
-  exampleMarker: {
-    backgroundColor: colors.accent,
-    borderRadius: 2,
-    height: 14,
-    width: 4,
-  },
-  exampleSurface: {
+  applicationInputInner: {
+    backgroundColor: colors.gray50,
     borderColor: colors.border,
-    borderWidth: StyleSheet.hairlineWidth,
-    marginTop: spacing.lg,
-  },
-  guideItem: {
+    borderRadius: 8,
+    borderWidth: 1,
     gap: spacing.xs,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
   },
-  guideSurface: {
-    marginTop: spacing.lg,
+  cardHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  calendarGlyph: {
+    borderColor: colors.textMuted,
+    borderRadius: 3,
+    borderWidth: 1.4,
+    height: 16,
+    overflow: 'hidden',
+    width: 16,
+  },
+  calendarGlyphBody: {
+    gap: 2,
+    paddingHorizontal: 3,
+    paddingTop: 3,
+  },
+  calendarGlyphLine: {
+    backgroundColor: colors.textMuted,
+    borderRadius: 999,
+    height: 1.5,
+    width: 8,
+  },
+  calendarGlyphLineShort: {
+    backgroundColor: colors.textMuted,
+    borderRadius: 999,
+    height: 1.5,
+    width: 5,
+  },
+  calendarGlyphTop: {
+    backgroundColor: colors.textMuted,
+    height: 4,
+    width: '100%',
+  },
+  characterCount: {
+    alignSelf: 'flex-end',
+    lineHeight: 18,
+  },
+  exampleKo: {
+    fontSize: 15,
+    lineHeight: 22,
+  },
+  connectedExampleCard: {
+    borderTopColor: '#EDF1F5',
+    borderTopWidth: StyleSheet.hairlineWidth,
+    gap: spacing.sm,
+    paddingHorizontal: spacing.xl,
+    paddingVertical: spacing.md,
+  },
+  exampleText: {
+    flex: 1,
+    fontSize: 17,
+    lineHeight: 25,
+  },
+  exampleSentence: {
+    alignItems: 'center',
+    flex: 1,
+  },
+  exampleSpeechButton: {
+    transform: [{ translateY: 1 }],
+  },
+  exampleTextRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: spacing.s,
+  },
+  infoSection: {
+    gap: spacing.xs,
+    marginTop: spacing.sm,
   },
   guideText: {
-    lineHeight: 24,
+    fontSize: 15,
+    lineHeight: 23,
   },
   headerRow: {
     alignItems: 'center',
@@ -480,30 +674,135 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
     justifyContent: 'flex-end',
   },
+  dateRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: spacing.xs,
+  },
   dateText: {
+    fontSize: 16,
     fontWeight: '700',
-    lineHeight: 24,
+    lineHeight: 22,
+  },
+  heroCard: {
+    gap: spacing.sm,
+    paddingHorizontal: spacing.xl,
+    paddingTop: spacing.xxl,
+  },
+  expressionGroup: {
+    backgroundColor: colors.surface,
+    borderColor: '#DCEBFF',
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
   },
   meaning: {
-    marginTop: spacing.xs,
+    fontSize: 18,
+    fontWeight: '700',
+    lineHeight: 25,
   },
   metaBadge: {
     alignItems: 'center',
-    borderRadius: 6,
+    borderColor: '#D6E8FF',
+    borderRadius: 999,
+    borderWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    gap: spacing.xxs,
     justifyContent: 'center',
-    minHeight: 30,
-    paddingHorizontal: spacing.s,
-    paddingVertical: spacing.xxs,
+    minHeight: 28,
+    paddingLeft: 5,
+    paddingRight: spacing.xs,
+    paddingVertical: 4,
+  },
+  metaBadgeIcon: {
+    fontSize: 11,
+    lineHeight: 14,
+  },
+  metaBadgeIconBox: {
+    alignItems: 'center',
+    backgroundColor: colors.surface,
+    borderColor: '#CFE3FF',
+    borderRadius: 999,
+    borderWidth: StyleSheet.hairlineWidth,
+    height: 19,
+    justifyContent: 'center',
+    width: 19,
   },
   metaBadgeText: {
-    lineHeight: 17,
+    fontSize: 12,
+    fontWeight: '800',
+    lineHeight: 16,
+  },
+  sectionLabel: {
+    fontSize: 14,
+    letterSpacing: 0,
+    lineHeight: 19,
+  },
+  sectionIcon: {
+    fontSize: 17,
+    fontWeight: '800',
+    lineHeight: 20,
+  },
+  sectionHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  sectionLabelRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: spacing.xs,
+  },
+  tipToggleButton: {
+    alignSelf: 'flex-end',
+    paddingLeft: spacing.s,
+    paddingVertical: spacing.xxs,
+  },
+  tipTogglePressed: {
+    opacity: 0.72,
+  },
+  tipToggleText: {
+    fontSize: 14,
+    lineHeight: 19,
+  },
+  tipCard: {
+    backgroundColor: colors.surface,
+    borderColor: '#EDF1F5',
+    borderRadius: 8,
+    borderWidth: 1,
+    gap: spacing.s,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
   },
   wordBlock: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: spacing.base,
+    minHeight: 44,
     paddingBottom: 0,
   },
+  wordTextWrap: {
+    flex: 1,
+    justifyContent: 'center',
+  },
   wordText: {
-    fontSize: 40,
+    color: colors.textPrimary,
+    fontSize: 31,
     letterSpacing: 0,
-    lineHeight: 48,
+    lineHeight: 38,
+  },
+  wordSpeechButton: {
+    transform: [{ translateY: 2 }],
+  },
+});
+
+const labelToneStyles = StyleSheet.create({
+  accent: {
+    color: colors.accentPressed,
+  },
+  muted: {
+    color: colors.textMuted,
+  },
+  warning: {
+    color: '#B45309',
   },
 });

@@ -12,6 +12,7 @@
 		634B453C1E544490DDC06113 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		B4C1A001B4C1A001B4C1A001 /* EnglishSpeech.m in Sources */ = {isa = PBXBuildFile; fileRef = B4C1A002B4C1A002B4C1A002 /* EnglishSpeech.m */; };
 		A1B2C3D4E5F6010203040506 /* OneDayOneWordWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010203040508 /* OneDayOneWordWidget.swift */; };
 		A1B2C3D4E5F6010203040507 /* OneDayOneWordWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F601020304050A /* OneDayOneWordWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
@@ -50,6 +51,7 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-OneDayOneWord.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-OneDayOneWord.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = OneDayOneWord/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = OneDayOneWord/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B4C1A002B4C1A002B4C1A002 /* EnglishSpeech.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = EnglishSpeech.m; path = OneDayOneWord/EnglishSpeech.m; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010203040508 /* OneDayOneWordWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OneDayOneWordWidget.swift; path = OneDayOneWordWidget/OneDayOneWordWidget.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010203040509 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = OneDayOneWordWidget/Info.plist; sourceTree = "<group>"; };
 		A1B2C3D4E5F601020304050A /* OneDayOneWordWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneDayOneWordWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -80,6 +82,7 @@
 			children = (
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				761780EC2CA45674006654EE /* AppDelegate.swift */,
+				B4C1A002B4C1A002B4C1A002 /* EnglishSpeech.m */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
@@ -325,6 +328,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				B4C1A001B4C1A001B4C1A001 /* EnglishSpeech.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
