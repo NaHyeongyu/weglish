@@ -27,9 +27,22 @@ function createProgressWithAllCategories(seed: string) {
 describe('word scheduling', () => {
   it('uses the generated workbook data with stable unique ids', () => {
     const ids = new Set(wordBank.map(word => word.id));
+    const categoryCounts = wordBank.reduce<Record<string, number>>(
+      (counts, word) => {
+        counts[word.category] = (counts[word.category] ?? 0) + 1;
+        return counts;
+      },
+      {},
+    );
 
-    expect(wordBank).toHaveLength(731);
+    expect(wordBank).toHaveLength(1290);
     expect(ids.size).toBe(wordBank.length);
+    expect(categoryCounts).toEqual({
+      Basic: 270,
+      Daily: 500,
+      Travel: 70,
+      Work: 450,
+    });
   });
 
   it('waits for category selection before choosing a today word', () => {
@@ -65,19 +78,29 @@ describe('word scheduling', () => {
     expect(untouchedWord).toBeDefined();
     expect(getWordStatus(progress, untouchedWord!.id)).toBe('pending');
 
-    progress = setWordStatus(progress, wordId, 'achieve');
+    progress = setWordStatus(progress, wordId, 'achieve', testDate(2));
     expect(getWordStatus(progress, wordId)).toBe('achieve');
-    expect(
-      buildWordLists(progress).achievedWords.some(word => word.id === wordId),
-    ).toBe(true);
+    expect(progress.achievedDates[wordId]).toBe('2026-05-05');
+
+    const achievedLists = buildWordLists(progress);
+    expect(achievedLists.achievedWords.some(word => word.id === wordId)).toBe(
+      true,
+    );
+    expect(achievedLists.achievedWordGroups).toHaveLength(1);
+    expect(achievedLists.achievedWordGroups[0]).toMatchObject({
+      date: '2026-05-05',
+      words: [expect.objectContaining({ id: wordId })],
+    });
 
     progress = setWordStatus(progress, wordId, 'again');
     expect(getWordStatus(progress, wordId)).toBe('again');
+    expect(progress.achievedDates[wordId]).toBeUndefined();
 
     progress = setWordStatus(progress, wordId, 'pending');
     const lists = buildWordLists(progress);
 
     expect(getWordStatus(progress, wordId)).toBe('pending');
+    expect(progress.achievedDates[wordId]).toBeUndefined();
     expect(progress.servedIds.includes(wordId)).toBe(false);
     expect(lists.againWords.some(word => word.id === wordId)).toBe(false);
     expect(lists.achievedWords.some(word => word.id === wordId)).toBe(false);

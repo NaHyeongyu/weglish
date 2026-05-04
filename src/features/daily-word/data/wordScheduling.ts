@@ -1,5 +1,6 @@
 import { wordBank } from './dailyWord';
 import type {
+  AchievedWordGroup,
   CategoryOption,
   DailyWord,
   LearningStatus,
@@ -31,6 +32,7 @@ export function getTodayDateKey(date = new Date()) {
 
 export function createInitialProgress(): WordProgress {
   return {
+    achievedDates: {},
     applicationSentences: {},
     selectedCategories: [],
     version: 1,
@@ -142,6 +144,7 @@ export function buildWordLists(progress: WordProgress) {
   );
 
   return {
+    achievedWordGroups: groupAchievedWordsByDate(achievedWords, progress),
     achievedWords,
     againWords,
     pendingCount,
@@ -153,24 +156,36 @@ export function setWordStatus(
   progress: WordProgress,
   wordId: string,
   status: LearningStatus,
+  date = new Date(),
 ): WordProgress {
   if (!validWordIds.has(wordId)) {
     return progress;
   }
 
+  const achievedDates = { ...progress.achievedDates };
+
   if (status === 'pending') {
     const statuses = { ...progress.statuses };
     delete statuses[wordId];
+    delete achievedDates[wordId];
 
     return {
       ...progress,
+      achievedDates,
       servedIds: progress.servedIds.filter(id => id !== wordId),
       statuses,
     };
   }
 
+  if (status === 'again') {
+    delete achievedDates[wordId];
+  } else {
+    achievedDates[wordId] = getTodayDateKey(date);
+  }
+
   return {
     ...progress,
+    achievedDates,
     statuses: {
       ...progress.statuses,
       [wordId]: status,
@@ -245,9 +260,15 @@ function normalizeProgress(progress: WordProgress): WordProgress {
         validWordIds.has(wordId) && typeof sentence === 'string',
     ),
   ) as Record<string, string>;
+  const achievedDates = Object.fromEntries(
+    Object.entries(progress.achievedDates ?? {}).filter(
+      ([wordId, date]) => validWordIds.has(wordId) && typeof date === 'string',
+    ),
+  ) as Record<string, string>;
   const todayWord = wordById.get(progress.todayWordId);
 
   return {
+    achievedDates,
     applicationSentences,
     selectedCategories,
     version: 1,
@@ -265,6 +286,27 @@ function normalizeProgress(progress: WordProgress): WordProgress {
     ),
     statuses,
   };
+}
+
+function groupAchievedWordsByDate(
+  achievedWords: DailyWord[],
+  progress: WordProgress,
+): AchievedWordGroup[] {
+  const wordGroups = achievedWords.reduce<Record<string, DailyWord[]>>(
+    (groups, word) => {
+      const date = progress.achievedDates[word.id] ?? '';
+      groups[date] = [...(groups[date] ?? []), word];
+      return groups;
+    },
+    {},
+  );
+
+  return Object.entries(wordGroups)
+    .sort(([dateA], [dateB]) => dateB.localeCompare(dateA))
+    .map(([date, words]) => ({
+      date,
+      words,
+    }));
 }
 
 function getEligibleWords(progress: WordProgress) {

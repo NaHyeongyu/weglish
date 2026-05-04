@@ -115,15 +115,21 @@ export function useWordProgress() {
   const todayDate = progress?.todayDate ?? '';
   const applicationSentences = progress?.applicationSentences ?? {};
   const selectedCategories = progress?.selectedCategories ?? [];
+  const selectedCategorySet = new Set(selectedCategories);
+  const categoryOptions = getCategoryOptions();
+  const unselectedCategoryOptions = categoryOptions.filter(
+    option => !selectedCategorySet.has(option.category),
+  );
   const needsCategorySelection = !isLoading && selectedCategories.length === 0;
   const todayApplicationSentence = todayWord
     ? applicationSentences[todayWord.id] ?? ''
     : '';
 
   return {
+    achievedWordGroups: wordLists?.achievedWordGroups ?? [],
     achievedWords: wordLists?.achievedWords ?? [],
     applicationSentences,
-    categoryOptions: getCategoryOptions(),
+    categoryOptions,
     inProgressWords: wordLists?.againWords ?? [],
     isLoading,
     markAchieved,
@@ -136,6 +142,7 @@ export function useWordProgress() {
     todayStatus,
     todayWord,
     totalCount: wordLists?.totalCount ?? 0,
+    unselectedCategoryOptions,
     updateApplicationSentence,
     updateSelectedCategories,
   };

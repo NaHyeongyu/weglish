@@ -18,6 +18,9 @@ export async function loadWordProgress(): Promise<WordProgress | null> {
       typeof value.todayDate !== 'string' ||
       typeof value.todayWordId !== 'string' ||
       !Array.isArray(value.servedIds) ||
+      (value.achievedDates !== undefined &&
+        (typeof value.achievedDates !== 'object' ||
+          value.achievedDates === null)) ||
       (value.selectedCategories !== undefined &&
         !Array.isArray(value.selectedCategories)) ||
       typeof value.statuses !== 'object' ||

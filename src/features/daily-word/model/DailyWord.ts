@@ -11,6 +11,7 @@ export type DailyWord = {
   level: string;
   example: string;
   exampleKo: string;
+  usageNuance: string;
   note: string;
 };
 
@@ -19,7 +20,13 @@ export type CategoryOption = {
   count: number;
 };
 
+export type AchievedWordGroup = {
+  date: string;
+  words: DailyWord[];
+};
+
 export type WordProgress = {
+  achievedDates: Record<string, string>;
   applicationSentences: Record<string, string>;
   selectedCategories: string[];
   version: 1;

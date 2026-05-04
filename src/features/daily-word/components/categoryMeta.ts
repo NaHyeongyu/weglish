@@ -7,6 +7,7 @@ export type CategoryBadgeTone = {
 
 export function getCategoryLabel(category: string) {
   const emojiByCategory: Record<string, string> = {
+    Basic: '🔤',
     Daily: '🌿',
     Health: '🩺',
     Interview: '🗣️',
@@ -25,6 +26,10 @@ export function getCategoryLabel(category: string) {
 
 export function getCategoryBadgeTone(category: string): CategoryBadgeTone {
   const toneByCategory: Record<string, CategoryBadgeTone> = {
+    Basic: {
+      background: '#EEF2FF',
+      text: '#3949A8',
+    },
     Daily: {
       background: '#E6F7EF',
       text: '#087443',

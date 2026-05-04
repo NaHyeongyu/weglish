@@ -22,7 +22,6 @@ export function CategorySelection({
     [selectedCategories],
   );
   const canStart = selectedCategories.length > 0;
-  const hasSelectedAll = selectedCategories.length === categoryOptions.length;
 
   const toggleCategory = (category: string) => {
     setSelectedCategories(currentCategories =>
@@ -31,12 +30,6 @@ export function CategorySelection({
             currentCategory => currentCategory !== category,
           )
         : [...currentCategories, category],
-    );
-  };
-
-  const toggleAll = () => {
-    setSelectedCategories(
-      hasSelectedAll ? [] : categoryOptions.map(option => option.category),
     );
   };
 
@@ -113,13 +106,6 @@ export function CategorySelection({
       </View>
 
       <View style={styles.actions}>
-        <Button
-          icon={hasSelectedAll ? '−' : '+'}
-          label={hasSelectedAll ? '전체 해제' : '전체 선택'}
-          onPress={toggleAll}
-          style={styles.actionButton}
-          variant="secondary"
-        />
         <Button
           disabled={!canStart}
           icon="✓"

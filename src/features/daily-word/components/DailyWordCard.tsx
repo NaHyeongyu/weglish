@@ -176,6 +176,12 @@ function GuideItem({ body, title }: GuideItemProps) {
 }
 
 function buildWhenAndHowText(word: DailyWord) {
+  const usageNuance = word.usageNuance.trim();
+
+  if (usageNuance) {
+    return `${usageNuance} ${buildPatternText(word)}`;
+  }
+
   return `${buildUsageText(word)} ${buildPatternText(word)}`;
 }
 
@@ -235,6 +241,7 @@ function buildPatternText(word: DailyWord) {
 
 function getCategoryUsageContext(category: string) {
   const contextByCategory: Record<string, string> = {
+    Basic: '기초 문장을 만들 때',
     Daily: '일상 대화에서',
     Health: '건강이나 컨디션을 말할 때',
     Interview: '면접이나 자기소개에서',

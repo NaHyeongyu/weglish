@@ -1,71 +1,262 @@
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
-import type { DailyWord } from '../model/DailyWord';
+import { getCategoryBadgeTone, getCategoryLabel } from './categoryMeta';
+import type {
+  AchievedWordGroup,
+  CategoryOption,
+  DailyWord,
+} from '../model/DailyWord';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
 import { AppText, Button, CopyableText, Pill } from '../../../shared/ui';
 
+type ReviewTab = 'pending' | 'achieved';
+
 type ReviewWordListProps = {
+  achievedWordGroups: AchievedWordGroup[];
   achievedWords: DailyWord[];
   applicationSentences: Record<string, string>;
   inProgressWords: DailyWord[];
+  onAddCategory: (category: string) => void;
   onCopyText: (text: string) => void;
   onMarkAchieved: (wordId: string) => void;
   onMoveToPending: (wordId: string) => void;
   pendingCount: number;
+  unselectedCategoryOptions: CategoryOption[];
 };
 
 export function ReviewWordList({
+  achievedWordGroups,
   achievedWords,
   applicationSentences,
   inProgressWords,
+  onAddCategory,
   onCopyText,
   onMarkAchieved,
   onMoveToPending,
   pendingCount,
+  unselectedCategoryOptions,
 }: ReviewWordListProps) {
+  const [activeTab, setActiveTab] = useState<ReviewTab>('pending');
+
   return (
     <ScrollView
       contentContainerStyle={styles.content}
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.header}>
-        <AppText color="textMuted" variant="label">
-          REVIEW
-        </AppText>
         <AppText style={styles.title} variant="title">
-          다시 볼 표현
+          리뷰
+        </AppText>
+        <View style={styles.reviewTabs}>
+          <ReviewTabButton
+            count={inProgressWords.length}
+            isActive={activeTab === 'pending'}
+            label="대기중"
+            onPress={() => setActiveTab('pending')}
+          />
+          <ReviewTabButton
+            count={achievedWords.length}
+            isActive={activeTab === 'achieved'}
+            label="완료"
+            onPress={() => setActiveTab('achieved')}
+          />
+        </View>
+      </View>
+
+      {activeTab === 'pending' ? (
+        <PendingReview
+          applicationSentences={applicationSentences}
+          inProgressWords={inProgressWords}
+          onAddCategory={onAddCategory}
+          onCopyText={onCopyText}
+          onMarkAchieved={onMarkAchieved}
+          pendingCount={pendingCount}
+          unselectedCategoryOptions={unselectedCategoryOptions}
+        />
+      ) : (
+        <AchievedReview
+          achievedWordGroups={achievedWordGroups}
+          applicationSentences={applicationSentences}
+          onCopyText={onCopyText}
+          onMoveToPending={onMoveToPending}
+        />
+      )}
+    </ScrollView>
+  );
+}
+
+type ReviewTabButtonProps = {
+  count: number;
+  isActive: boolean;
+  label: string;
+  onPress: () => void;
+};
+
+function ReviewTabButton({
+  count,
+  isActive,
+  label,
+  onPress,
+}: ReviewTabButtonProps) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityState={{ selected: isActive }}
+      onPress={onPress}
+      style={({ pressed }) => [
+        styles.reviewTab,
+        isActive && styles.reviewTabActive,
+        pressed && styles.pressed,
+      ]}
+    >
+      <AppText
+        color={isActive ? 'accentPressed' : 'textMuted'}
+        numberOfLines={1}
+        variant="button"
+      >
+        {label}({count})
+      </AppText>
+    </Pressable>
+  );
+}
+
+type PendingReviewProps = {
+  applicationSentences: Record<string, string>;
+  inProgressWords: DailyWord[];
+  onAddCategory: (category: string) => void;
+  onCopyText: (text: string) => void;
+  onMarkAchieved: (wordId: string) => void;
+  pendingCount: number;
+  unselectedCategoryOptions: CategoryOption[];
+};
+
+function PendingReview({
+  applicationSentences,
+  inProgressWords,
+  onAddCategory,
+  onCopyText,
+  onMarkAchieved,
+  pendingCount,
+  unselectedCategoryOptions,
+}: PendingReviewProps) {
+  return (
+    <View>
+      <View style={styles.summaryStrip}>
+        <SummaryStat label="대기중" value={inProgressWords.length} />
+        <SummaryStat label="아직 안 본 표현" value={pendingCount} />
+      </View>
+
+      <View style={styles.section}>
+        <View style={styles.sectionHeader}>
+          <AppText color="textStrong" variant="sectionTitle">
+            대기중
+          </AppText>
+          <AppText color="textMuted" variant="label">
+            {inProgressWords.length}
+          </AppText>
+        </View>
+
+        {inProgressWords.length > 0 ? (
+          <View style={styles.list}>
+            {inProgressWords.map(word => (
+              <WordListItem
+                actionLabel="완료"
+                applicationSentence={applicationSentences[word.id] ?? ''}
+                key={word.id}
+                onAction={() => onMarkAchieved(word.id)}
+                onCopyText={onCopyText}
+                statusLabel="대기중"
+                word={word}
+              />
+            ))}
+          </View>
+        ) : (
+          <View style={styles.emptyState}>
+            <AppText color="textMuted" variant="body">
+              아직 대기중인 표현이 없어요.
+            </AppText>
+          </View>
+        )}
+      </View>
+
+      {unselectedCategoryOptions.length > 0 ? (
+        <View style={styles.section}>
+          <View style={styles.sectionHeader}>
+            <AppText color="textStrong" variant="sectionTitle">
+              카테고리 추가
+            </AppText>
+            <AppText color="textMuted" variant="label">
+              {unselectedCategoryOptions.length}
+            </AppText>
+          </View>
+          <View style={styles.categoryGrid}>
+            {unselectedCategoryOptions.map(option => (
+              <CategoryAddButton
+                key={option.category}
+                onPress={() => onAddCategory(option.category)}
+                option={option}
+              />
+            ))}
+          </View>
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
+type AchievedReviewProps = {
+  achievedWordGroups: AchievedWordGroup[];
+  applicationSentences: Record<string, string>;
+  onCopyText: (text: string) => void;
+  onMoveToPending: (wordId: string) => void;
+};
+
+function AchievedReview({
+  achievedWordGroups,
+  applicationSentences,
+  onCopyText,
+  onMoveToPending,
+}: AchievedReviewProps) {
+  if (achievedWordGroups.length === 0) {
+    return (
+      <View style={styles.emptyState}>
+        <AppText color="textMuted" variant="body">
+          아직 완료한 표현이 없어요.
         </AppText>
       </View>
+    );
+  }
 
-      <View style={styles.summaryStrip}>
-        <SummaryStat label="복습중" value={inProgressWords.length} />
-        <SummaryStat label="완료" value={achievedWords.length} />
-        <SummaryStat label="대기" value={pendingCount} />
-      </View>
-
-      <WordSection
-        actionLabel="완료"
-        emptyText="아직 진행 중인 표현이 없어요."
-        onAction={onMarkAchieved}
-        onCopyText={onCopyText}
-        applicationSentences={applicationSentences}
-        statusLabel="복습중"
-        title="복습중"
-        words={inProgressWords}
-      />
-
-      <WordSection
-        actionLabel="대기로"
-        emptyText="아직 학습완료한 표현이 없어요."
-        onAction={onMoveToPending}
-        onCopyText={onCopyText}
-        applicationSentences={applicationSentences}
-        statusLabel="완료"
-        title="완료"
-        words={achievedWords}
-      />
-    </ScrollView>
+  return (
+    <View style={styles.groupList}>
+      {achievedWordGroups.map(group => (
+        <View key={group.date || 'missing-date'} style={styles.section}>
+          <View style={styles.sectionHeader}>
+            <AppText color="textStrong" variant="sectionTitle">
+              {formatDateGroupTitle(group.date)}
+            </AppText>
+            <AppText color="textMuted" variant="label">
+              {group.words.length}
+            </AppText>
+          </View>
+          <View style={styles.list}>
+            {group.words.map(word => (
+              <WordListItem
+                actionLabel="대기로"
+                applicationSentence={applicationSentences[word.id] ?? ''}
+                key={word.id}
+                onAction={() => onMoveToPending(word.id)}
+                onCopyText={onCopyText}
+                statusLabel="완료"
+                word={word}
+              />
+            ))}
+          </View>
+        </View>
+      ))}
+    </View>
   );
 }
 
@@ -87,59 +278,40 @@ function SummaryStat({ label, value }: SummaryStatProps) {
   );
 }
 
-type WordSectionProps = {
-  actionLabel: string;
-  applicationSentences: Record<string, string>;
-  emptyText: string;
-  onAction: (wordId: string) => void;
-  onCopyText: (text: string) => void;
-  statusLabel: string;
-  title: string;
-  words: DailyWord[];
+type CategoryAddButtonProps = {
+  onPress: () => void;
+  option: CategoryOption;
 };
 
-function WordSection({
-  actionLabel,
-  applicationSentences,
-  emptyText,
-  onAction,
-  onCopyText,
-  statusLabel,
-  title,
-  words,
-}: WordSectionProps) {
+function CategoryAddButton({ onPress, option }: CategoryAddButtonProps) {
+  const tone = getCategoryBadgeTone(option.category);
+
   return (
-    <View style={styles.section}>
-      <View style={styles.sectionHeader}>
-        <AppText color="textStrong" variant="sectionTitle">
-          {title}
-        </AppText>
-        <AppText color="textMuted" variant="label">
-          {words.length}
-        </AppText>
-      </View>
-      {words.length > 0 ? (
-        <View style={styles.list}>
-          {words.map(word => (
-            <WordListItem
-              actionLabel={actionLabel}
-              applicationSentence={applicationSentences[word.id] ?? ''}
-              key={word.id}
-              onAction={() => onAction(word.id)}
-              onCopyText={onCopyText}
-              statusLabel={statusLabel}
-              word={word}
-            />
-          ))}
-        </View>
-      ) : (
-        <View style={styles.emptyState}>
-          <AppText color="textMuted" variant="body">
-            {emptyText}
-          </AppText>
-        </View>
-      )}
-    </View>
+    <Pressable
+      accessibilityRole="button"
+      onPress={onPress}
+      style={({ pressed }) => [
+        styles.categoryButton,
+        {
+          backgroundColor: tone.background,
+          borderColor: tone.text,
+        },
+        pressed && styles.pressed,
+      ]}
+    >
+      <AppText
+        adjustsFontSizeToFit
+        minimumFontScale={0.84}
+        numberOfLines={1}
+        style={[styles.categoryLabel, { color: tone.text }]}
+        variant="bodyStrong"
+      >
+        {getCategoryLabel(option.category)}
+      </AppText>
+      <AppText style={{ color: tone.text }} variant="caption">
+        + {option.count}개
+      </AppText>
+    </Pressable>
   );
 }
 
@@ -204,9 +376,64 @@ function WordListItem({
   );
 }
 
+function formatDateGroupTitle(dateKey: string) {
+  const date = parseDateKey(dateKey);
+  if (!date) {
+    return '날짜 없음';
+  }
+
+  const weekdays = [
+    '일요일',
+    '월요일',
+    '화요일',
+    '수요일',
+    '목요일',
+    '금요일',
+    '토요일',
+  ];
+
+  return `${date.getFullYear()}년 ${
+    date.getMonth() + 1
+  }월 ${date.getDate()}일 ${weekdays[date.getDay()]}`;
+}
+
+function parseDateKey(dateKey: string) {
+  const [year, month, day] = dateKey.split('-').map(Number);
+
+  if (!year || !month || !day) {
+    return null;
+  }
+
+  return new Date(year, month - 1, day);
+}
+
 const styles = StyleSheet.create({
+  applicationSentence: {
+    borderLeftColor: colors.border,
+    borderLeftWidth: 2,
+    gap: spacing.xxs,
+    marginTop: spacing.xs,
+    paddingLeft: spacing.xs,
+  },
+  categoryButton: {
+    borderRadius: 8,
+    borderWidth: 1,
+    flexBasis: '47%',
+    flexGrow: 1,
+    minHeight: 70,
+    padding: spacing.sm,
+  },
+  categoryGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.s,
+    marginTop: spacing.s,
+  },
+  categoryLabel: {
+    lineHeight: 24,
+  },
   content: {
-    paddingBottom: spacing.xxl,
+    paddingBottom: 140,
   },
   emptyState: {
     backgroundColor: colors.surfaceMuted,
@@ -214,7 +441,11 @@ const styles = StyleSheet.create({
     marginTop: spacing.s,
     padding: spacing.base,
   },
+  groupList: {
+    marginTop: spacing.xs,
+  },
   header: {
+    gap: spacing.base,
     marginBottom: spacing.lg,
   },
   item: {
@@ -232,13 +463,6 @@ const styles = StyleSheet.create({
     flex: 1,
     gap: spacing.xxs,
   },
-  applicationSentence: {
-    borderLeftColor: colors.border,
-    borderLeftWidth: 2,
-    gap: spacing.xxs,
-    marginTop: spacing.xs,
-    paddingLeft: spacing.xs,
-  },
   itemTitle: {
     flex: 1,
   },
@@ -249,6 +473,26 @@ const styles = StyleSheet.create({
   },
   list: {
     marginTop: spacing.xs,
+  },
+  pressed: {
+    opacity: 0.78,
+  },
+  reviewTab: {
+    alignItems: 'center',
+    borderRadius: 6,
+    flex: 1,
+    justifyContent: 'center',
+    minHeight: 40,
+  },
+  reviewTabActive: {
+    backgroundColor: colors.surface,
+  },
+  reviewTabs: {
+    backgroundColor: colors.surfaceMuted,
+    borderRadius: 8,
+    flexDirection: 'row',
+    gap: spacing.xxs,
+    padding: spacing.xxs,
   },
   section: {
     marginTop: spacing.xl,
@@ -275,6 +519,6 @@ const styles = StyleSheet.create({
     lineHeight: 26,
   },
   title: {
-    marginTop: spacing.xs,
+    letterSpacing: 0,
   },
 });

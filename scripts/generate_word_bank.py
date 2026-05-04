@@ -9,7 +9,8 @@ from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "data/source/verb_preposition_patterns_collection_731_reviewed.xlsx"
+SOURCE = ROOT / "weglish_v1_dataset_4_categories.xlsx"
+SOURCE_SHEET = "App Dataset 4 Categories"
 OUTPUT = ROOT / "src/features/daily-word/data/wordBank.generated.ts"
 NS = {
     "a": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
@@ -50,15 +51,35 @@ def cell_value(cell: ET.Element, shared_strings: list[str]) -> str:
     return raw_value.strip()
 
 
-def rows_from_first_sheet(path: Path) -> Iterable[list[str]]:
+def column_index(cell_reference: str) -> int:
+    letters = "".join(character for character in cell_reference if character.isalpha())
+    index = 0
+
+    for letter in letters:
+        index = index * 26 + ord(letter.upper()) - ord("A") + 1
+
+    return index - 1
+
+
+def rows_from_sheet(path: Path, sheet_name: str) -> Iterable[list[str]]:
     with ZipFile(path) as zip_file:
         shared_strings = read_shared_strings(zip_file)
         workbook = ET.fromstring(zip_file.read("xl/workbook.xml"))
-        first_sheet = workbook.find("a:sheets/a:sheet", NS)
-        if first_sheet is None:
+        sheets = workbook.findall("a:sheets/a:sheet", NS)
+        if not sheets:
             raise ValueError("Workbook has no sheets")
 
-        rel_id = first_sheet.attrib[
+        source_sheet = next(
+            (sheet for sheet in sheets if sheet.attrib.get("name") == sheet_name),
+            None,
+        )
+        if source_sheet is None:
+            available_sheets = ", ".join(sheet.attrib.get("name", "") for sheet in sheets)
+            raise ValueError(
+                f"Missing source sheet {sheet_name!r}. Available sheets: {available_sheets}"
+            )
+
+        rel_id = source_sheet.attrib[
             "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
         ]
         rels = ET.fromstring(zip_file.read("xl/_rels/workbook.xml.rels"))
@@ -69,11 +90,18 @@ def rows_from_first_sheet(path: Path) -> Iterable[list[str]]:
 
         worksheet = ET.fromstring(zip_file.read(target))
         for row in worksheet.findall("a:sheetData/a:row", NS):
-            yield [cell_value(cell, shared_strings) for cell in row.findall("a:c", NS)]
+            values: list[str] = []
+            for cell in row.findall("a:c", NS):
+                position = column_index(cell.attrib.get("r", "A1"))
+                while len(values) <= position:
+                    values.append("")
+                values[position] = cell_value(cell, shared_strings)
+
+            yield values
 
 
 def main() -> None:
-    rows = list(rows_from_first_sheet(SOURCE))
+    rows = list(rows_from_sheet(SOURCE, SOURCE_SHEET))
     if not rows:
         raise ValueError("No rows found in source workbook")
 
@@ -81,28 +109,36 @@ def main() -> None:
     index = {header: position for position, header in enumerate(headers)}
     required_headers = [
         "ID",
-        "Pattern",
+        "Expression",
         "Korean Meaning",
         "Category",
         "Level",
         "Main Sentence",
         "Sentence Meaning",
-        "Note",
+        "Usage Nuance / Situation (KO)",
+        "Notes",
     ]
     missing_headers = [header for header in required_headers if header not in index]
     if missing_headers:
         raise ValueError(f"Missing required headers: {', '.join(missing_headers)}")
 
+    def get_row_value(row: list[str], header: str) -> str:
+        position = index[header]
+        if position >= len(row):
+            return ""
+
+        return row[position]
+
     words = []
     seen_ids = set()
 
     for row in rows[1:]:
-        if not row or not row[index["Pattern"]]:
+        if not row or not get_row_value(row, "Expression"):
             continue
 
-        source_id = row[index["ID"]]
-        phrase = row[index["Pattern"]]
-        generated_id = f"vp-{int(float(source_id)):03d}-{slugify(phrase)}"
+        source_id = get_row_value(row, "ID")
+        phrase = get_row_value(row, "Expression")
+        generated_id = f"wg4-{int(float(source_id)):04d}-{slugify(phrase)}"
         if generated_id in seen_ids:
             generated_id = f"{generated_id}-{len(seen_ids) + 1}"
         seen_ids.add(generated_id)
@@ -112,12 +148,13 @@ def main() -> None:
                 "id": generated_id,
                 "sourceId": int(float(source_id)),
                 "phrase": phrase,
-                "meaningKo": row[index["Korean Meaning"]],
-                "category": row[index["Category"]],
-                "level": row[index["Level"]],
-                "example": row[index["Main Sentence"]],
-                "exampleKo": row[index["Sentence Meaning"]],
-                "note": row[index["Note"]],
+                "meaningKo": get_row_value(row, "Korean Meaning"),
+                "category": get_row_value(row, "Category"),
+                "level": get_row_value(row, "Level"),
+                "example": get_row_value(row, "Main Sentence"),
+                "exampleKo": get_row_value(row, "Sentence Meaning"),
+                "usageNuance": get_row_value(row, "Usage Nuance / Situation (KO)"),
+                "note": get_row_value(row, "Notes"),
             }
         )
 
