@@ -46,8 +46,6 @@ private fun ReadableMap.toWidgetWordOrNull(): WidgetWord? {
         meaning = getTrimmedString("meaning"),
         category = getTrimmedString("category"),
         dateLabel = getTrimmedString("dateLabel"),
-        example = getTrimmedString("example"),
-        exampleMeaning = getTrimmedString("exampleMeaning"),
     )
 }
 

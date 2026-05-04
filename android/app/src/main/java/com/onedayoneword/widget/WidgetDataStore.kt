@@ -7,8 +7,6 @@ data class WidgetWord(
     val meaning: String,
     val category: String,
     val dateLabel: String,
-    val example: String,
-    val exampleMeaning: String,
 )
 
 object WidgetDataStore {
@@ -17,16 +15,12 @@ object WidgetDataStore {
     private const val KEY_MEANING = "meaning"
     private const val KEY_CATEGORY = "category"
     private const val KEY_DATE_LABEL = "dateLabel"
-    private const val KEY_EXAMPLE = "example"
-    private const val KEY_EXAMPLE_MEANING = "exampleMeaning"
 
     private val fallbackWord = WidgetWord(
         phrase = "오늘 표현 준비 중",
         meaning = "앱을 열면 오늘 표현이 표시돼요.",
         category = "Weglish",
         dateLabel = "",
-        example = "",
-        exampleMeaning = "",
     )
 
     fun load(context: Context): WidgetWord {
@@ -42,8 +36,6 @@ object WidgetDataStore {
             meaning = prefs.getString(KEY_MEANING, null).orEmpty(),
             category = prefs.getString(KEY_CATEGORY, null).orEmpty(),
             dateLabel = prefs.getString(KEY_DATE_LABEL, null).orEmpty(),
-            example = prefs.getString(KEY_EXAMPLE, null).orEmpty(),
-            exampleMeaning = prefs.getString(KEY_EXAMPLE_MEANING, null).orEmpty(),
         )
     }
 
@@ -62,8 +54,6 @@ object WidgetDataStore {
             .putString(KEY_MEANING, word.meaning)
             .putString(KEY_CATEGORY, word.category)
             .putString(KEY_DATE_LABEL, word.dateLabel)
-            .putString(KEY_EXAMPLE, word.example)
-            .putString(KEY_EXAMPLE_MEANING, word.exampleMeaning)
             .apply()
     }
 }

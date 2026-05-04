@@ -34,8 +34,6 @@ final class WidgetData: NSObject {
       defaults.set(normalizedString(payload["meaning"]), forKey: WidgetDataKeys.meaning.rawValue)
       defaults.set(normalizedString(payload["category"]), forKey: WidgetDataKeys.category.rawValue)
       defaults.set(normalizedString(payload["dateLabel"]), forKey: WidgetDataKeys.dateLabel.rawValue)
-      defaults.set(normalizedString(payload["example"]), forKey: WidgetDataKeys.example.rawValue)
-      defaults.set(normalizedString(payload["exampleMeaning"]), forKey: WidgetDataKeys.exampleMeaning.rawValue)
     }
 
     defaults.synchronize()
@@ -57,6 +55,4 @@ private enum WidgetDataKeys: String, CaseIterable {
   case meaning
   case category
   case dateLabel
-  case example
-  case exampleMeaning
 }

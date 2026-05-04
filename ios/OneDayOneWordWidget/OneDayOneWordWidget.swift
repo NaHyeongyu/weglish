@@ -7,8 +7,6 @@ struct WordEntry: TimelineEntry {
   let word: String
   let meaning: String
   let category: String
-  let example: String
-  let exampleMeaning: String
 }
 
 struct WordProvider: TimelineProvider {
@@ -50,77 +48,57 @@ struct OneDayOneWordWidgetView: View {
   }
 
   private var smallWidgetView: some View {
-    VStack(alignment: .leading, spacing: 0) {
-      widgetHeader
+    GeometryReader { proxy in
+      let isTight = proxy.size.width < 150 || proxy.size.height < 150
 
-      Spacer(minLength: 12)
+      VStack(alignment: .leading, spacing: 0) {
+        widgetHeader(
+          dateSize: isTight ? 10 : 13,
+          chipSize: isTight ? 9 : 11,
+          showCalendar: !isTight,
+          chipHorizontalPadding: isTight ? 5 : 7,
+          chipVerticalPadding: isTight ? 2 : 4
+        )
 
-      Text(entry.word)
-        .font(.system(size: 29, weight: .bold, design: .rounded))
-        .foregroundStyle(WidgetColors.textPrimary)
-        .lineLimit(2)
-        .minimumScaleFactor(0.72)
-        .multilineTextAlignment(.leading)
+        Spacer(minLength: isTight ? 5 : 10)
 
-      Spacer(minLength: 7)
+        wordBlock(
+          titleSize: isTight ? 20 : 28,
+          meaningSize: isTight ? .caption2 : .footnote,
+          titleLineLimit: 2,
+          spacing: isTight ? 4 : 8,
+          meaningLineLimit: isTight ? 1 : 2
+        )
 
-      Text(entry.meaning)
-        .font(.system(.footnote, design: .rounded, weight: .semibold))
-        .foregroundStyle(WidgetColors.textSecondary)
-        .lineLimit(2)
-        .minimumScaleFactor(0.82)
+        Spacer(minLength: 0)
 
-      Spacer(minLength: 0)
+        ctaLabel(compact: isTight)
+      }
+      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+      .padding(isTight ? 8 : 13)
     }
-    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-    .padding(16)
     .widgetCardBackground()
   }
 
   private var mediumWidgetView: some View {
-    VStack(alignment: .leading, spacing: 12) {
-      widgetHeader
+    VStack(alignment: .leading, spacing: 0) {
+      widgetHeader()
 
-      VStack(alignment: .leading, spacing: 7) {
-        Text(entry.word)
-          .font(.system(size: 31, weight: .bold, design: .rounded))
-          .foregroundStyle(WidgetColors.textPrimary)
-          .lineLimit(1)
-          .minimumScaleFactor(0.68)
+      Spacer(minLength: 12)
 
-        Text(entry.meaning)
-          .font(.system(.subheadline, design: .rounded, weight: .semibold))
-          .foregroundStyle(WidgetColors.textSecondary)
-          .lineLimit(2)
-          .minimumScaleFactor(0.82)
-      }
+      wordBlock(
+        titleSize: 36,
+        meaningSize: .headline,
+        titleLineLimit: 2,
+        spacing: 10
+      )
 
-      if !entry.example.trimmed.isEmpty {
-        VStack(alignment: .leading, spacing: 5) {
-          HStack(spacing: 5) {
-            Circle()
-              .fill(WidgetColors.accent)
-              .frame(width: 5, height: 5)
-            Text("Example")
-              .font(.system(.caption2, design: .rounded, weight: .bold))
-              .foregroundStyle(WidgetColors.accent)
-          }
-          Text(entry.example)
-            .font(.system(.subheadline, design: .rounded, weight: .bold))
-            .foregroundStyle(WidgetColors.textPrimary)
-            .lineLimit(2)
+      Spacer(minLength: 0)
 
-          Text(entry.exampleMeaning)
-            .font(.system(.caption, design: .rounded, weight: .medium))
-            .foregroundStyle(WidgetColors.textMuted)
-            .lineLimit(1)
-        }
-        .padding(12)
-        .background(WidgetColors.surfaceMuted, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-      }
+      ctaLabel()
     }
     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-    .padding(18)
+    .padding(14)
     .widgetCardBackground()
   }
 
@@ -151,29 +129,83 @@ struct OneDayOneWordWidgetView: View {
     .widgetAccentable()
   }
 
-  private var widgetHeader: some View {
+  private func widgetHeader(
+    dateSize: CGFloat = 12,
+    chipSize: CGFloat = 11,
+    showCalendar: Bool = true,
+    chipHorizontalPadding: CGFloat = 7,
+    chipVerticalPadding: CGFloat = 4
+  ) -> some View {
     HStack(alignment: .center, spacing: 8) {
-      HStack(spacing: 5) {
-        Image(systemName: "calendar")
-          .font(.caption2.weight(.semibold))
+      HStack(spacing: showCalendar ? 5 : 0) {
+        if showCalendar {
+          Image(systemName: "calendar")
+            .font(.system(size: dateSize, weight: .semibold))
+        }
         Text(formattedDate)
-          .font(.system(.caption2, design: .rounded, weight: .semibold))
+          .font(.system(size: dateSize, weight: .semibold, design: .rounded))
       }
       .foregroundStyle(WidgetColors.textSecondary)
 
       Spacer(minLength: 0)
 
-      categoryChip
+      categoryChip(
+        fontSize: chipSize,
+        horizontalPadding: chipHorizontalPadding,
+        verticalPadding: chipVerticalPadding
+      )
     }
   }
 
-  private var categoryChip: some View {
-    Text(categoryLabel)
-      .font(.system(.caption2, design: .rounded, weight: .bold))
+  private func wordBlock(
+    titleSize: CGFloat,
+    meaningSize: Font.TextStyle,
+    titleLineLimit: Int,
+    spacing: CGFloat = 8,
+    meaningLineLimit: Int = 2
+  ) -> some View {
+    VStack(alignment: .leading, spacing: spacing) {
+      Text(entry.word)
+        .font(.system(size: titleSize, weight: .bold, design: .rounded))
+        .foregroundStyle(WidgetColors.textPrimary)
+        .lineLimit(titleLineLimit)
+        .minimumScaleFactor(0.68)
+        .multilineTextAlignment(.leading)
+
+      Text(entry.meaning)
+        .font(.system(meaningSize, design: .rounded, weight: .semibold))
+        .foregroundStyle(WidgetColors.textSecondary)
+        .lineLimit(meaningLineLimit)
+        .minimumScaleFactor(0.82)
+    }
+    .frame(maxWidth: .infinity, alignment: .leading)
+  }
+
+  private func ctaLabel(compact: Bool = false) -> some View {
+    HStack {
+      Spacer(minLength: 0)
+      HStack(spacing: compact ? 2 : 3) {
+        Text("학습하기")
+        Image(systemName: "chevron.right")
+      }
+      .font(.system(size: compact ? 9 : 11, weight: .bold, design: .rounded))
       .foregroundStyle(WidgetColors.accent)
       .lineLimit(1)
-      .padding(.horizontal, 8)
-      .padding(.vertical, 5)
+    }
+  }
+
+  private func categoryChip(
+    fontSize: CGFloat,
+    horizontalPadding: CGFloat,
+    verticalPadding: CGFloat
+  ) -> some View {
+    Text(categoryLabel)
+      .font(.system(size: fontSize, weight: .bold, design: .rounded))
+      .foregroundStyle(WidgetColors.accent)
+      .lineLimit(1)
+      .minimumScaleFactor(0.8)
+      .padding(.horizontal, horizontalPadding)
+      .padding(.vertical, verticalPadding)
       .background(WidgetColors.accentSoft, in: Capsule())
   }
 
@@ -251,9 +283,7 @@ private enum WidgetDataStore {
     dateLabel: "",
     word: "오늘 표현 준비 중",
     meaning: "앱을 열면 오늘 표현이 표시돼요.",
-    category: "Weglish",
-    example: "",
-    exampleMeaning: ""
+    category: "Weglish"
   )
 
   private static let suiteName = "group.com.onedayoneword"
@@ -271,9 +301,7 @@ private enum WidgetDataStore {
       dateLabel: defaults.string(forKey: WidgetDataKey.dateLabel.rawValue)?.trimmed ?? "",
       word: word,
       meaning: defaults.string(forKey: WidgetDataKey.meaning.rawValue)?.trimmed ?? "",
-      category: defaults.string(forKey: WidgetDataKey.category.rawValue)?.trimmed ?? "",
-      example: defaults.string(forKey: WidgetDataKey.example.rawValue)?.trimmed ?? "",
-      exampleMeaning: defaults.string(forKey: WidgetDataKey.exampleMeaning.rawValue)?.trimmed ?? ""
+      category: defaults.string(forKey: WidgetDataKey.category.rawValue)?.trimmed ?? ""
     )
   }
 }
@@ -283,8 +311,6 @@ private enum WidgetDataKey: String {
   case meaning
   case category
   case dateLabel
-  case example
-  case exampleMeaning
 }
 
 private extension String {

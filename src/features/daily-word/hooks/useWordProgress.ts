@@ -148,8 +148,6 @@ export function useWordProgress() {
         ? {
             category: todayWord.category,
             dateLabel: formatWidgetDateLabel(todayDate),
-            example: todayWord.example,
-            exampleMeaning: todayWord.exampleKo,
             meaning: todayWord.meaningKo,
             phrase: todayWord.phrase,
           }

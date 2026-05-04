@@ -3,8 +3,6 @@ import { NativeModules } from 'react-native';
 export type WidgetDataPayload = {
   category: string;
   dateLabel: string;
-  example: string;
-  exampleMeaning: string;
   meaning: string;
   phrase: string;
 };
