@@ -18,6 +18,7 @@ import {
   loadWordProgress,
   saveWordProgress,
 } from '../storage/wordProgressStorage';
+import { updateWidgetData } from '../../../shared/native/widgetData';
 
 const EMPTY_APPLICATION_SENTENCES: string[] = [];
 
@@ -141,6 +142,23 @@ export function useWordProgress() {
     ? applicationSentences[todayWord.id] ?? EMPTY_APPLICATION_SENTENCES
     : EMPTY_APPLICATION_SENTENCES;
 
+  useEffect(() => {
+    updateWidgetData(
+      todayWord
+        ? {
+            category: todayWord.category,
+            dateLabel: formatWidgetDateLabel(todayDate),
+            example: todayWord.example,
+            exampleMeaning: todayWord.exampleKo,
+            meaning: todayWord.meaningKo,
+            phrase: todayWord.phrase,
+          }
+        : null,
+    ).catch(() => {
+      // Widget sync should never block the learning flow.
+    });
+  }, [todayDate, todayWord]);
+
   return {
     achievedWordGroups: wordLists?.achievedWordGroups ?? [],
     achievedWords: wordLists?.achievedWords ?? [],
@@ -162,4 +180,16 @@ export function useWordProgress() {
     updateApplicationSentences,
     updateSelectedCategories,
   };
+}
+
+function formatWidgetDateLabel(dateKey: string) {
+  const dateMatch = dateKey.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+
+  if (!dateMatch) {
+    return '';
+  }
+
+  const [, , month, day] = dateMatch;
+
+  return `${Number(month)}월 ${Number(day)}일`;
 }
