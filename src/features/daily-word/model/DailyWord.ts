@@ -27,7 +27,7 @@ export type AchievedWordGroup = {
 
 export type WordProgress = {
   achievedDates: Record<string, string>;
-  applicationSentences: Record<string, string>;
+  applicationSentences: Record<string, string[]>;
   selectedCategories: string[];
   version: 1;
   seed: string;

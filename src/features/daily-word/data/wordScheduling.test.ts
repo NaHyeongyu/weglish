@@ -7,10 +7,11 @@ import {
   getWordStatus,
   moveWordToPending,
   selectNextTodayWord,
-  setApplicationSentence,
+  setApplicationSentences,
   setSelectedCategories,
   setWordStatus,
 } from './wordScheduling';
+import type { WordProgress } from '../model/DailyWord';
 
 function testDate(dayOffset: number) {
   return new Date(2026, 4, 3 + dayOffset, 9);
@@ -126,22 +127,45 @@ describe('word scheduling', () => {
     progress = ensureTodayWord(progress, testDate(0));
     const wordId = progress.todayWordId;
 
-    progress = setApplicationSentence(
-      progress,
-      wordId,
+    progress = setApplicationSentences(progress, wordId, [
       'My team specializes in customer support.',
-    );
-    expect(progress.applicationSentences[wordId]).toBe(
+      '',
+      'My team specialized in customer support last year.',
+    ]);
+    expect(progress.applicationSentences[wordId]).toEqual([
       'My team specializes in customer support.',
-    );
+      '',
+      'My team specialized in customer support last year.',
+    ]);
 
     progress = setWordStatus(progress, wordId, 'achieve');
-    expect(progress.applicationSentences[wordId]).toBe(
+    expect(progress.applicationSentences[wordId]).toEqual([
       'My team specializes in customer support.',
-    );
+      '',
+      'My team specialized in customer support last year.',
+    ]);
 
-    progress = setApplicationSentence(progress, wordId, '');
+    progress = setApplicationSentences(progress, wordId, []);
     expect(progress.applicationSentences[wordId]).toBeUndefined();
+  });
+
+  it('normalizes legacy single application sentences into sentence lists', () => {
+    let progress = createProgressWithAllCategories('legacy-sentence-seed');
+
+    progress = ensureTodayWord(progress, testDate(0));
+    const wordId = progress.todayWordId;
+    const legacyProgress = {
+      ...progress,
+      applicationSentences: {
+        [wordId]: 'I will look into it.',
+      },
+    } as unknown as WordProgress;
+
+    const normalizedProgress = ensureTodayWord(legacyProgress, testDate(0));
+
+    expect(normalizedProgress.applicationSentences[wordId]).toEqual([
+      'I will look into it.',
+    ]);
   });
 
   it('clears the application sentence when a completed word returns to pending', () => {
@@ -149,7 +173,9 @@ describe('word scheduling', () => {
 
     progress = ensureTodayWord(progress, testDate(0));
     const wordId = progress.todayWordId;
-    progress = setApplicationSentence(progress, wordId, 'I will look into it.');
+    progress = setApplicationSentences(progress, wordId, [
+      'I will look into it.',
+    ]);
     progress = setWordStatus(progress, wordId, 'achieve', testDate(1));
 
     progress = moveWordToPending(progress, wordId);

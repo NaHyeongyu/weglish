@@ -108,9 +108,9 @@ function TabIcon({ color, name }: TabIconProps) {
 
   return (
     <View style={styles.iconFrame}>
-      <View style={styles.profileIcon}>
-        <View style={[styles.profileHead, { backgroundColor: color }]} />
-        <View style={[styles.profileBody, { borderColor: color }]} />
+      <View style={[styles.profileCircle, { borderColor: color }]}>
+        <View style={[styles.profileHead, { borderColor: color }]} />
+        <View style={[styles.profileShoulders, { borderColor: color }]} />
       </View>
     </View>
   );
@@ -156,22 +156,30 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     width: 24,
   },
-  profileBody: {
-    borderBottomWidth: 0,
-    borderTopLeftRadius: 9,
-    borderTopRightRadius: 9,
+  profileCircle: {
+    alignItems: 'center',
+    borderRadius: 12,
     borderWidth: 2,
-    height: 8,
-    width: 18,
+    height: 23,
+    justifyContent: 'center',
+    overflow: 'hidden',
+    width: 23,
   },
   profileHead: {
-    borderRadius: 5,
-    height: 10,
-    width: 10,
+    borderRadius: 4,
+    borderWidth: 2,
+    height: 8,
+    marginTop: 2,
+    width: 8,
   },
-  profileIcon: {
-    alignItems: 'center',
-    gap: 2,
+  profileShoulders: {
+    borderBottomWidth: 0,
+    borderTopLeftRadius: 8,
+    borderTopRightRadius: 8,
+    borderWidth: 2,
+    height: 6,
+    marginTop: 2,
+    width: 14,
   },
   reviewDot: {
     borderRadius: 3,

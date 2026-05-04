@@ -40,7 +40,7 @@ type AchievedWordSection = {
 type ReviewWordListProps = {
   achievedWordGroups: AchievedWordGroup[];
   achievedWords: DailyWord[];
-  applicationSentences: Record<string, string>;
+  applicationSentences: Record<string, string[]>;
   inProgressWords: DailyWord[];
   onAddCategory: (category: string) => void;
   onCopyText: (text: string) => void;
@@ -106,7 +106,7 @@ export function ReviewWordList({
         showsVerticalScrollIndicator={false}
       >
         <ReviewWordDetail
-          applicationSentence={applicationSentences[detail.word.id] ?? ''}
+          applicationSentences={applicationSentences[detail.word.id] ?? []}
           completedDate={achievedDateByWordId[detail.word.id] ?? ''}
           mode={detail.mode}
           onBack={() => setDetail(null)}
@@ -443,7 +443,7 @@ function SearchInput({ onChangeText, onClear, value }: SearchInputProps) {
 }
 
 type ReviewWordDetailProps = {
-  applicationSentence: string;
+  applicationSentences: string[];
   completedDate: string;
   mode: ReviewTab;
   onBack: () => void;
@@ -454,7 +454,7 @@ type ReviewWordDetailProps = {
 };
 
 function ReviewWordDetail({
-  applicationSentence,
+  applicationSentences,
   completedDate,
   mode,
   onBack,
@@ -466,6 +466,12 @@ function ReviewWordDetail({
   const isAchieved = mode === 'achieved';
   const categoryTone = getCategoryBadgeTone(word.category);
   const tipText = buildWhenAndHowText(word);
+  const writtenApplicationSentences = applicationSentences
+    .map((sentence, index) => ({
+      index,
+      sentence,
+    }))
+    .filter(item => item.sentence.length > 0);
 
   return (
     <View style={styles.detailWrap}>
@@ -518,15 +524,33 @@ function ReviewWordDetail({
             <AppText color="textMuted" variant="label">
               내 응용문장
             </AppText>
-            {applicationSentence ? (
-              <CopyableText
-                color="textSecondary"
-                onCopyText={onCopyText}
-                style={styles.completedSentence}
-                variant="body"
-              >
-                {applicationSentence}
-              </CopyableText>
+            {writtenApplicationSentences.length > 0 ? (
+              <View style={styles.completedSentenceList}>
+                {writtenApplicationSentences.map(item => (
+                  <View
+                    key={`${word.id}-${item.index}`}
+                    style={styles.completedSentenceItem}
+                  >
+                    <View style={styles.completedSentenceNumber}>
+                      <AppText
+                        color="accentPressed"
+                        style={styles.completedSentenceNumberText}
+                        variant="caption"
+                      >
+                        {item.index + 1}
+                      </AppText>
+                    </View>
+                    <CopyableText
+                      color="textSecondary"
+                      onCopyText={onCopyText}
+                      style={styles.completedSentence}
+                      variant="body"
+                    >
+                      {item.sentence}
+                    </CopyableText>
+                  </View>
+                ))}
+              </View>
             ) : (
               <AppText
                 color="textMuted"
@@ -745,6 +769,7 @@ const styles = StyleSheet.create({
     gap: spacing.xxs,
   },
   completedSentence: {
+    flex: 1,
     lineHeight: 24,
   },
   completedSentenceBox: {
@@ -754,6 +779,28 @@ const styles = StyleSheet.create({
     borderWidth: StyleSheet.hairlineWidth,
     gap: spacing.xs,
     padding: spacing.base,
+  },
+  completedSentenceItem: {
+    alignItems: 'flex-start',
+    flexDirection: 'row',
+    gap: spacing.xs,
+  },
+  completedSentenceList: {
+    gap: spacing.s,
+  },
+  completedSentenceNumber: {
+    alignItems: 'center',
+    backgroundColor: colors.accentSoft,
+    borderRadius: 999,
+    height: 22,
+    justifyContent: 'center',
+    marginTop: 1,
+    width: 22,
+  },
+  completedSentenceNumberText: {
+    fontSize: 12,
+    fontWeight: '800',
+    lineHeight: 16,
   },
   content: {
     paddingBottom: 96,

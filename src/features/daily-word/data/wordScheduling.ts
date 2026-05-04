@@ -192,21 +192,22 @@ export function setWordStatus(
   };
 }
 
-export function setApplicationSentence(
+export function setApplicationSentences(
   progress: WordProgress,
   wordId: string,
-  sentence: string,
+  sentences: string[],
 ): WordProgress {
   if (!validWordIds.has(wordId)) {
     return progress;
   }
 
   const applicationSentences = { ...progress.applicationSentences };
+  const normalizedSentences = trimTrailingEmptyApplicationSentences(sentences);
 
-  if (sentence.length === 0) {
+  if (normalizedSentences.length === 0) {
     delete applicationSentences[wordId];
   } else {
-    applicationSentences[wordId] = sentence;
+    applicationSentences[wordId] = normalizedSentences;
   }
 
   return {
@@ -215,14 +216,22 @@ export function setApplicationSentence(
   };
 }
 
+export function setApplicationSentence(
+  progress: WordProgress,
+  wordId: string,
+  sentence: string,
+): WordProgress {
+  return setApplicationSentences(progress, wordId, sentence ? [sentence] : []);
+}
+
 export function moveWordToPending(
   progress: WordProgress,
   wordId: string,
 ): WordProgress {
-  return setApplicationSentence(
+  return setApplicationSentences(
     setWordStatus(progress, wordId, 'pending'),
     wordId,
-    '',
+    [],
   );
 }
 
@@ -274,11 +283,16 @@ function normalizeProgress(progress: WordProgress): WordProgress {
       ),
   ) as Record<string, StoredLearningStatus>;
   const applicationSentences = Object.fromEntries(
-    Object.entries(progress.applicationSentences ?? {}).filter(
-      ([wordId, sentence]) =>
-        validWordIds.has(wordId) && typeof sentence === 'string',
-    ),
-  ) as Record<string, string>;
+    Object.entries(
+      (progress.applicationSentences ?? {}) as Record<string, unknown>,
+    )
+      .filter(([wordId]) => validWordIds.has(wordId))
+      .map(([wordId, sentences]) => [
+        wordId,
+        normalizeApplicationSentences(sentences),
+      ])
+      .filter(([, sentences]) => sentences.length > 0),
+  ) as Record<string, string[]>;
   const achievedDates = Object.fromEntries(
     Object.entries(progress.achievedDates ?? {}).filter(
       ([wordId, date]) => validWordIds.has(wordId) && typeof date === 'string',
@@ -341,6 +355,30 @@ function getPendingWords(progress: WordProgress) {
   return getEligibleWords(progress).filter(
     word => getWordStatus(progress, word.id) !== 'achieve',
   );
+}
+
+function normalizeApplicationSentences(value: unknown): string[] {
+  if (typeof value === 'string') {
+    return value ? [value] : [];
+  }
+
+  if (!Array.isArray(value)) {
+    return [];
+  }
+
+  return trimTrailingEmptyApplicationSentences(
+    value.map(sentence => (typeof sentence === 'string' ? sentence : '')),
+  );
+}
+
+function trimTrailingEmptyApplicationSentences(sentences: string[]) {
+  let endIndex = sentences.length;
+
+  while (endIndex > 0 && sentences[endIndex - 1].length === 0) {
+    endIndex -= 1;
+  }
+
+  return sentences.slice(0, endIndex);
 }
 
 function isEligibleWord(progress: WordProgress, word: DailyWord) {

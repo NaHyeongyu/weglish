@@ -50,13 +50,13 @@ export function DailyWordScreen() {
     needsCategorySelection,
     pendingCount,
     selectedCategories,
-    todayApplicationSentence,
+    todayApplicationSentences,
     todayDate,
     todayStatus,
     todayWord,
     totalCount,
     unselectedCategoryOptions,
-    updateApplicationSentence,
+    updateApplicationSentences,
     updateSelectedCategories,
   } = useWordProgress();
   const shouldCenterContent =
@@ -120,9 +120,9 @@ export function DailyWordScreen() {
     [showToast],
   );
 
-  const handleApplicationSentenceChange = useCallback(
-    (wordId: string, sentence: string) => {
-      updateApplicationSentence(wordId, sentence);
+  const handleApplicationSentencesChange = useCallback(
+    (wordId: string, sentences: string[]) => {
+      updateApplicationSentences(wordId, sentences);
 
       if (saveToastTimerRef.current) {
         clearTimeout(saveToastTimerRef.current);
@@ -133,7 +133,7 @@ export function DailyWordScreen() {
         saveToastTimerRef.current = null;
       }, 1400);
     },
-    [showToast, updateApplicationSentence],
+    [showToast, updateApplicationSentences],
   );
 
   const handleAddCategory = useCallback(
@@ -154,8 +154,8 @@ export function DailyWordScreen() {
       return;
     }
 
-    markAchieved(todayWord.id, todayApplicationSentence);
-  }, [markAchieved, todayApplicationSentence, todayWord]);
+    markAchieved(todayWord.id, todayApplicationSentences);
+  }, [markAchieved, todayApplicationSentences, todayWord]);
   const handleContentRequestPress = useCallback(() => {
     showToast('콘텐츠 추가 요청은 곧 연결할게요.');
   }, [showToast]);
@@ -212,9 +212,9 @@ export function DailyWordScreen() {
                   showsVerticalScrollIndicator={false}
                 >
                   <DailyWordCard
-                    applicationSentence={todayApplicationSentence}
-                    onApplicationSentenceChange={sentence =>
-                      handleApplicationSentenceChange(todayWord.id, sentence)
+                    applicationSentences={todayApplicationSentences}
+                    onApplicationSentencesChange={sentences =>
+                      handleApplicationSentencesChange(todayWord.id, sentences)
                     }
                     onCopyText={handleCopyText}
                     onSpeakText={handleSpeakText}
@@ -462,7 +462,7 @@ function LearningGrass({ activityWeeks }: LearningGrassProps) {
     <View style={styles.grassCard}>
       <View style={styles.grassHeader}>
         <AppText color="textStrong" variant="sectionTitle">
-          학습 잔디
+          학습기록
         </AppText>
         <View style={styles.grassLegend}>
           <AppText color="textMuted" variant="caption">
@@ -496,49 +496,100 @@ function LearningGrass({ activityWeeks }: LearningGrassProps) {
         ))}
       </View>
       <View style={styles.grassGrid}>
-        {activityWeeks.map(week => (
-          <View key={week.key} style={styles.grassWeek}>
-            {week.days.map(day => (
-              <Pressable
-                accessibilityLabel={`${formatActivityDateLabel(day.dateKey)} ${
-                  day.count
-                }개 완료`}
-                accessibilityRole="button"
-                key={day.dateKey}
-                onPress={() => setSelectedDay(day)}
-                style={[
-                  styles.grassCell,
-                  {
-                    backgroundColor: getActivityColor(day.count, day.isFuture),
-                  },
-                  day.isToday && styles.grassCellToday,
-                  selectedDay?.dateKey === day.dateKey &&
-                    styles.grassCellSelected,
-                ]}
-              />
-            ))}
+        {activityWeeks.map((week, weekIndex) => (
+          <View
+            key={week.key}
+            style={[
+              styles.grassWeek,
+              week.days.some(day => day.dateKey === selectedDay?.dateKey) &&
+                styles.grassWeekSelected,
+            ]}
+          >
+            {week.days.map((day, dayIndex) => {
+              const isSelected = selectedDay?.dateKey === day.dateKey;
+              const tooltipHorizontalStyle = getGrassTooltipHorizontalStyle(
+                activityWeeks.length,
+                weekIndex,
+              );
+              const tooltipVerticalStyle =
+                dayIndex <= 1
+                  ? styles.grassTooltipBelow
+                  : styles.grassTooltipAbove;
+              const tooltipTailVerticalStyle =
+                dayIndex <= 1
+                  ? styles.grassTooltipTailTop
+                  : styles.grassTooltipTailBottom;
+
+              return (
+                <Pressable
+                  accessibilityLabel={`${formatActivityDateLabel(
+                    day.dateKey,
+                  )} ${day.count}개 완료`}
+                  accessibilityRole="button"
+                  hitSlop={8}
+                  key={day.dateKey}
+                  onPress={() => setSelectedDay(day)}
+                  style={[
+                    styles.grassCellButton,
+                    isSelected && styles.grassCellButtonSelected,
+                  ]}
+                >
+                  <View
+                    style={[
+                      styles.grassCell,
+                      {
+                        backgroundColor: getActivityColor(
+                          day.count,
+                          day.isFuture,
+                        ),
+                      },
+                      day.isToday && styles.grassCellToday,
+                      isSelected && styles.grassCellSelected,
+                    ]}
+                  />
+                  {isSelected ? (
+                    <View
+                      pointerEvents="none"
+                      style={[
+                        styles.grassTooltip,
+                        tooltipHorizontalStyle,
+                        tooltipVerticalStyle,
+                      ]}
+                    >
+                      <AppText
+                        color="white"
+                        numberOfLines={1}
+                        style={styles.grassTooltipDate}
+                        variant="caption"
+                      >
+                        {formatActivityDateLabel(day.dateKey)}
+                      </AppText>
+                      <AppText
+                        color="white"
+                        style={styles.grassTooltipCount}
+                        variant="caption"
+                      >
+                        {day.count}개 완료
+                      </AppText>
+                      <View
+                        style={[
+                          styles.grassTooltipTail,
+                          getGrassTooltipTailHorizontalStyle(
+                            activityWeeks.length,
+                            weekIndex,
+                          ),
+                          tooltipTailVerticalStyle,
+                        ]}
+                      />
+                    </View>
+                  ) : null}
+                </Pressable>
+              );
+            })}
           </View>
         ))}
       </View>
-      {selectedDay ? (
-        <View style={styles.grassSelectedInfo}>
-          <View
-            style={[
-              styles.grassSelectedDot,
-              {
-                backgroundColor: getActivityColor(
-                  selectedDay.count,
-                  selectedDay.isFuture,
-                ),
-              },
-            ]}
-          />
-          <AppText color="textSecondary" style={styles.grassSelectedText}>
-            {formatActivityDateLabel(selectedDay.dateKey)} · {selectedDay.count}
-            개 완료
-          </AppText>
-        </View>
-      ) : (
+      {selectedDay ? null : (
         <View style={styles.grassSelectedInfo}>
           <View style={styles.grassSelectedDotEmpty} />
           <AppText color="textMuted" style={styles.grassSelectedText}>
@@ -683,6 +734,33 @@ function getActivityColor(count: number, isFuture: boolean) {
   }
 
   return colors.gray100;
+}
+
+function getGrassTooltipHorizontalStyle(totalWeeks: number, weekIndex: number) {
+  if (weekIndex <= 1) {
+    return styles.grassTooltipStart;
+  }
+
+  if (weekIndex >= totalWeeks - 2) {
+    return styles.grassTooltipEnd;
+  }
+
+  return styles.grassTooltipCenter;
+}
+
+function getGrassTooltipTailHorizontalStyle(
+  totalWeeks: number,
+  weekIndex: number,
+) {
+  if (weekIndex <= 1) {
+    return styles.grassTooltipTailStart;
+  }
+
+  if (weekIndex >= totalWeeks - 2) {
+    return styles.grassTooltipTailEnd;
+  }
+
+  return styles.grassTooltipTailCenter;
 }
 
 function startOfDay(date: Date) {
@@ -913,6 +991,15 @@ const styles = StyleSheet.create({
     marginBottom: spacing.sm,
     padding: spacing.base,
   },
+  grassCellButton: {
+    height: 12,
+    position: 'relative',
+    width: 12,
+    zIndex: 1,
+  },
+  grassCellButtonSelected: {
+    zIndex: 30,
+  },
   grassCell: {
     borderRadius: 3,
     height: 12,
@@ -962,11 +1049,6 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     marginBottom: -spacing.xs,
   },
-  grassSelectedDot: {
-    borderRadius: 4,
-    height: 8,
-    width: 8,
-  },
   grassSelectedDotEmpty: {
     backgroundColor: colors.gray200,
     borderRadius: 4,
@@ -987,8 +1069,74 @@ const styles = StyleSheet.create({
     fontSize: 13,
     lineHeight: 18,
   },
+  grassTooltip: {
+    backgroundColor: colors.gray900,
+    borderRadius: 8,
+    elevation: 3,
+    minWidth: 118,
+    paddingHorizontal: spacing.s,
+    paddingVertical: spacing.xs,
+    position: 'absolute',
+    shadowColor: colors.gray900,
+    shadowOffset: {
+      height: 6,
+      width: 0,
+    },
+    shadowOpacity: 0.18,
+    shadowRadius: 10,
+    zIndex: 40,
+  },
+  grassTooltipAbove: {
+    bottom: 20,
+  },
+  grassTooltipBelow: {
+    top: 20,
+  },
+  grassTooltipCenter: {
+    left: -53,
+  },
+  grassTooltipCount: {
+    fontSize: 12,
+    fontWeight: '800',
+    lineHeight: 17,
+  },
+  grassTooltipDate: {
+    fontSize: 11,
+    lineHeight: 16,
+  },
+  grassTooltipEnd: {
+    right: -2,
+  },
+  grassTooltipStart: {
+    left: -2,
+  },
+  grassTooltipTail: {
+    backgroundColor: colors.gray900,
+    height: 8,
+    position: 'absolute',
+    transform: [{ rotate: '45deg' }],
+    width: 8,
+  },
+  grassTooltipTailBottom: {
+    bottom: -4,
+  },
+  grassTooltipTailCenter: {
+    left: 55,
+  },
+  grassTooltipTailEnd: {
+    right: 4,
+  },
+  grassTooltipTailStart: {
+    left: 4,
+  },
+  grassTooltipTailTop: {
+    top: -4,
+  },
   grassWeek: {
     gap: 5,
+  },
+  grassWeekSelected: {
+    zIndex: 20,
   },
   copyToast: {
     alignSelf: 'center',

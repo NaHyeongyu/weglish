@@ -20,8 +20,13 @@ export function getCategoryLabel(category: string) {
     Work: '💼',
     'Working Holiday': '🧳',
   };
+  const labelByCategory: Record<string, string> = {
+    Basic: '왕초보용',
+  };
 
-  return `${emojiByCategory[category] ?? '✨'} ${category}`;
+  return `${emojiByCategory[category] ?? '✨'} ${
+    labelByCategory[category] ?? category
+  }`;
 }
 
 export function getCategoryBadgeTone(category: string): CategoryBadgeTone {

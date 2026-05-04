@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "weglish_v1_app_dataset_cleaned_no_notes.xlsx"
+SOURCE = ROOT / "weglish_v1_app_dataset_usage_pattern_friendly_ko.xlsx"
 SOURCE_SHEET = "App Dataset"
 OUTPUT = ROOT / "src/features/daily-word/data/wordBank.generated.ts"
 NS = {
@@ -128,6 +128,13 @@ def main() -> None:
 
         return row[position]
 
+    def get_optional_row_value(row: list[str], header: str) -> str:
+        position = index.get(header)
+        if position is None or position >= len(row):
+            return ""
+
+        return row[position]
+
     words = []
     seen_ids = set()
 
@@ -137,7 +144,8 @@ def main() -> None:
 
         source_id = get_row_value(row, "ID")
         phrase = get_row_value(row, "Expression")
-        generated_id = f"wg4-{int(float(source_id)):04d}-{slugify(phrase)}"
+        id_phrase = get_optional_row_value(row, "Base Expression") or phrase
+        generated_id = f"wg4-{int(float(source_id)):04d}-{slugify(id_phrase)}"
         if generated_id in seen_ids:
             generated_id = f"{generated_id}-{len(seen_ids) + 1}"
         seen_ids.add(generated_id)

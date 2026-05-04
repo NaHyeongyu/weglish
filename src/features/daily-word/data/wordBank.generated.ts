@@ -5,79 +5,79 @@ export const wordBank = [
   {
     id: 'wg4-0001-ask-for',
     sourceId: 1,
-    phrase: 'ask for',
+    phrase: 'ask for A',
     meaningKo: '~을 요청하다',
     category: 'Daily',
     level: 'A2',
     example: 'Can I ask for a day off?',
     exampleKo: '하루 휴가를 요청해도 될까요?',
     usageNuance:
-      "'ask for'는 '무언가를 요청하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 ask + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'ask for A는 ‘~을 요청하다’라는 뜻이에요. 도움, 휴가, 정보, 허락처럼 상대에게 원하는 것을 요청할 때 써요. A 자리에는 도움, 휴가, 정보처럼 요청하는 것을 넣으면 돼요. 예문처럼 ‘Can I ask for a day off?’라고 말하면 ‘하루 휴가를 요청해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0002-focus-on',
     sourceId: 2,
-    phrase: 'focus on',
+    phrase: 'focus on A',
     meaningKo: '~에 집중하다',
     category: 'Daily',
     level: 'A2',
     example: 'I need to focus on my English.',
     exampleKo: '영어에 집중해야 해요.',
     usageNuance:
-      "'focus on'는 '어떤 대상이나 상황에 집중하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'focus on A는 ‘~에 집중하다’라는 뜻이에요. 공부, 일, 문제처럼 집중할 대상을 말할 때 써요. A 자리에는 English, work, this task처럼 집중할 대상을 넣으면 돼요. 예문처럼 ‘I need to focus on my English.’라고 말하면 ‘영어에 집중해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0003-get-to',
     sourceId: 3,
-    phrase: 'get to',
+    phrase: 'get to A',
     meaningKo: '~에 도착하다',
     category: 'Daily',
     level: 'A2',
     example: 'What time did you get to work?',
     exampleKo: '몇 시에 직장에 도착했어요?',
     usageNuance:
-      "'get to'는 '어떤 대상이나 상황에 도착하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'get to A는 ‘~에 도착하다’라는 뜻이에요. 장소나 지역에 도착한 시간을 말할 때 써요. A 자리에는 work, the station, Australia처럼 도착한 장소를 넣으면 돼요. 예문처럼 ‘What time did you get to work?’라고 말하면 ‘몇 시에 직장에 도착했어요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0004-hope-for',
     sourceId: 4,
-    phrase: 'hope for',
+    phrase: 'hope for A',
     meaningKo: '~을 바라다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m hoping for good news.',
     exampleKo: '좋은 소식을 바라고 있어요.',
     usageNuance:
-      "'hope for'는 '무언가를 바라다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'hope for A는 ‘~을 바라다’라는 뜻이에요. 좋은 소식, 결과, 기회처럼 원하는 일이 있음을 말할 때 써요. A 자리에는 good news, a better result처럼 기대하는 결과를 넣으면 돼요. 예문처럼 ‘I’m hoping for good news.’라고 말하면 ‘좋은 소식을 바라고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0005-know-about',
     sourceId: 5,
-    phrase: 'know about',
+    phrase: 'know about A',
     meaningKo: '~에 대해 알다',
     category: 'Daily',
     level: 'A2',
     example: 'Do you know about this place?',
     exampleKo: '이 장소에 대해 알아요?',
     usageNuance:
-      "'know about'는 '어떤 것에 대해 알다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'know about A는 ‘~에 대해 알다’라는 뜻이에요. 장소, 규칙, 소식, 사람에 대해 알고 있는지 말할 때 써요. A 자리에는 this place, the rule처럼 알고 있는 정보나 대상을 넣으면 돼요. 예문처럼 ‘Do you know about this place?’라고 말하면 ‘이 장소에 대해 알아요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0006-leave-for',
     sourceId: 6,
-    phrase: 'leave for',
+    phrase: 'leave for A',
     meaningKo: '~로 떠나다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m leaving for Brisbane tomorrow.',
     exampleKo: '내일 브리즈번으로 떠나요.',
     usageNuance:
-      "'leave for'는 '어떤 곳이나 방법으로 떠나다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'leave for A는 ‘~로 떠나다’라는 뜻이에요. 어딘가로 출발하거나 떠난다고 말할 때 써요. A 자리에는 Brisbane, work, school처럼 향하는 목적지를 넣으면 돼요. 예문처럼 ‘I’m leaving for Brisbane tomorrow.’라고 말하면 ‘내일 브리즈번으로 떠나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -90,306 +90,306 @@ export const wordBank = [
     example: 'I’m just looking around.',
     exampleKo: '그냥 둘러보는 중이에요.',
     usageNuance:
-      "'look around'는 '둘러보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look around는 ‘둘러보다’라는 뜻이에요. 가게, 방, 동네처럼 장소를 가볍게 살펴볼 때 써요. 예문처럼 ‘I’m just looking around.’라고 말하면 ‘그냥 둘러보는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0008-look-for',
     sourceId: 8,
-    phrase: 'look for',
+    phrase: 'look for A',
     meaningKo: '~을 찾다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m looking for my keys.',
     exampleKo: '열쇠를 찾고 있어요.',
     usageNuance:
-      "'look for'는 '무언가를 찾다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look for A는 ‘~을 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. A 자리에는 keys, a job, a room처럼 찾는 대상을 넣으면 돼요. 예문처럼 ‘I’m looking for my keys.’라고 말하면 ‘열쇠를 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0009-pay-by',
     sourceId: 9,
-    phrase: 'pay by',
+    phrase: 'pay by A',
     meaningKo: '~로 결제하다',
     category: 'Daily',
     level: 'A2',
     example: 'Can I pay by card?',
     exampleKo: '카드로 결제할 수 있나요?',
     usageNuance:
-      "'pay by'는 '어떤 곳이나 방법으로 결제하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'pay by A는 ‘~로 결제하다’라는 뜻이에요. 카드, 현금, 계좌이체처럼 결제수단을 말할 때 써요. A 자리에는 card, cash처럼 결제수단을 넣으면 돼요. 예문처럼 ‘Can I pay by card?’라고 말하면 ‘카드로 결제할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0010-pay-for',
     sourceId: 10,
-    phrase: 'pay for',
+    phrase: 'pay for A',
     meaningKo: '~의 비용을 내다, ~값을 지불하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’ll pay for dinner.',
     exampleKo: '저녁은 제가 낼게요.',
     usageNuance:
-      "'pay for'는 '무언가의 비용을 내다, 무언가값을 지불하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'pay for A는 ‘~의 비용을 내다, ~값을 지불하다’라는 뜻이에요. 식사, 물건, 서비스처럼 비용을 내는 대상을 말할 때 써요. A 자리에는 dinner, the ticket처럼 돈을 내는 대상을 넣으면 돼요. 예문처럼 ‘I’ll pay for dinner.’라고 말하면 ‘저녁은 제가 낼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0011-prepare-for',
     sourceId: 11,
-    phrase: 'prepare for',
+    phrase: 'prepare for A',
     meaningKo: '~을 준비하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m preparing for the interview.',
     exampleKo: '면접을 준비하고 있어요.',
     usageNuance:
-      "'prepare for'는 '무언가를 준비하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'prepare for A는 ‘~을 준비하다’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. A 자리에는 interview, trip, test처럼 준비하는 일을 넣으면 돼요. 예문처럼 ‘I’m preparing for the interview.’라고 말하면 ‘면접을 준비하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0012-speak-to',
     sourceId: 12,
-    phrase: 'speak to',
-    meaningKo: '~와 이야기하다',
+    phrase: 'speak to A',
+    meaningKo: '~와 이야기하다 / ~에게 말하다',
     category: 'Daily',
     level: 'A2',
     example: 'Can I speak to the manager?',
     exampleKo: '매니저와 이야기할 수 있을까요?',
     usageNuance:
-      "'speak to'는 '누군가와 이야기하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'speak to A는 ‘~와 이야기하다 / ~에게 말하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Can I speak to the manager?’라고 말하면 ‘매니저와 이야기할 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0013-talk-to',
     sourceId: 13,
-    phrase: 'talk to',
-    meaningKo: '~에게 말하다',
+    phrase: 'talk to someone',
+    meaningKo: '~와 이야기하다 / ~에게 말하다',
     category: 'Daily',
     level: 'A2',
     example: 'I need to talk to you.',
     exampleKo: '너랑 이야기해야 해요.',
     usageNuance:
-      "'talk to'는 '어떤 대상이나 상황에 게 말하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'talk to someone는 ‘~와 이야기하다 / ~에게 말하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I need to talk to you.’라고 말하면 ‘너랑 이야기해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0014-think-about',
     sourceId: 14,
-    phrase: 'think about',
+    phrase: 'think about A',
     meaningKo: '~에 대해 생각하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m thinking about moving.',
     exampleKo: '이사할까 생각 중이에요.',
     usageNuance:
-      "'think about'는 '어떤 것에 대해 생각하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'think about A는 ‘~에 대해 생각하다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m thinking about moving.’라고 말하면 ‘이사할까 생각 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0015-think-of',
     sourceId: 15,
-    phrase: 'think of',
+    phrase: 'think of A',
     meaningKo: '~을 어떻게 생각하다 / ~을 떠올리다',
     category: 'Daily',
     level: 'A2',
     example: 'What do you think of this idea?',
     exampleKo: '이 아이디어 어떻게 생각해요?',
     usageNuance:
-      "'think of'는 '무언가를 어떻게 생각하다 / ~을 떠올리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'think of A는 ‘~을 어떻게 생각하다 / ~을 떠올리다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘What do you think of this idea?’라고 말하면 ‘이 아이디어 어떻게 생각해요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0016-wait-for',
     sourceId: 16,
-    phrase: 'wait for',
+    phrase: 'wait for A',
     meaningKo: '~을 기다리다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m waiting for the bus.',
     exampleKo: '버스를 기다리고 있어요.',
     usageNuance:
-      "'wait for'는 '무언가를 기다리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'wait for A는 ‘~을 기다리다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘I’m waiting for the bus.’라고 말하면 ‘버스를 기다리고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0017-aim-for',
     sourceId: 17,
-    phrase: 'aim for',
+    phrase: 'aim for A',
     meaningKo: '~을 목표로 하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m aiming for a better job this year.',
     exampleKo: '올해 더 좋은 일을 목표로 하고 있어요.',
     usageNuance:
-      "'aim for'는 '무언가를 목표로 하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 aim + for + goal처럼 잡으면 이해하기 쉽습니다.",
+      'aim for A는 ‘~을 목표로 하다’라는 뜻이에요. 원하는 결과나 기준을 목표로 삼을 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m aiming for a better job this year.’라고 말하면 ‘올해 더 좋은 일을 목표로 하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0018-be-addicted-to',
     sourceId: 18,
-    phrase: 'be addicted to',
+    phrase: 'be addicted to A',
     meaningKo: '~에 중독되다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m addicted to this show.',
     exampleKo: '이 프로그램에 빠졌어요.',
     usageNuance:
-      "'be addicted to'는 '어떤 대상이나 상황에 중독되다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + addicted + to + noun처럼 잡으면 이해하기 쉽습니다.",
+      'be addicted to A는 ‘~에 중독되다’라는 뜻이에요. 음식, 영상, 게임처럼 지나치게 빠져 있는 대상을 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m addicted to this show.’라고 말하면 ‘이 프로그램에 빠졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0019-be-anxious-about',
     sourceId: 19,
-    phrase: 'be anxious about',
+    phrase: 'be anxious about A',
     meaningKo: '~에 대해 불안하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m anxious about the interview.',
     exampleKo: '면접이 걱정돼요.',
     usageNuance:
-      "'be anxious about'는 '어떤 것에 대해 불안하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + anxious + about + event처럼 잡으면 이해하기 쉽습니다.",
+      'be anxious about A는 ‘~에 대해 불안하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m anxious about the interview.’라고 말하면 ‘면접이 걱정돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0020-be-certain-about',
     sourceId: 20,
-    phrase: 'be certain about',
+    phrase: 'be certain about A',
     meaningKo: '~에 대해 확신하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m not certain about the time.',
     exampleKo: '시간에 대해 확신이 없어요.',
     usageNuance:
-      "'be certain about'는 '어떤 것에 대해 확신하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + certain + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be certain about A는 ‘~에 대해 확신하다’라는 뜻이에요. 시간, 결정, 정보가 확실하지 않거나 확신한다고 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m not certain about the time.’라고 말하면 ‘시간에 대해 확신이 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0021-be-jealous-of',
     sourceId: 21,
-    phrase: 'be jealous of',
+    phrase: 'be jealous of A',
     meaningKo: '~을 질투하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m jealous of your confidence.',
     exampleKo: '당신의 자신감이 부러워요.',
     usageNuance:
-      "'be jealous of'는 '무언가를 질투하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + jealous + of + person/thing처럼 잡으면 이해하기 쉽습니다.",
+      'be jealous of A는 ‘~을 질투하다’라는 뜻이에요. 다른 사람의 능력, 상황, 물건을 부러워하거나 질투할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m jealous of your confidence.’라고 말하면 ‘당신의 자신감이 부러워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0022-be-pleased-about',
     sourceId: 22,
-    phrase: 'be pleased about',
+    phrase: 'be pleased about A',
     meaningKo: '~에 대해 기뻐하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m pleased about the result.',
     exampleKo: '그 결과가 기뻐요.',
     usageNuance:
-      "'be pleased about'는 '어떤 것에 대해 기뻐하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + pleased + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be pleased about A는 ‘~에 대해 기뻐하다’라는 뜻이에요. 결과나 소식에 만족하거나 기쁘다고 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m pleased about the result.’라고 말하면 ‘그 결과가 기뻐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0023-be-slow-at',
     sourceId: 23,
-    phrase: 'be slow at',
+    phrase: 'be slow at A',
     meaningKo: '~에 느리다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m slow at typing in English.',
     exampleKo: '영어로 타이핑하는 게 느려요.',
     usageNuance:
-      "'be slow at'는 '어떤 대상이나 상황에 느리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + slow + at + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be slow at A는 ‘~에 느리다’라는 뜻이에요. 타이핑, 말하기, 이해처럼 속도가 느리거나 서툰 부분을 말할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I’m slow at typing in English.’라고 말하면 ‘영어로 타이핑하는 게 느려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0024-be-terrified-of',
     sourceId: 24,
-    phrase: 'be terrified of',
+    phrase: 'be terrified of A',
     meaningKo: '~을 몹시 두려워하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m terrified of spiders.',
     exampleKo: '거미가 너무 무서워요.',
     usageNuance:
-      "'be terrified of'는 '무언가를 몹시 두려워하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + terrified + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be terrified of A는 ‘~을 몹시 두려워하다’라는 뜻이에요. 무서워하는 대상이나 상황을 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m terrified of spiders.’라고 말하면 ‘거미가 너무 무서워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0025-drop-by',
     sourceId: 25,
-    phrase: 'drop by',
+    phrase: 'drop by / drop by A',
     meaningKo: '~에 잠깐 들르다',
     category: 'Daily',
     level: 'B1',
     example: 'I’ll drop by after work.',
     exampleKo: '퇴근 후에 잠깐 들를게요.',
     usageNuance:
-      "'drop by'는 '어떤 대상이나 상황에 잠깐 들르다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 drop + by + place처럼 잡으면 이해하기 쉽습니다.",
+      'drop by / drop by A는 ‘~에 잠깐 들르다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘I’ll drop by after work.’라고 말하면 ‘퇴근 후에 잠깐 들를게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0026-escape-from',
     sourceId: 26,
-    phrase: 'escape from',
+    phrase: 'escape from A',
     meaningKo: '~에서 벗어나다 / 탈출하다',
     category: 'Daily',
     level: 'B1',
     example: 'I needed to escape from stress.',
     exampleKo: '스트레스에서 벗어나야 했어요.',
     usageNuance:
-      "'escape from'는 '어떤 대상이나 상황에 서 벗어나다 / 탈출하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'escape from A는 ‘~에서 벗어나다 / 탈출하다’라는 뜻이에요. 스트레스, 위험, 문제에서 벗어나는 상황을 말할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I needed to escape from stress.’라고 말하면 ‘스트레스에서 벗어나야 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0027-exchange-for',
     sourceId: 27,
-    phrase: 'exchange for',
-    meaningKo: '~와 교환하다',
+    phrase: 'exchange A for B',
+    meaningKo: 'A를 B로 교환하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can I exchange this for a smaller size?',
     exampleKo: '이걸 더 작은 사이즈로 교환할 수 있나요?',
     usageNuance:
-      "'exchange for'는 '누군가와 교환하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 exchange + thing + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'exchange A for B는 ‘A를 B로 교환하다’라는 뜻이에요. 사이즈, 물건, 티켓처럼 다른 것으로 바꾸고 싶을 때 써요. A 자리에는 바꾸거나 준비하는 대상, B 자리에는 교환 대상·목적·이유를 넣으면 돼요. 예문처럼 ‘Can I exchange this for a smaller size?’라고 말하면 ‘이걸 더 작은 사이즈로 교환할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0028-fit-into',
     sourceId: 28,
-    phrase: 'fit into',
+    phrase: 'fit into A',
     meaningKo: '~에 들어맞다, 적응하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m trying to fit into the new team.',
     exampleKo: '새 팀에 적응하려고 하고 있어요.',
     usageNuance:
-      "'fit into'는 '어떤 대상이나 상황에 들어맞다, 적응하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 fit + into + group/place처럼 잡으면 이해하기 쉽습니다.",
+      'fit into A는 ‘~에 들어맞다, 적응하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I’m trying to fit into the new team.’라고 말하면 ‘새 팀에 적응하려고 하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0029-hesitate-about',
     sourceId: 29,
-    phrase: 'hesitate about',
+    phrase: 'hesitate about A',
     meaningKo: '~을 망설이다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m hesitating about changing jobs.',
     exampleKo: '직장을 바꾸는 걸 망설이고 있어요.',
     usageNuance:
-      "'hesitate about'는 '무언가를 망설이다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hesitate + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'hesitate about A는 ‘~을 망설이다’라는 뜻이에요. 결정하기 전에 주저하거나 고민하는 상황을 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m hesitating about changing jobs.’라고 말하면 ‘직장을 바꾸는 걸 망설이고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0030-hunt-for',
     sourceId: 30,
-    phrase: 'hunt for',
+    phrase: 'hunt for A',
     meaningKo: '~을 찾다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m hunting for a cheap room.',
     exampleKo: '저렴한 방을 찾고 있어요.',
     usageNuance:
-      "'hunt for'는 '무언가를 찾다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hunt + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'hunt for A는 ‘~을 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. A 자리에는 keys, a job, a room처럼 찾는 대상을 넣으면 돼요. 예문처럼 ‘I’m hunting for a cheap room.’라고 말하면 ‘저렴한 방을 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -402,7 +402,7 @@ export const wordBank = [
     example: 'I didn’t mean to be rude.',
     exampleKo: '무례하게 굴려고 한 건 아니에요.',
     usageNuance:
-      "'I didn’t mean to.'는 '일부러 그런 건 아니에요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I didn’t mean to.는 ‘일부러 그런 건 아니에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I didn’t mean to be rude.’라고 말하면 ‘무례하게 굴려고 한 건 아니에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -415,7 +415,7 @@ export const wordBank = [
     example: 'I forgot about it.',
     exampleKo: '그걸 깜빡했어요.',
     usageNuance:
-      "'I forgot about it.'는 '그걸 깜빡했어요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I forgot about it.는 ‘그걸 깜빡했어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I forgot about it.’라고 말하면 ‘그걸 깜빡했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -428,20 +428,20 @@ export const wordBank = [
     example: 'I guess so.',
     exampleKo: '그런 것 같아요.',
     usageNuance:
-      "'I guess so.'는 '그런 것 같아요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I guess so.는 ‘그런 것 같아요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I guess so.’라고 말하면 ‘그런 것 같아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0034-inquire-about',
     sourceId: 34,
-    phrase: 'inquire about',
+    phrase: 'inquire about A',
     meaningKo: '~에 대해 문의하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m calling to inquire about the room.',
     exampleKo: '방에 대해 문의하려고 전화했어요.',
     usageNuance:
-      "'inquire about'는 '어떤 것에 대해 문의하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 inquire + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'inquire about A는 ‘~에 대해 문의하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m calling to inquire about the room.’라고 말하면 ‘방에 대해 문의하려고 전화했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -454,7 +454,7 @@ export const wordBank = [
     example: 'It depends on the weather.',
     exampleKo: '날씨에 따라 달라요.',
     usageNuance:
-      "'It depends.'는 '상황에 따라 달라요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It depends.는 ‘상황에 따라 달라요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘It depends on the weather.’라고 말하면 ‘날씨에 따라 달라요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -467,7 +467,7 @@ export const wordBank = [
     example: 'Sorry, it slipped my mind.',
     exampleKo: '죄송해요, 깜빡했어요.',
     usageNuance:
-      "'It slipped my mind.'는 '깜빡했어요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It slipped my mind.는 ‘깜빡했어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, it slipped my mind.’라고 말하면 ‘죄송해요, 깜빡했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -480,7 +480,7 @@ export const wordBank = [
     example: 'I’ll be right back.',
     exampleKo: '금방 돌아올게요.',
     usageNuance:
-      "'I’ll be right back.'는 '금방 돌아올게요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll be right back.는 ‘금방 돌아올게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll be right back.’라고 말하면 ‘금방 돌아올게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -493,7 +493,7 @@ export const wordBank = [
     example: 'I’ll let you know later.',
     exampleKo: '나중에 알려드릴게요.',
     usageNuance:
-      "'I’ll let you know.'는 '알려드릴게요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll let you know.는 ‘알려드릴게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll let you know later.’라고 말하면 ‘나중에 알려드릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -506,7 +506,7 @@ export const wordBank = [
     example: 'I’ll pass this time.',
     exampleKo: '이번에는 안 할게요.',
     usageNuance:
-      "'I’ll pass this time.'는 '이번에는 안 할게요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll pass this time.는 ‘이번에는 안 할게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll pass this time.’라고 말하면 ‘이번에는 안 할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -519,7 +519,7 @@ export const wordBank = [
     example: 'I’ll sort it out.',
     exampleKo: '제가 해결할게요.',
     usageNuance:
-      "'I’ll sort it out.'는 '제가 해결할게요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll sort it out.는 ‘제가 해결할게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll sort it out.’라고 말하면 ‘제가 해결할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -532,7 +532,7 @@ export const wordBank = [
     example: 'I’ll think about it.',
     exampleKo: '생각해볼게요.',
     usageNuance:
-      "'I’ll think about it.'는 '생각해볼게요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll think about it.는 ‘생각해볼게요’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. 예문처럼 ‘I’ll think about it.’라고 말하면 ‘생각해볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -545,7 +545,7 @@ export const wordBank = [
     example: 'I’m almost done.',
     exampleKo: '거의 다 했어요.',
     usageNuance:
-      "'I’m almost done.'는 '거의 다 했어요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m almost done.는 ‘거의 다 했어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m almost done.’라고 말하면 ‘거의 다 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -558,7 +558,7 @@ export const wordBank = [
     example: 'I’m getting there slowly.',
     exampleKo: '천천히 나아지고 있어요.',
     usageNuance:
-      "'I’m getting there.'는 '점점 나아지고 있어요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m getting there.는 ‘점점 나아지고 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m getting there slowly.’라고 말하면 ‘천천히 나아지고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -571,7 +571,7 @@ export const wordBank = [
     example: 'I’m in a hurry right now.',
     exampleKo: '지금 좀 급해요.',
     usageNuance:
-      "'I’m in a hurry.'는 '급해요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m in a hurry.는 ‘급해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m in a hurry right now.’라고 말하면 ‘지금 좀 급해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -584,7 +584,7 @@ export const wordBank = [
     example: 'I’m just checking.',
     exampleKo: '그냥 확인하는 중이에요.',
     usageNuance:
-      "'I’m just checking.'는 '그냥 확인하는 중이에요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m just checking.는 ‘그냥 확인하는 중이에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m just checking.’라고 말하면 ‘그냥 확인하는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -597,7 +597,7 @@ export const wordBank = [
     example: 'I’m not sure yet.',
     exampleKo: '아직 잘 모르겠어요.',
     usageNuance:
-      "'I’m not sure yet.'는 '아직 잘 모르겠어요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not sure yet.는 ‘아직 잘 모르겠어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m not sure yet.’라고 말하면 ‘아직 잘 모르겠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -610,7 +610,7 @@ export const wordBank = [
     example: 'I’m not used to it yet.',
     exampleKo: '아직 익숙하지 않아요.',
     usageNuance:
-      "'I’m not used to it.'는 '익숙하지 않아요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not used to it.는 ‘익숙하지 않아요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m not used to it yet.’라고 말하면 ‘아직 익숙하지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -623,7 +623,7 @@ export const wordBank = [
     example: 'I’m on my way now.',
     exampleKo: '지금 가는 중이에요.',
     usageNuance:
-      "'I’m on my way.'는 '가는 중이에요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m on my way.는 ‘가는 중이에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m on my way now.’라고 말하면 ‘지금 가는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -636,7 +636,7 @@ export const wordBank = [
     example: 'Never mind, I found it.',
     exampleKo: '신경 쓰지 마세요, 찾았어요.',
     usageNuance:
-      "'Never mind.'는 '신경 쓰지 마세요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Never mind.는 ‘신경 쓰지 마세요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Never mind, I found it.’라고 말하면 ‘신경 쓰지 마세요, 찾았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -649,59 +649,59 @@ export const wordBank = [
     example: 'No worries, I can do it.',
     exampleKo: '괜찮아요, 제가 할 수 있어요.',
     usageNuance:
-      "'No worries.'는 '괜찮아요, 걱정 마세요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'No worries.는 ‘괜찮아요, 걱정 마세요’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. 예문처럼 ‘No worries, I can do it.’라고 말하면 ‘괜찮아요, 제가 할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0051-pray-for',
     sourceId: 51,
-    phrase: 'pray for',
+    phrase: 'pray for A',
     meaningKo: '~을 기도하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m praying for good news.',
     exampleKo: '좋은 소식이 있기를 기도하고 있어요.',
     usageNuance:
-      "'pray for'는 '무언가를 기도하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 pray + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'pray for A는 ‘~을 기도하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m praying for good news.’라고 말하면 ‘좋은 소식이 있기를 기도하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0052-react-to',
     sourceId: 52,
-    phrase: 'react to',
+    phrase: 'react to A',
     meaningKo: '~에 반응하다',
     category: 'Daily',
     level: 'B1',
     example: 'How did he react to the news?',
     exampleKo: '그는 그 소식에 어떻게 반응했나요?',
     usageNuance:
-      "'react to'는 '어떤 대상이나 상황에 반응하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 react + to + news/event처럼 잡으면 이해하기 쉽습니다.",
+      'react to A는 ‘~에 반응하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘How did he react to the news?’라고 말하면 ‘그는 그 소식에 어떻게 반응했나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0053-recover-from',
     sourceId: 53,
-    phrase: 'recover from',
+    phrase: 'recover from A',
     meaningKo: '~에서 회복하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m recovering from a cold.',
     exampleKo: '감기에서 회복 중이에요.',
     usageNuance:
-      "'recover from'는 '어떤 대상이나 상황에 서 회복하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'recover from A는 ‘~에서 회복하다’라는 뜻이에요. 감기, 통증, 스트레스 같은 상태를 겪거나 회복할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I’m recovering from a cold.’라고 말하면 ‘감기에서 회복 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0054-see-about',
     sourceId: 54,
-    phrase: 'see about',
+    phrase: 'see about A',
     meaningKo: '~을 알아보다, 처리하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’ll see about getting tickets.',
     exampleKo: '표를 구하는 걸 알아볼게요.',
     usageNuance:
-      "'see about'는 '무언가를 알아보다, 처리하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 see + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'see about A는 ‘~을 알아보다, 처리하다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’ll see about getting tickets.’라고 말하면 ‘표를 구하는 걸 알아볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -714,7 +714,7 @@ export const wordBank = [
     example: 'Sounds good to me.',
     exampleKo: '저는 좋아요.',
     usageNuance:
-      "'Sounds good.'는 '좋아요'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Sounds good.는 ‘좋아요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sounds good to me.’라고 말하면 ‘저는 좋아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -727,423 +727,423 @@ export const wordBank = [
     example: 'That makes sense.',
     exampleKo: '그 말이 이해돼요.',
     usageNuance:
-      "'That makes sense.'는 '말이 되다, 이해되다'라는 의미로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'That makes sense.는 ‘말이 되다, 이해되다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘That makes sense.’라고 말하면 ‘그 말이 이해돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0057-apply-for',
     sourceId: 57,
-    phrase: 'apply for',
+    phrase: 'apply for A',
     meaningKo: '~에 지원하다',
     category: 'Daily',
     level: 'A2',
     example: 'I applied for a factory job.',
     exampleKo: '공장 일자리에 지원했어요.',
     usageNuance:
-      "'apply for'는 '어떤 대상이나 상황에 지원하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'apply for A는 ‘~에 지원하다’라는 뜻이에요. 일자리, 비자, 학교, 프로그램에 지원할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I applied for a factory job.’라고 말하면 ‘공장 일자리에 지원했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0058-argue-about',
     sourceId: 58,
-    phrase: 'argue about',
+    phrase: 'argue about A',
     meaningKo: '~에 대해 다투다',
     category: 'Daily',
     level: 'A2',
     example: 'They argued about money.',
     exampleKo: '그들은 돈 문제로 다퉜어요.',
     usageNuance:
-      "'argue about'는 '어떤 것에 대해 다투다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'argue about A는 ‘~에 대해 다투다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘They argued about money.’라고 말하면 ‘그들은 돈 문제로 다퉜어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0059-argue-with',
     sourceId: 59,
-    phrase: 'argue with',
+    phrase: 'argue with someone',
     meaningKo: '~와 다투다',
     category: 'Daily',
     level: 'A2',
     example: 'I argued with my roommate.',
     exampleKo: '룸메이트와 다퉜어요.',
     usageNuance:
-      "'argue with'는 '누군가와 다투다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'argue with someone는 ‘~와 다투다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I argued with my roommate.’라고 말하면 ‘룸메이트와 다퉜어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0060-arrive-at',
     sourceId: 60,
-    phrase: 'arrive at',
+    phrase: 'arrive at A',
     meaningKo: '~에 도착하다',
     category: 'Daily',
     level: 'A2',
     example: 'I arrived at the station early.',
     exampleKo: '역에 일찍 도착했어요.',
     usageNuance:
-      "'arrive at'는 '어떤 대상이나 상황에 도착하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'arrive at A는 ‘~에 도착하다’라는 뜻이에요. 장소나 지역에 도착한 시간을 말할 때 써요. A 자리에는 work, the station, Australia처럼 도착한 장소를 넣으면 돼요. 예문처럼 ‘I arrived at the station early.’라고 말하면 ‘역에 일찍 도착했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0061-arrive-in',
     sourceId: 61,
-    phrase: 'arrive in',
+    phrase: 'arrive in A',
     meaningKo: '~에 도착하다',
     category: 'Daily',
     level: 'A2',
     example: 'I arrived in Australia in March.',
     exampleKo: '3월에 호주에 도착했어요.',
     usageNuance:
-      "'arrive in'는 '어떤 대상이나 상황에 도착하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'arrive in A는 ‘~에 도착하다’라는 뜻이에요. 장소나 지역에 도착한 시간을 말할 때 써요. A 자리에는 work, the station, Australia처럼 도착한 장소를 넣으면 돼요. 예문처럼 ‘I arrived in Australia in March.’라고 말하면 ‘3월에 호주에 도착했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0062-ask-about',
     sourceId: 62,
-    phrase: 'ask about',
+    phrase: 'ask about A',
     meaningKo: '~에 대해 묻다',
     category: 'Daily',
     level: 'A2',
     example: 'She asked about my new job.',
     exampleKo: '그녀가 내 새 직장에 대해 물어봤어요.',
     usageNuance:
-      "'ask about'는 '어떤 것에 대해 묻다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 ask + about + topic처럼 잡으면 이해하기 쉽습니다.",
+      'ask about A는 ‘~에 대해 묻다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘She asked about my new job.’라고 말하면 ‘그녀가 내 새 직장에 대해 물어봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0063-ask-someone-about',
     sourceId: 63,
-    phrase: 'ask someone about',
+    phrase: 'ask someone about A',
     meaningKo: '누구에게 ~에 대해 묻다',
     category: 'Daily',
     level: 'A2',
     example: 'I asked him about the schedule.',
     exampleKo: '그에게 일정에 대해 물어봤어요.',
     usageNuance:
-      "'ask someone about'는 '누구에게 ~에 대해 묻다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 ask + person + about + topic처럼 잡으면 이해하기 쉽습니다.",
+      'ask someone about A는 ‘누구에게 ~에 대해 묻다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘I asked him about the schedule.’라고 말하면 ‘그에게 일정에 대해 물어봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0064-ask-someone-for',
     sourceId: 64,
-    phrase: 'ask someone for',
+    phrase: 'ask someone for A',
     meaningKo: '누구에게 ~을 요청하다',
     category: 'Daily',
     level: 'A2',
     example: 'I asked my manager for help.',
     exampleKo: '매니저에게 도움을 요청했어요.',
     usageNuance:
-      "'ask someone for'는 '누구에게 ~을 요청하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 ask + person + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'ask someone for A는 ‘누구에게 ~을 요청하다’라는 뜻이에요. 도움, 휴가, 정보, 허락처럼 상대에게 원하는 것을 요청할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘I asked my manager for help.’라고 말하면 ‘매니저에게 도움을 요청했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0065-be-dressed-in',
     sourceId: 65,
-    phrase: 'be dressed in',
+    phrase: 'be dressed in A',
     meaningKo: '~을 입고 있다',
     category: 'Daily',
     level: 'A2',
     example: 'He was dressed in black.',
     exampleKo: '그는 검은색 옷을 입고 있었어요.',
     usageNuance:
-      "'be dressed in'는 '무언가를 입고 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + dressed + in + clothing처럼 잡으면 이해하기 쉽습니다.",
+      'be dressed in A는 ‘~을 입고 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘He was dressed in black.’라고 말하면 ‘그는 검은색 옷을 입고 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0066-be-friendly-to',
     sourceId: 66,
-    phrase: 'be friendly to',
+    phrase: 'be friendly to someone',
     meaningKo: '~에게 친절하다',
     category: 'Daily',
     level: 'A2',
     example: 'Everyone was friendly to me.',
     exampleKo: '모두가 저에게 친절했어요.',
     usageNuance:
-      "'be friendly to'는 '어떤 대상이나 상황에 게 친절하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + friendly + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'be friendly to someone는 ‘~에게 친절하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘Everyone was friendly to me.’라고 말하면 ‘모두가 저에게 친절했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0067-be-married-to',
     sourceId: 67,
-    phrase: 'be married to',
+    phrase: 'be married to someone',
     meaningKo: '~와 결혼해 있다',
     category: 'Daily',
     level: 'A2',
     example: 'She is married to an Australian.',
     exampleKo: '그녀는 호주인과 결혼했어요.',
     usageNuance:
-      "'be married to'는 '누군가와 결혼해 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + married + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'be married to someone는 ‘~와 결혼해 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘She is married to an Australian.’라고 말하면 ‘그녀는 호주인과 결혼했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0068-belong-to',
     sourceId: 68,
-    phrase: 'belong to',
+    phrase: 'belong to A',
     meaningKo: '~에 속하다',
     category: 'Daily',
     level: 'A2',
     example: 'This bag belongs to me.',
     exampleKo: '이 가방은 제 거예요.',
     usageNuance:
-      "'belong to'는 '어떤 대상이나 상황에 속하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 belong + to + owner처럼 잡으면 이해하기 쉽습니다.",
+      'belong to A는 ‘~에 속하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This bag belongs to me.’라고 말하면 ‘이 가방은 제 거예요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0069-borrow-from',
     sourceId: 69,
-    phrase: 'borrow from',
-    meaningKo: '~에게서 빌리다',
+    phrase: 'borrow A from B',
+    meaningKo: 'A를 B에게서 빌리다',
     category: 'Daily',
     level: 'A2',
     example: 'I borrowed money from my brother.',
     exampleKo: '형에게 돈을 빌렸어요.',
     usageNuance:
-      "'borrow from'는 '어떤 대상이나 상황에 게서 빌리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'borrow A from B는 ‘A를 B에게서 빌리다’라는 뜻이에요. 돈, 물건, 장비를 누구에게서 빌릴 때 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘I borrowed money from my brother.’라고 말하면 ‘형에게 돈을 빌렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0070-buy-from',
     sourceId: 70,
-    phrase: 'buy from',
-    meaningKo: '~에서 사다',
+    phrase: 'buy A from B',
+    meaningKo: 'A를 B에서 사다',
     category: 'Daily',
     level: 'A2',
     example: 'I bought this jacket from Kmart.',
     exampleKo: '이 재킷은 케이마트에서 샀어요.',
     usageNuance:
-      "'buy from'는 '어떤 대상이나 상황에 서 사다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 buy + thing + from + place/person처럼 잡으면 이해하기 쉽습니다.",
+      'buy A from B는 ‘A를 B에서 사다’라는 뜻이에요. 물건을 산 장소나 사람을 말할 때 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘I bought this jacket from Kmart.’라고 말하면 ‘이 재킷은 케이마트에서 샀어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0071-care-about',
     sourceId: 71,
-    phrase: 'care about',
+    phrase: 'care about A',
     meaningKo: '~에 신경 쓰다',
     category: 'Daily',
     level: 'A2',
     example: 'I care about my family.',
     exampleKo: '저는 가족을 소중히 생각해요.',
     usageNuance:
-      "'care about'는 '어떤 대상이나 상황에 신경 쓰다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'care about A는 ‘~에 신경 쓰다’라는 뜻이에요. 시간이나 돈을 어디에 쓰는지 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I care about my family.’라고 말하면 ‘저는 가족을 소중히 생각해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0072-change-into',
     sourceId: 72,
-    phrase: 'change into',
+    phrase: 'change into A / change A into B',
     meaningKo: '~로 갈아입다 / ~로 변하다',
     category: 'Daily',
     level: 'A2',
     example: 'I changed into clean clothes.',
     exampleKo: '깨끗한 옷으로 갈아입었어요.',
     usageNuance:
-      "'change into'는 '어떤 곳이나 방법으로 갈아입다 / ~로 변하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'change into A / change A into B는 ‘~로 갈아입다 / ~로 변하다’라는 뜻이에요. 옷을 바꾸거나 상태가 다른 모습으로 바뀔 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘I changed into clean clothes.’라고 말하면 ‘깨끗한 옷으로 갈아입었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0073-choose-between',
     sourceId: 73,
-    phrase: 'choose between',
-    meaningKo: '~사이에서 선택하다',
+    phrase: 'choose between A and B',
+    meaningKo: 'A와 B 중에서 선택하다',
     category: 'Daily',
     level: 'A2',
     example: 'I can’t choose between these two.',
     exampleKo: '이 둘 중에서 고르기 어렵네요.',
     usageNuance:
-      "'choose between'는 '무언가사이에서 선택하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'choose between A and B는 ‘A와 B 중에서 선택하다’라는 뜻이에요. 여러 선택지 중 하나를 고를 때 써요. A와 B에는 비교하거나 선택하는 두 대상을 넣으면 돼요. A와 B 자리에는 비교하거나 선택하는 두 대상을 넣으면 돼요. 예문처럼 ‘I can’t choose between these two.’라고 말하면 ‘이 둘 중에서 고르기 어렵네요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0074-choose-from',
     sourceId: 74,
-    phrase: 'choose from',
+    phrase: 'choose from A',
     meaningKo: '~중에서 고르다',
     category: 'Daily',
     level: 'A2',
     example: 'You can choose from many options.',
     exampleKo: '많은 선택지 중에서 고를 수 있어요.',
     usageNuance:
-      "'choose from'는 '무언가중에서 고르다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'choose from A는 ‘~중에서 고르다’라는 뜻이에요. 여러 선택지 중 하나를 고를 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘You can choose from many options.’라고 말하면 ‘많은 선택지 중에서 고를 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0075-come-from',
     sourceId: 75,
-    phrase: 'come from',
+    phrase: 'come from A',
     meaningKo: '~출신이다 / ~에서 오다',
     category: 'Daily',
     level: 'A2',
     example: 'I come from Korea.',
     exampleKo: '저는 한국에서 왔어요.',
     usageNuance:
-      "'come from'는 '무언가출신이다 / 무언가에서 오다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'come from A는 ‘~출신이다 / ~에서 오다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I come from Korea.’라고 말하면 ‘저는 한국에서 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0076-deliver-to',
     sourceId: 76,
-    phrase: 'deliver to',
-    meaningKo: '~에 배달하다',
+    phrase: 'deliver A to B',
+    meaningKo: 'A를 B에 배달하다',
     category: 'Daily',
     level: 'A2',
     example: 'They delivered the package to my hostel.',
     exampleKo: '그들은 소포를 제 호스텔로 배달했어요.',
     usageNuance:
-      "'deliver to'는 '어떤 대상이나 상황에 배달하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 deliver + thing + to + place/person처럼 잡으면 이해하기 쉽습니다.",
+      'deliver A to B는 ‘A를 B에 배달하다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘They delivered the package to my hostel.’라고 말하면 ‘그들은 소포를 제 호스텔로 배달했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0077-dream-about',
     sourceId: 77,
-    phrase: 'dream about',
+    phrase: 'dream about A',
     meaningKo: '~에 대한 꿈을 꾸다',
     category: 'Daily',
     level: 'A2',
     example: 'I dreamed about my hometown.',
     exampleKo: '고향 꿈을 꿨어요.',
     usageNuance:
-      "'dream about'는 '어떤 대상이나 상황에 대한 꿈을 꾸다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'dream about A는 ‘~에 대한 꿈을 꾸다’라는 뜻이에요. 잠에서 꾼 꿈이나 바라는 일을 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I dreamed about my hometown.’라고 말하면 ‘고향 꿈을 꿨어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0078-glance-at',
     sourceId: 78,
-    phrase: 'glance at',
+    phrase: 'glance at A',
     meaningKo: '~을 흘끗 보다',
     category: 'Daily',
     level: 'A2',
     example: 'I glanced at the timetable.',
     exampleKo: '시간표를 흘끗 봤어요.',
     usageNuance:
-      "'glance at'는 '무언가를 흘끗 보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 glance + at + thing처럼 잡으면 이해하기 쉽습니다.",
+      'glance at A는 ‘~을 흘끗 보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I glanced at the timetable.’라고 말하면 ‘시간표를 흘끗 봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0079-graduate-from',
     sourceId: 79,
-    phrase: 'graduate from',
+    phrase: 'graduate from A',
     meaningKo: '~을 졸업하다',
     category: 'Daily',
     level: 'A2',
     example: 'I graduated from university last year.',
     exampleKo: '작년에 대학을 졸업했어요.',
     usageNuance:
-      "'graduate from'는 '무언가를 졸업하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'graduate from A는 ‘~을 졸업하다’라는 뜻이에요. 학교나 과정을 졸업했다고 말할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I graduated from university last year.’라고 말하면 ‘작년에 대학을 졸업했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0080-hear-about',
     sourceId: 80,
-    phrase: 'hear about',
+    phrase: 'hear about A',
     meaningKo: '~에 대해 듣다',
     category: 'Daily',
     level: 'A2',
     example: 'I heard about the new café.',
     exampleKo: '새 카페에 대해 들었어요.',
     usageNuance:
-      "'hear about'는 '어떤 것에 대해 듣다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'hear about A는 ‘~에 대해 듣다’라는 뜻이에요. 소식, 사람의 연락, 정보를 들었다고 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I heard about the new café.’라고 말하면 ‘새 카페에 대해 들었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0081-hide-from',
     sourceId: 81,
-    phrase: 'hide from',
+    phrase: 'hide from A',
     meaningKo: '~에게서 숨다, ~에게 ~을 숨기다',
     category: 'Daily',
     level: 'A2',
     example: 'Don’t hide the truth from me.',
     exampleKo: '저에게 진실을 숨기지 마세요.',
     usageNuance:
-      "'hide from'는 '어떤 대상이나 상황에 게서 숨다, ~에게 ~을 숨기다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hide + thing + from + person처럼 잡으면 이해하기 쉽습니다.",
+      'hide from A는 ‘~에게서 숨다, ~에게 ~을 숨기다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘Don’t hide the truth from me.’라고 말하면 ‘저에게 진실을 숨기지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0082-introduce-to',
     sourceId: 82,
-    phrase: 'introduce to',
-    meaningKo: '~에게 소개하다',
+    phrase: 'introduce A to B',
+    meaningKo: 'A를 B에게 소개하다',
     category: 'Daily',
     level: 'A2',
     example: 'Can you introduce me to your friend?',
     exampleKo: '저를 당신 친구에게 소개해줄 수 있나요?',
     usageNuance:
-      "'introduce to'는 '어떤 대상이나 상황에 게 소개하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 introduce + person + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'introduce A to B는 ‘A를 B에게 소개하다’라는 뜻이에요. 사람이나 대상을 다른 사람에게 처음 알려줄 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘Can you introduce me to your friend?’라고 말하면 ‘저를 당신 친구에게 소개해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0083-invite-to',
     sourceId: 83,
-    phrase: 'invite to',
-    meaningKo: '~에 초대하다',
+    phrase: 'invite A to B',
+    meaningKo: 'A를 B에 초대하다',
     category: 'Daily',
     level: 'A2',
     example: 'She invited me to the party.',
     exampleKo: '그녀가 저를 파티에 초대했어요.',
     usageNuance:
-      "'invite to'는 '어떤 대상이나 상황에 초대하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 invite + person + to + event처럼 잡으면 이해하기 쉽습니다.",
+      'invite A to B는 ‘A를 B에 초대하다’라는 뜻이에요. 사람을 행사, 식사, 장소에 부를 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘She invited me to the party.’라고 말하면 ‘그녀가 저를 파티에 초대했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0084-joke-about',
     sourceId: 84,
-    phrase: 'joke about',
+    phrase: 'joke about A',
     meaningKo: '~에 대해 농담하다',
     category: 'Daily',
     level: 'A2',
     example: 'We joked about the weather.',
     exampleKo: '우리는 날씨에 대해 농담했어요.',
     usageNuance:
-      "'joke about'는 '어떤 것에 대해 농담하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 joke + about + topic처럼 잡으면 이해하기 쉽습니다.",
+      'joke about A는 ‘~에 대해 농담하다’라는 뜻이에요. 어떤 주제로 농담할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘We joked about the weather.’라고 말하면 ‘우리는 날씨에 대해 농담했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0085-laugh-at',
     sourceId: 85,
-    phrase: 'laugh at',
+    phrase: 'laugh at A',
     meaningKo: '~을 보고 웃다',
     category: 'Daily',
     level: 'A2',
     example: 'Don’t laugh at me.',
     exampleKo: '저를 보고 웃지 마세요.',
     usageNuance:
-      "'laugh at'는 '무언가를 보고 웃다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'laugh at A는 ‘~을 보고 웃다’라는 뜻이에요. 사람, 농담, 상황을 보고 웃을 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Don’t laugh at me.’라고 말하면 ‘저를 보고 웃지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0086-learn-from',
     sourceId: 86,
-    phrase: 'learn from',
+    phrase: 'learn from A',
     meaningKo: '~에게서 / ~로부터 배우다',
     category: 'Daily',
     level: 'A2',
     example: 'I learned from my mistake.',
     exampleKo: '실수에서 배웠어요.',
     usageNuance:
-      "'learn from'는 '어떤 대상이나 상황에 게서 / ~로부터 배우다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'learn from A는 ‘~에게서 / ~로부터 배우다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I learned from my mistake.’라고 말하면 ‘실수에서 배웠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0087-lend-to',
     sourceId: 87,
-    phrase: 'lend to',
-    meaningKo: '~에게 빌려주다',
+    phrase: 'lend A to B',
+    meaningKo: 'A를 B에게 빌려주다',
     category: 'Daily',
     level: 'A2',
     example: 'I lent my jacket to him.',
     exampleKo: '그에게 재킷을 빌려줬어요.',
     usageNuance:
-      "'lend to'는 '어떤 대상이나 상황에 게 빌려주다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'lend A to B는 ‘A를 B에게 빌려주다’라는 뜻이에요. 물건이나 돈을 다른 사람에게 빌려줄 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘I lent my jacket to him.’라고 말하면 ‘그에게 재킷을 빌려줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0088-listen-to',
     sourceId: 88,
-    phrase: 'listen to',
+    phrase: 'listen to A',
     meaningKo: '~을 듣다',
     category: 'Daily',
     level: 'A2',
     example: 'I listen to podcasts every morning.',
     exampleKo: '매일 아침 팟캐스트를 들어요.',
     usageNuance:
-      "'listen to'는 '무언가를 듣다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'listen to A는 ‘~을 듣다’라는 뜻이에요. 소식, 사람의 연락, 정보를 들었다고 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I listen to podcasts every morning.’라고 말하면 ‘매일 아침 팟캐스트를 들어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -1156,306 +1156,306 @@ export const wordBank = [
     example: 'Can you look after my bag?',
     exampleKo: '제 가방 좀 봐줄 수 있나요?',
     usageNuance:
-      "'look after'는 '무언가를 돌보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look after는 ‘~을 돌보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘Can you look after my bag?’라고 말하면 ‘제 가방 좀 봐줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0090-look-at',
     sourceId: 90,
-    phrase: 'look at',
+    phrase: 'look at A',
     meaningKo: '~을 보다',
     category: 'Daily',
     level: 'A2',
     example: 'Look at this photo.',
     exampleKo: '이 사진 좀 봐요.',
     usageNuance:
-      "'look at'는 '무언가를 보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look at A는 ‘~을 보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Look at this photo.’라고 말하면 ‘이 사진 좀 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0091-move-to',
     sourceId: 91,
-    phrase: 'move to',
+    phrase: 'move to A',
     meaningKo: '~로 이사하다',
     category: 'Daily',
     level: 'A2',
     example: 'I moved to Rockhampton recently.',
     exampleKo: '최근에 록햄프턴으로 이사했어요.',
     usageNuance:
-      "'move to'는 '어떤 곳이나 방법으로 이사하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'move to A는 ‘~로 이사하다’라는 뜻이에요. 새 방, 집, 숙소로 옮겨 들어갈 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I moved to Rockhampton recently.’라고 말하면 ‘최근에 록햄프턴으로 이사했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0092-park-in',
     sourceId: 92,
-    phrase: 'park in',
+    phrase: 'park in A',
     meaningKo: '~에 주차하다',
     category: 'Daily',
     level: 'A2',
     example: 'You can park in front of the building.',
     exampleKo: '건물 앞에 주차할 수 있어요.',
     usageNuance:
-      "'park in'는 '어떤 대상이나 상황에 주차하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 park + in + place처럼 잡으면 이해하기 쉽습니다.",
+      'park in A는 ‘~에 주차하다’라는 뜻이에요. 차를 특정 장소에 세울 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘You can park in front of the building.’라고 말하면 ‘건물 앞에 주차할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0093-point-at',
     sourceId: 93,
-    phrase: 'point at',
+    phrase: 'point at A',
     meaningKo: '~을 가리키다',
     category: 'Daily',
     level: 'A2',
     example: 'He pointed at the sign.',
     exampleKo: '그는 표지판을 가리켰어요.',
     usageNuance:
-      "'point at'는 '무언가를 가리키다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'point at A는 ‘~을 가리키다’라는 뜻이에요. 방향, 위치, 대상을 손이나 말로 가리킬 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘He pointed at the sign.’라고 말하면 ‘그는 표지판을 가리켰어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0094-queue-for',
     sourceId: 94,
-    phrase: 'queue for',
+    phrase: 'queue for A',
     meaningKo: '~을 위해 줄 서다',
     category: 'Daily',
     level: 'A2',
     example: 'We queued for coffee.',
     exampleKo: '우리는 커피를 사려고 줄을 섰어요.',
     usageNuance:
-      "'queue for'는 '무언가를 위해 줄 서다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 queue + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'queue for A는 ‘~을 위해 줄 서다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘We queued for coffee.’라고 말하면 ‘우리는 커피를 사려고 줄을 섰어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0095-remain-in',
     sourceId: 95,
-    phrase: 'remain in',
+    phrase: 'remain in A',
     meaningKo: '~에 머무르다',
     category: 'Daily',
     level: 'A2',
     example: 'Please remain in your seat.',
     exampleKo: '자리에 계속 앉아 주세요.',
     usageNuance:
-      "'remain in'는 '어떤 대상이나 상황에 머무르다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 remain + in + place/state처럼 잡으면 이해하기 쉽습니다.",
+      'remain in A는 ‘~에 머무르다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘Please remain in your seat.’라고 말하면 ‘자리에 계속 앉아 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0096-search-for',
     sourceId: 96,
-    phrase: 'search for',
+    phrase: 'search for A',
     meaningKo: '~을 찾다 / 검색하다',
     category: 'Daily',
     level: 'A2',
     example: 'I searched for jobs online.',
     exampleKo: '온라인으로 일자리를 찾아봤어요.',
     usageNuance:
-      "'search for'는 '무언가를 찾다 / 검색하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'search for A는 ‘~을 찾다 / 검색하다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. A 자리에는 keys, a job, a room처럼 찾는 대상을 넣으면 돼요. 예문처럼 ‘I searched for jobs online.’라고 말하면 ‘온라인으로 일자리를 찾아봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0097-share-with',
     sourceId: 97,
-    phrase: 'share with',
-    meaningKo: '~와 공유하다',
+    phrase: 'share A with B',
+    meaningKo: 'A를 B와 공유하다',
     category: 'Daily',
     level: 'A2',
     example: 'Can you share it with me?',
     exampleKo: '그거 저랑 공유해줄 수 있나요?',
     usageNuance:
-      "'share with'는 '누군가와 공유하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'share A with B는 ‘A를 B와 공유하다’라는 뜻이에요. 정보, 물건, 감정을 다른 사람과 나눌 때 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘Can you share it with me?’라고 말하면 ‘그거 저랑 공유해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0098-shout-at',
     sourceId: 98,
-    phrase: 'shout at',
+    phrase: 'shout at someone',
     meaningKo: '~에게 소리치다',
     category: 'Daily',
     level: 'A2',
     example: 'Don’t shout at me.',
     exampleKo: '저에게 소리치지 마세요.',
     usageNuance:
-      "'shout at'는 '어떤 대상이나 상황에 게 소리치다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shout + at + person처럼 잡으면 이해하기 쉽습니다.",
+      'shout at someone는 ‘~에게 소리치다’라는 뜻이에요. 누군가에게 큰소리로 말하거나 화를 낼 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘Don’t shout at me.’라고 말하면 ‘저에게 소리치지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0099-spend-on',
     sourceId: 99,
-    phrase: 'spend on',
+    phrase: 'spend A on B',
     meaningKo: '~에 돈/시간을 쓰다',
     category: 'Daily',
     level: 'A2',
     example: 'I spent too much on food.',
     exampleKo: '음식에 돈을 너무 많이 썼어요.',
     usageNuance:
-      "'spend on'는 '어떤 대상이나 상황에 돈/시간을 쓰다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'spend A on B는 ‘~에 돈/시간을 쓰다’라는 뜻이에요. 시간이나 돈을 어디에 쓰는지 말할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I spent too much on food.’라고 말하면 ‘음식에 돈을 너무 많이 썼어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0100-stare-at',
     sourceId: 100,
-    phrase: 'stare at',
+    phrase: 'stare at A',
     meaningKo: '~을 빤히 쳐다보다',
     category: 'Daily',
     level: 'A2',
     example: 'Why are you staring at me?',
     exampleKo: '왜 저를 빤히 쳐다봐요?',
     usageNuance:
-      "'stare at'는 '무언가를 빤히 쳐다보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'stare at A는 ‘~을 빤히 쳐다보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Why are you staring at me?’라고 말하면 ‘왜 저를 빤히 쳐다봐요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0101-talk-about',
     sourceId: 101,
-    phrase: 'talk about',
+    phrase: 'talk about A',
     meaningKo: '~에 대해 이야기하다',
     category: 'Daily',
     level: 'A2',
     example: 'We talked about our plans.',
     exampleKo: '우리는 계획에 대해 이야기했어요.',
     usageNuance:
-      "'talk about'는 '어떤 것에 대해 이야기하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'talk about A는 ‘~에 대해 이야기하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘We talked about our plans.’라고 말하면 ‘우리는 계획에 대해 이야기했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0102-thank-someone-for-thank-you-for',
     sourceId: 102,
-    phrase: 'thank someone for / thank you for',
-    meaningKo: '~에 대해 감사하다',
+    phrase: 'thank you for A',
+    meaningKo: '~에 대해 누군가에게 감사하다',
     category: 'Daily',
     level: 'A2',
     example: 'Thank you for your help.',
     exampleKo: '도와주셔서 감사합니다.',
     usageNuance:
-      "'thank someone for / thank you for'는 '어떤 것에 대해 감사하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 thank + person + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'thank you for A는 ‘~에 대해 누군가에게 감사하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 your help, waiting, inviting me처럼 고마운 이유를 넣으면 돼요. 예문처럼 ‘Thank you for your help.’라고 말하면 ‘도와주셔서 감사합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0103-thank-someone-for',
     sourceId: 103,
-    phrase: 'thank someone for',
-    meaningKo: '~에 대해 누구에게 감사하다',
+    phrase: 'thank someone for A',
+    meaningKo: '~에 대해 누군가에게 감사하다',
     category: 'Daily',
     level: 'A2',
     example: 'I thanked her for helping me.',
     exampleKo: '도와준 것에 대해 그녀에게 감사했어요.',
     usageNuance:
-      "'thank someone for'는 '어떤 것에 대해 누구에게 감사하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'thank someone for A는 ‘~에 대해 누군가에게 감사하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 감사할 사람, A 자리에는 도움·초대·기다려준 일 같은 이유를 넣으면 돼요. 예문처럼 ‘I thanked her for helping me.’라고 말하면 ‘도와준 것에 대해 그녀에게 감사했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0104-throw-at',
     sourceId: 104,
-    phrase: 'throw at',
+    phrase: 'throw A at B',
     meaningKo: '~을 향해 던지다',
     category: 'Daily',
     level: 'A2',
     example: 'He threw the ball at the wall.',
     exampleKo: '그는 공을 벽에 던졌어요.',
     usageNuance:
-      "'throw at'는 '무언가를 향해 던지다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 throw + at + target처럼 잡으면 이해하기 쉽습니다.",
+      'throw A at B는 ‘~을 향해 던지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘He threw the ball at the wall.’라고 말하면 ‘그는 공을 벽에 던졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0105-wonder-about',
     sourceId: 105,
-    phrase: 'wonder about',
+    phrase: 'wonder about A',
     meaningKo: '~에 대해 궁금해하다',
     category: 'Daily',
     level: 'A2',
     example: 'I wonder about my future.',
     exampleKo: '내 미래가 궁금해요.',
     usageNuance:
-      "'wonder about'는 '어떤 것에 대해 궁금해하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 wonder + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'wonder about A는 ‘~에 대해 궁금해하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I wonder about my future.’라고 말하면 ‘내 미래가 궁금해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0106-worry-about',
     sourceId: 106,
-    phrase: 'worry about',
+    phrase: 'worry about A',
     meaningKo: '~을 걱정하다',
     category: 'Daily',
     level: 'A2',
     example: 'Don’t worry about it.',
     exampleKo: '그거 걱정하지 마세요.',
     usageNuance:
-      "'worry about'는 '무언가를 걱정하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'worry about A는 ‘~을 걱정하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘Don’t worry about it.’라고 말하면 ‘그거 걱정하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0107-write-to',
     sourceId: 107,
-    phrase: 'write to',
-    meaningKo: '~에게 편지를 쓰다',
+    phrase: 'write to someone',
+    meaningKo: '누군가에게 편지를 쓰다 / 메시지를 보내다',
     category: 'Daily',
     level: 'A2',
     example: 'I wrote to my friend yesterday.',
     exampleKo: '어제 친구에게 편지를 썼어요.',
     usageNuance:
-      "'write to'는 '어떤 대상이나 상황에 게 편지를 쓰다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 write + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'write to someone는 ‘누군가에게 편지를 쓰다 / 메시지를 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I wrote to my friend yesterday.’라고 말하면 ‘어제 친구에게 편지를 썼어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0108-accompany-to',
     sourceId: 108,
-    phrase: 'accompany to',
+    phrase: 'accompany to A',
     meaningKo: '~까지 동행하다',
     category: 'Daily',
     level: 'B1',
     example: 'I accompanied her to the station.',
     exampleKo: '그녀를 역까지 동행했어요.',
     usageNuance:
-      "'accompany to'는 '어떤 시점이나 장소까지 동행하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 accompany + person + to + place처럼 잡으면 이해하기 쉽습니다.",
+      'accompany to A는 ‘~까지 동행하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I accompanied her to the station.’라고 말하면 ‘그녀를 역까지 동행했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0109-agree-on',
     sourceId: 109,
-    phrase: 'agree on',
+    phrase: 'agree on A',
     meaningKo: '~에 대해 합의하다',
     category: 'Daily',
     level: 'B1',
     example: 'We agreed on the price.',
     exampleKo: '우리는 가격에 합의했어요.',
     usageNuance:
-      "'agree on'는 '어떤 것에 대해 합의하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'agree on A는 ‘~에 대해 합의하다’라는 뜻이에요. 의견, 조건, 계획에 찬성하거나 합의할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We agreed on the price.’라고 말하면 ‘우리는 가격에 합의했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0110-agree-to',
     sourceId: 110,
-    phrase: 'agree to',
+    phrase: 'agree to A',
     meaningKo: '~에 동의하다',
     category: 'Daily',
     level: 'B1',
     example: 'He agreed to the plan.',
     exampleKo: '그는 그 계획에 동의했어요.',
     usageNuance:
-      "'agree to'는 '어떤 대상이나 상황에 동의하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'agree to A는 ‘~에 동의하다’라는 뜻이에요. 의견, 조건, 계획에 찬성하거나 합의할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘He agreed to the plan.’라고 말하면 ‘그는 그 계획에 동의했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0111-apologize-for',
     sourceId: 111,
-    phrase: 'apologize for',
+    phrase: 'apologize for A',
     meaningKo: '~에 대해 사과하다',
     category: 'Daily',
     level: 'B1',
     example: 'I apologize for being late.',
     exampleKo: '늦어서 죄송합니다.',
     usageNuance:
-      "'apologize for'는 '어떤 것에 대해 사과하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'apologize for A는 ‘~에 대해 사과하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I apologize for being late.’라고 말하면 ‘늦어서 죄송합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0112-apologize-to',
     sourceId: 112,
-    phrase: 'apologize to',
+    phrase: 'apologize to A',
     meaningKo: '~에게 사과하다',
     category: 'Daily',
     level: 'B1',
     example: 'I apologized to my friend.',
     exampleKo: '친구에게 사과했어요.',
     usageNuance:
-      "'apologize to'는 '어떤 대상이나 상황에 게 사과하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'apologize to A는 ‘~에게 사과하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I apologized to my friend.’라고 말하면 ‘친구에게 사과했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -1468,319 +1468,319 @@ export const wordBank = [
     example: 'I apologized to her for being late.',
     exampleKo: '늦은 것에 대해 그녀에게 사과했어요.',
     usageNuance:
-      "'apologize to someone for'는 '누구에게 ~에 대해 사과하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 apologize + to person + for noun/verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'apologize to someone for는 ‘누구에게 ~에 대해 사과하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I apologized to her for being late.’라고 말하면 ‘늦은 것에 대해 그녀에게 사과했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0114-apply-to',
     sourceId: 114,
-    phrase: 'apply to',
+    phrase: 'apply to A',
     meaningKo: '~에 적용되다 / 지원하다',
     category: 'Daily',
     level: 'B1',
     example: 'This rule applies to everyone.',
     exampleKo: '이 규칙은 모두에게 적용돼요.',
     usageNuance:
-      "'apply to'는 '어떤 대상이나 상황에 적용되다 / 지원하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'apply to A는 ‘~에 적용되다 / 지원하다’라는 뜻이에요. 일자리, 비자, 학교, 프로그램에 지원할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This rule applies to everyone.’라고 말하면 ‘이 규칙은 모두에게 적용돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0115-argue-over',
     sourceId: 115,
-    phrase: 'argue over',
+    phrase: 'argue over A',
     meaningKo: '~을 두고 다투다',
     category: 'Daily',
     level: 'B1',
     example: 'They argued over the bill.',
     exampleKo: '그들은 계산서를 두고 다퉜어요.',
     usageNuance:
-      "'argue over'는 '무언가를 두고 다투다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 argue + over + issue처럼 잡으면 이해하기 쉽습니다.",
+      'argue over A는 ‘~을 두고 다투다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘They argued over the bill.’라고 말하면 ‘그들은 계산서를 두고 다퉜어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0116-bargain-with',
     sourceId: 116,
-    phrase: 'bargain with',
+    phrase: 'bargain with A',
     meaningKo: '~와 흥정하다 / 협상하다',
     category: 'Daily',
     level: 'B1',
     example: 'I tried to bargain with the seller.',
     exampleKo: '판매자와 흥정해보려고 했어요.',
     usageNuance:
-      "'bargain with'는 '누군가와 흥정하다 / 협상하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 bargain with + person처럼 잡으면 이해하기 쉽습니다.",
+      'bargain with A는 ‘~와 흥정하다 / 협상하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I tried to bargain with the seller.’라고 말하면 ‘판매자와 흥정해보려고 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0117-be-angry-about',
     sourceId: 117,
-    phrase: 'be angry about',
+    phrase: 'be angry about A',
     meaningKo: '~에 대해 화나다',
     category: 'Daily',
     level: 'B1',
     example: 'She was angry about the delay.',
     exampleKo: '그녀는 지연에 대해 화가 났어요.',
     usageNuance:
-      "'be angry about'는 '어떤 것에 대해 화나다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + angry + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be angry about A는 ‘~에 대해 화나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘She was angry about the delay.’라고 말하면 ‘그녀는 지연에 대해 화가 났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0118-be-crowded-with',
     sourceId: 118,
-    phrase: 'be crowded with',
+    phrase: 'be crowded with A',
     meaningKo: '~로 붐비다',
     category: 'Daily',
     level: 'B1',
     example: 'The bus was crowded with students.',
     exampleKo: '버스는 학생들로 붐볐어요.',
     usageNuance:
-      "'be crowded with'는 '어떤 곳이나 방법으로 붐비다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + crowded + with + people처럼 잡으면 이해하기 쉽습니다.",
+      'be crowded with A는 ‘~로 붐비다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The bus was crowded with students.’라고 말하면 ‘버스는 학생들로 붐볐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0119-be-disappointed-in',
     sourceId: 119,
-    phrase: 'be disappointed in',
+    phrase: 'be disappointed in A',
     meaningKo: '~에게 실망하다',
     category: 'Daily',
     level: 'B1',
     example: 'I was disappointed in myself.',
     exampleKo: '저 자신에게 실망했어요.',
     usageNuance:
-      "'be disappointed in'는 '어떤 대상이나 상황에 게 실망하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + disappointed + in + person처럼 잡으면 이해하기 쉽습니다.",
+      'be disappointed in A는 ‘~에게 실망하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I was disappointed in myself.’라고 말하면 ‘저 자신에게 실망했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0120-be-famous-as',
     sourceId: 120,
-    phrase: 'be famous as',
+    phrase: 'be famous as A',
     meaningKo: '~로 유명하다',
     category: 'Daily',
     level: 'B1',
     example: 'She is famous as a designer.',
     exampleKo: '그녀는 디자이너로 유명해요.',
     usageNuance:
-      "'be famous as'는 '어떤 곳이나 방법으로 유명하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + famous + as + role처럼 잡으면 이해하기 쉽습니다.",
+      'be famous as A는 ‘~로 유명하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘She is famous as a designer.’라고 말하면 ‘그녀는 디자이너로 유명해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0121-be-filled-with',
     sourceId: 121,
-    phrase: 'be filled with',
+    phrase: 'be filled with A',
     meaningKo: '~로 가득 차 있다',
     category: 'Daily',
     level: 'B1',
     example: 'The room was filled with people.',
     exampleKo: '방은 사람들로 가득 차 있었어요.',
     usageNuance:
-      "'be filled with'는 '어떤 곳이나 방법으로 가득 차 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + filled + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be filled with A는 ‘~로 가득 차 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The room was filled with people.’라고 말하면 ‘방은 사람들로 가득 차 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0122-be-harmful-to',
     sourceId: 122,
-    phrase: 'be harmful to',
+    phrase: 'be harmful to A',
     meaningKo: '~에 해롭다',
     category: 'Daily',
     level: 'B1',
     example: 'Smoking is harmful to your health.',
     exampleKo: '흡연은 건강에 해로워요.',
     usageNuance:
-      "'be harmful to'는 '어떤 대상이나 상황에 해롭다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + harmful + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be harmful to A는 ‘~에 해롭다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Smoking is harmful to your health.’라고 말하면 ‘흡연은 건강에 해로워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0123-be-known-as',
     sourceId: 123,
-    phrase: 'be known as',
+    phrase: 'be known as A',
     meaningKo: '~로 알려져 있다',
     category: 'Daily',
     level: 'B1',
     example: 'This city is known as a mining town.',
     exampleKo: '이 도시는 광산 도시로 알려져 있어요.',
     usageNuance:
-      "'be known as'는 '어떤 곳이나 방법으로 알려져 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + known + as + name/role처럼 잡으면 이해하기 쉽습니다.",
+      'be known as A는 ‘~로 알려져 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘This city is known as a mining town.’라고 말하면 ‘이 도시는 광산 도시로 알려져 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0124-be-patient-with',
     sourceId: 124,
-    phrase: 'be patient with',
+    phrase: 'be patient with A',
     meaningKo: '~에게 인내심을 가지다',
     category: 'Daily',
     level: 'B1',
     example: 'Please be patient with me.',
     exampleKo: '저에게 조금만 인내심을 가져주세요.',
     usageNuance:
-      "'be patient with'는 '어떤 대상이나 상황에 게 인내심을 가지다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + patient + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'be patient with A는 ‘~에게 인내심을 가지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Please be patient with me.’라고 말하면 ‘저에게 조금만 인내심을 가져주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0125-be-shocked-by',
     sourceId: 125,
-    phrase: 'be shocked by',
+    phrase: 'be shocked by A',
     meaningKo: '~에 충격받다',
     category: 'Daily',
     level: 'B1',
     example: 'I was shocked by the news.',
     exampleKo: '그 소식에 충격받았어요.',
     usageNuance:
-      "'be shocked by'는 '어떤 대상이나 상황에 충격받다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + shocked + by + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be shocked by A는 ‘~에 충격받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘I was shocked by the news.’라고 말하면 ‘그 소식에 충격받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0126-be-surprised-at',
     sourceId: 126,
-    phrase: 'be surprised at',
+    phrase: 'be surprised at A',
     meaningKo: '~에 놀라다',
     category: 'Daily',
     level: 'B1',
     example: 'I was surprised at the price.',
     exampleKo: '가격에 놀랐어요.',
     usageNuance:
-      "'be surprised at'는 '어떤 대상이나 상황에 놀라다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + surprised + at + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be surprised at A는 ‘~에 놀라다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I was surprised at the price.’라고 말하면 ‘가격에 놀랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0127-beg-for',
     sourceId: 127,
-    phrase: 'beg for',
+    phrase: 'beg for A',
     meaningKo: '~을 간청하다',
     category: 'Daily',
     level: 'B1',
     example: 'The child begged for another chance.',
     exampleKo: '그 아이는 한 번 더 기회를 간청했어요.',
     usageNuance:
-      "'beg for'는 '무언가를 간청하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 beg + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'beg for A는 ‘~을 간청하다’라는 뜻이에요. 강하게 부탁하거나 기회를 달라고 말할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘The child begged for another chance.’라고 말하면 ‘그 아이는 한 번 더 기회를 간청했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0128-belong-with',
     sourceId: 128,
-    phrase: 'belong with',
+    phrase: 'belong with A',
     meaningKo: '~와 어울리다',
     category: 'Daily',
     level: 'B1',
     example: 'This part belongs with the others.',
     exampleKo: '이 부품은 다른 것들과 같이 있어야 해요.',
     usageNuance:
-      "'belong with'는 '누군가와 어울리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 belong + with + group처럼 잡으면 이해하기 쉽습니다.",
+      'belong with A는 ‘~와 어울리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘This part belongs with the others.’라고 말하면 ‘이 부품은 다른 것들과 같이 있어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0129-bet-on',
     sourceId: 129,
-    phrase: 'bet on',
+    phrase: 'bet on A',
     meaningKo: '~에 돈을 걸다, 기대하다',
     category: 'Daily',
     level: 'B1',
     example: 'I wouldn’t bet on that happening.',
     exampleKo: '그 일이 일어날 거라고 기대하진 않겠어요.',
     usageNuance:
-      "'bet on'는 '어떤 대상이나 상황에 돈을 걸다, 기대하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 bet + on + outcome처럼 잡으면 이해하기 쉽습니다.",
+      'bet on A는 ‘~에 돈을 걸다, 기대하다’라는 뜻이에요. 좋은 소식, 결과, 기회처럼 원하는 일이 있음을 말할 때 써요. A 자리에는 good news, a better result처럼 기대하는 결과를 넣으면 돼요. 예문처럼 ‘I wouldn’t bet on that happening.’라고 말하면 ‘그 일이 일어날 거라고 기대하진 않겠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0130-blame-someone-for',
     sourceId: 130,
-    phrase: 'blame someone for',
-    meaningKo: '~에 대해 누구를 탓하다',
+    phrase: 'blame someone for A',
+    meaningKo: '~에 대해 누군가를 탓하다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t blame me for this.',
     exampleKo: '이걸로 저를 탓하지 마세요.',
     usageNuance:
-      "'blame someone for'는 '어떤 것에 대해 누구를 탓하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'blame someone for A는 ‘~에 대해 누군가를 탓하다’라는 뜻이에요. 문제의 책임을 누구에게 돌릴 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘Don’t blame me for this.’라고 말하면 ‘이걸로 저를 탓하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0131-blend-into',
     sourceId: 131,
-    phrase: 'blend into',
+    phrase: 'blend into A',
     meaningKo: '~에 섞여들다',
     category: 'Daily',
     level: 'B1',
     example: 'The design blends into the background.',
     exampleKo: '그 디자인은 배경에 자연스럽게 섞여요.',
     usageNuance:
-      "'blend into'는 '어떤 대상이나 상황에 섞여들다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 blend + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'blend into A는 ‘~에 섞여들다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The design blends into the background.’라고 말하면 ‘그 디자인은 배경에 자연스럽게 섞여요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0132-boast-about',
     sourceId: 132,
-    phrase: 'boast about',
+    phrase: 'boast about A',
     meaningKo: '~에 대해 자랑하다',
     category: 'Daily',
     level: 'B1',
     example: 'He always boasts about his car.',
     exampleKo: '그는 항상 자기 차를 자랑해요.',
     usageNuance:
-      "'boast about'는 '어떤 것에 대해 자랑하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 boast + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'boast about A는 ‘~에 대해 자랑하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘He always boasts about his car.’라고 말하면 ‘그는 항상 자기 차를 자랑해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0133-care-for',
     sourceId: 133,
-    phrase: 'care for',
+    phrase: 'care for A',
     meaningKo: '~을 돌보다 / 좋아하다',
     category: 'Daily',
     level: 'B1',
     example: 'She cares for her younger brother.',
     exampleKo: '그녀는 남동생을 돌봐요.',
     usageNuance:
-      "'care for'는 '무언가를 돌보다 / 좋아하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'care for A는 ‘~을 돌보다 / 좋아하다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘She cares for her younger brother.’라고 말하면 ‘그녀는 남동생을 돌봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0134-complain-about',
     sourceId: 134,
-    phrase: 'complain about',
+    phrase: 'complain about A',
     meaningKo: '~에 대해 불평하다',
     category: 'Daily',
     level: 'B1',
     example: 'He complained about the noise.',
     exampleKo: '그는 소음에 대해 불평했어요.',
     usageNuance:
-      "'complain about'는 '어떤 것에 대해 불평하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'complain about A는 ‘~에 대해 불평하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘He complained about the noise.’라고 말하면 ‘그는 소음에 대해 불평했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0135-complain-to',
     sourceId: 135,
-    phrase: 'complain to',
+    phrase: 'complain to A',
     meaningKo: '~에게 불평하다',
     category: 'Daily',
     level: 'B1',
     example: 'She complained to the manager.',
     exampleKo: '그녀는 매니저에게 불만을 말했어요.',
     usageNuance:
-      "'complain to'는 '어떤 대상이나 상황에 게 불평하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'complain to A는 ‘~에게 불평하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘She complained to the manager.’라고 말하면 ‘그녀는 매니저에게 불만을 말했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0136-concentrate-on',
     sourceId: 136,
-    phrase: 'concentrate on',
+    phrase: 'concentrate on A',
     meaningKo: '~에 집중하다',
     category: 'Daily',
     level: 'B1',
     example: 'I can’t concentrate on my work.',
     exampleKo: '일에 집중할 수 없어요.',
     usageNuance:
-      "'concentrate on'는 '어떤 대상이나 상황에 집중하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'concentrate on A는 ‘~에 집중하다’라는 뜻이에요. 공부, 일, 문제처럼 집중할 대상을 말할 때 써요. A 자리에는 English, work, this task처럼 집중할 대상을 넣으면 돼요. 예문처럼 ‘I can’t concentrate on my work.’라고 말하면 ‘일에 집중할 수 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0137-congratulate-on',
     sourceId: 137,
-    phrase: 'congratulate on',
+    phrase: 'congratulate on A',
     meaningKo: '~에 대해 축하하다',
     category: 'Daily',
     level: 'B1',
     example: 'I congratulated her on the new job.',
     exampleKo: '그녀의 새 직장을 축하했어요.',
     usageNuance:
-      "'congratulate on'는 '어떤 것에 대해 축하하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 congratulate + person + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'congratulate on A는 ‘~에 대해 축하하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I congratulated her on the new job.’라고 말하면 ‘그녀의 새 직장을 축하했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -1793,176 +1793,176 @@ export const wordBank = [
     example: 'I can’t cope without coffee.',
     exampleKo: '커피 없이는 버티기 힘들어요.',
     usageNuance:
-      "'cope without'는 '무언가 없이 버티다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cope + without + thing처럼 잡으면 이해하기 쉽습니다.",
+      'cope without는 ‘~ 없이 버티다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘I can’t cope without coffee.’라고 말하면 ‘커피 없이는 버티기 힘들어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0139-count-on',
     sourceId: 139,
-    phrase: 'count on',
+    phrase: 'count on A',
     meaningKo: '~을 믿고 의지하다',
     category: 'Daily',
     level: 'B1',
     example: 'You can count on me.',
     exampleKo: '저를 믿어도 돼요.',
     usageNuance:
-      "'count on'는 '무언가를 믿고 의지하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 count + on + person처럼 잡으면 이해하기 쉽습니다.",
+      'count on A는 ‘~을 믿고 의지하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘You can count on me.’라고 말하면 ‘저를 믿어도 돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0140-crash-into',
     sourceId: 140,
-    phrase: 'crash into',
+    phrase: 'crash into A',
     meaningKo: '~에 충돌하다',
     category: 'Daily',
     level: 'B1',
     example: 'The bike crashed into a fence.',
     exampleKo: '자전거가 울타리에 부딪혔어요.',
     usageNuance:
-      "'crash into'는 '어떤 대상이나 상황에 충돌하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 crash + into + object처럼 잡으면 이해하기 쉽습니다.",
+      'crash into A는 ‘~에 충돌하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The bike crashed into a fence.’라고 말하면 ‘자전거가 울타리에 부딪혔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0141-decide-against',
     sourceId: 141,
-    phrase: 'decide against',
+    phrase: 'decide against A',
     meaningKo: '~하지 않기로 결정하다',
     category: 'Daily',
     level: 'B1',
     example: 'I decided against buying it.',
     exampleKo: '그걸 사지 않기로 했어요.',
     usageNuance:
-      "'decide against'는 '무언가하지 않기로 결정하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 decide + against + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'decide against A는 ‘~하지 않기로 결정하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘I decided against buying it.’라고 말하면 ‘그걸 사지 않기로 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0142-decide-on',
     sourceId: 142,
-    phrase: 'decide on',
+    phrase: 'decide on A',
     meaningKo: '~을 결정하다',
     category: 'Daily',
     level: 'B1',
     example: 'We decided on a meeting time.',
     exampleKo: '우리는 회의 시간을 결정했어요.',
     usageNuance:
-      "'decide on'는 '무언가를 결정하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 decide + on + choice처럼 잡으면 이해하기 쉽습니다.",
+      'decide on A는 ‘~을 결정하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We decided on a meeting time.’라고 말하면 ‘우리는 회의 시간을 결정했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0143-disagree-with',
     sourceId: 143,
-    phrase: 'disagree with',
+    phrase: 'disagree with A',
     meaningKo: '~에 동의하지 않다',
     category: 'Daily',
     level: 'B1',
     example: 'I disagree with that opinion.',
     exampleKo: '그 의견에 동의하지 않아요.',
     usageNuance:
-      "'disagree with'는 '어떤 대상이나 상황에 동의하지 않다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 disagree + with + opinion/person처럼 잡으면 이해하기 쉽습니다.",
+      'disagree with A는 ‘~에 동의하지 않다’라는 뜻이에요. 의견, 조건, 계획에 찬성하거나 합의할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I disagree with that opinion.’라고 말하면 ‘그 의견에 동의하지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0144-dispose-of',
     sourceId: 144,
-    phrase: 'dispose of',
+    phrase: 'dispose of A',
     meaningKo: '~을 처리하다, 버리다',
     category: 'Daily',
     level: 'B1',
     example: 'Please dispose of rubbish properly.',
     exampleKo: '쓰레기는 제대로 버려 주세요.',
     usageNuance:
-      "'dispose of'는 '무언가를 처리하다, 버리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dispose + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'dispose of A는 ‘~을 처리하다, 버리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘Please dispose of rubbish properly.’라고 말하면 ‘쓰레기는 제대로 버려 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0145-divide-into',
     sourceId: 145,
-    phrase: 'divide into',
-    meaningKo: '~로 나누다',
+    phrase: 'divide A into B',
+    meaningKo: 'A를 B로 나누다',
     category: 'Daily',
     level: 'B1',
     example: 'We divided the work into three parts.',
     exampleKo: '일을 세 부분으로 나눴어요.',
     usageNuance:
-      "'divide into'는 '어떤 곳이나 방법으로 나누다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'divide A into B는 ‘A를 B로 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘We divided the work into three parts.’라고 말하면 ‘일을 세 부분으로 나눴어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0146-donate-to',
     sourceId: 146,
-    phrase: 'donate to',
+    phrase: 'donate to A',
     meaningKo: '~에 기부하다',
     category: 'Daily',
     level: 'B1',
     example: 'I donated money to a local charity.',
     exampleKo: '지역 자선단체에 돈을 기부했어요.',
     usageNuance:
-      "'donate to'는 '어떤 대상이나 상황에 기부하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 donate + thing + to + organization처럼 잡으면 이해하기 쉽습니다.",
+      'donate to A는 ‘~에 기부하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I donated money to a local charity.’라고 말하면 ‘지역 자선단체에 돈을 기부했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0147-dream-of',
     sourceId: 147,
-    phrase: 'dream of',
+    phrase: 'dream of A',
     meaningKo: '~을 꿈꾸다',
     category: 'Daily',
     level: 'B1',
     example: 'I dream of living overseas.',
     exampleKo: '해외에서 사는 걸 꿈꿔요.',
     usageNuance:
-      "'dream of'는 '무언가를 꿈꾸다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'dream of A는 ‘~을 꿈꾸다’라는 뜻이에요. 잠에서 꾼 꿈이나 바라는 일을 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I dream of living overseas.’라고 말하면 ‘해외에서 사는 걸 꿈꿔요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0148-encourage-to',
     sourceId: 148,
-    phrase: 'encourage to',
+    phrase: 'encourage to A',
     meaningKo: '~하도록 격려하다',
     category: 'Daily',
     level: 'B1',
     example: 'My friend encouraged me to speak more.',
     exampleKo: '친구가 더 많이 말하라고 격려했어요.',
     usageNuance:
-      "'encourage to'는 '무언가하도록 격려하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 encourage + person + to verb처럼 잡으면 이해하기 쉽습니다.",
+      'encourage to A는 ‘~하도록 격려하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘My friend encouraged me to speak more.’라고 말하면 ‘친구가 더 많이 말하라고 격려했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0149-fight-against',
     sourceId: 149,
-    phrase: 'fight against',
+    phrase: 'fight against A',
     meaningKo: '~에 맞서 싸우다',
     category: 'Daily',
     level: 'B1',
     example: 'They fought against unfair rules.',
     exampleKo: '그들은 불공정한 규칙에 맞서 싸웠어요.',
     usageNuance:
-      "'fight against'는 '어떤 대상이나 상황에 맞서 싸우다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 fight + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'fight against A는 ‘~에 맞서 싸우다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘They fought against unfair rules.’라고 말하면 ‘그들은 불공정한 규칙에 맞서 싸웠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0150-forgive-someone-for',
     sourceId: 150,
-    phrase: 'forgive someone for',
+    phrase: 'forgive someone for A',
     meaningKo: '누구를 ~에 대해 용서하다',
     category: 'Daily',
     level: 'B1',
     example: 'Please forgive me for the mistake.',
     exampleKo: '그 실수에 대해 저를 용서해주세요.',
     usageNuance:
-      "'forgive someone for'는 '누구를 ~에 대해 용서하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 forgive + person + for + action처럼 잡으면 이해하기 쉽습니다.",
+      'forgive someone for A는 ‘누구를 ~에 대해 용서하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘Please forgive me for the mistake.’라고 말하면 ‘그 실수에 대해 저를 용서해주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0151-hear-from',
     sourceId: 151,
-    phrase: 'hear from',
+    phrase: 'hear from someone',
     meaningKo: '~에게서 연락을 받다',
     category: 'Daily',
     level: 'B1',
     example: 'I haven’t heard from him yet.',
     exampleKo: '아직 그에게서 연락을 못 받았어요.',
     usageNuance:
-      "'hear from'는 '어떤 대상이나 상황에 게서 연락을 받다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'hear from someone는 ‘~에게서 연락을 받다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I haven’t heard from him yet.’라고 말하면 ‘아직 그에게서 연락을 못 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -1975,124 +1975,124 @@ export const wordBank = [
     example: 'The child hid behind the door.',
     exampleKo: '아이가 문 뒤에 숨었어요.',
     usageNuance:
-      "'hide behind'는 '무언가뒤에 숨다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hide + behind + thing처럼 잡으면 이해하기 쉽습니다.",
+      'hide behind는 ‘~뒤에 숨다’라는 뜻이에요. 사람이나 문제를 피하거나 숨는 상황을 말할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘The child hid behind the door.’라고 말하면 ‘아이가 문 뒤에 숨었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0153-judge-by',
     sourceId: 153,
-    phrase: 'judge by',
+    phrase: 'judge by A',
     meaningKo: '~로 판단하다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t judge people by their accent.',
     exampleKo: '억양만으로 사람을 판단하지 마세요.',
     usageNuance:
-      "'judge by'는 '어떤 곳이나 방법으로 판단하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 judge + by + thing처럼 잡으면 이해하기 쉽습니다.",
+      'judge by A는 ‘~로 판단하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘Don’t judge people by their accent.’라고 말하면 ‘억양만으로 사람을 판단하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0154-mention-to',
     sourceId: 154,
-    phrase: 'mention to',
+    phrase: 'mention to A',
     meaningKo: '~에게 언급하다',
     category: 'Daily',
     level: 'B1',
     example: 'I mentioned it to my boss.',
     exampleKo: '그걸 상사에게 언급했어요.',
     usageNuance:
-      "'mention to'는 '어떤 대상이나 상황에 게 언급하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 mention + thing + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'mention to A는 ‘~에게 언급하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I mentioned it to my boss.’라고 말하면 ‘그걸 상사에게 언급했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0155-mess-with',
     sourceId: 155,
-    phrase: 'mess with',
+    phrase: 'mess with A',
     meaningKo: '~을 건드리다, 괴롭히다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t mess with my settings.',
     exampleKo: '내 설정 건드리지 마세요.',
     usageNuance:
-      "'mess with'는 '무언가를 건드리다, 괴롭히다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 mess + with + thing/person처럼 잡으면 이해하기 쉽습니다.",
+      'mess with A는 ‘~을 건드리다, 괴롭히다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Don’t mess with my settings.’라고 말하면 ‘내 설정 건드리지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0156-mistake-someone-for',
     sourceId: 156,
-    phrase: 'mistake someone for',
-    meaningKo: '누구를 ~로 착각하다',
+    phrase: 'mistake someone for A',
+    meaningKo: '누군가를 ~로 착각하다',
     category: 'Daily',
     level: 'B1',
     example: 'I mistook him for my coworker.',
     exampleKo: '그를 제 동료로 착각했어요.',
     usageNuance:
-      "'mistake someone for'는 '누구를 ~로 착각하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 mistake + person + for + someone/something처럼 잡으면 이해하기 쉽습니다.",
+      'mistake someone for A는 ‘누군가를 ~로 착각하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘I mistook him for my coworker.’라고 말하면 ‘그를 제 동료로 착각했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0157-occur-to',
     sourceId: 157,
-    phrase: 'occur to',
+    phrase: 'occur to A',
     meaningKo: '~에게 생각이 떠오르다',
     category: 'Daily',
     level: 'B1',
     example: 'It occurred to me that I forgot my keys.',
     exampleKo: '열쇠를 잊었다는 생각이 떠올랐어요.',
     usageNuance:
-      "'occur to'는 '어떤 대상이나 상황에 게 생각이 떠오르다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 occur + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'occur to A는 ‘~에게 생각이 떠오르다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘It occurred to me that I forgot my keys.’라고 말하면 ‘열쇠를 잊었다는 생각이 떠올랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0158-peek-at',
     sourceId: 158,
-    phrase: 'peek at',
+    phrase: 'peek at A',
     meaningKo: '~을 살짝 보다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t peek at the answer.',
     exampleKo: '답을 몰래 보지 마세요.',
     usageNuance:
-      "'peek at'는 '무언가를 살짝 보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 peek + at + thing처럼 잡으면 이해하기 쉽습니다.",
+      'peek at A는 ‘~을 살짝 보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Don’t peek at the answer.’라고 말하면 ‘답을 몰래 보지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0159-plan-for',
     sourceId: 159,
-    phrase: 'plan for',
+    phrase: 'plan for A',
     meaningKo: '~에 대비해 계획하다',
     category: 'Daily',
     level: 'B1',
     example: 'We need to plan for bad weather.',
     exampleKo: '나쁜 날씨에 대비해 계획해야 해요.',
     usageNuance:
-      "'plan for'는 '어떤 대상이나 상황에 대비해 계획하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'plan for A는 ‘~에 대비해 계획하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘We need to plan for bad weather.’라고 말하면 ‘나쁜 날씨에 대비해 계획해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0160-point-to',
     sourceId: 160,
-    phrase: 'point to',
+    phrase: 'point to A',
     meaningKo: '~을 가리키다 / 언급하다',
     category: 'Daily',
     level: 'B1',
     example: 'The data points to a problem.',
     exampleKo: '그 데이터는 문제를 시사해요.',
     usageNuance:
-      "'point to'는 '무언가를 가리키다 / 언급하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'point to A는 ‘~을 가리키다 / 언급하다’라는 뜻이에요. 방향, 위치, 대상을 손이나 말로 가리킬 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The data points to a problem.’라고 말하면 ‘그 데이터는 문제를 시사해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0161-pour-into',
     sourceId: 161,
-    phrase: 'pour into',
-    meaningKo: '~에 붓다, 쏟아져 들어가다',
+    phrase: 'pour A into B',
+    meaningKo: 'A를 B에 붓다',
     category: 'Daily',
     level: 'B1',
     example: 'Pour the milk into the bowl.',
     exampleKo: '우유를 그릇에 부으세요.',
     usageNuance:
-      "'pour into'는 '어떤 대상이나 상황에 붓다, 쏟아져 들어가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 pour + into + container처럼 잡으면 이해하기 쉽습니다.",
+      'pour A into B는 ‘A를 B에 붓다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Pour the milk into the bowl.’라고 말하면 ‘우유를 그릇에 부으세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -2105,267 +2105,267 @@ export const wordBank = [
     example: 'I prefer tea to coffee.',
     exampleKo: '저는 커피보다 차를 더 좋아해요.',
     usageNuance:
-      "'prefer A to B'는 'B보다 A를 선호하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'prefer A to B는 ‘B보다 A를 선호하다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘I prefer tea to coffee.’라고 말하면 ‘저는 커피보다 차를 더 좋아해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0163-protest-against',
     sourceId: 163,
-    phrase: 'protest against',
+    phrase: 'protest against A',
     meaningKo: '~에 항의하다',
     category: 'Daily',
     level: 'B1',
     example: 'They protested against the decision.',
     exampleKo: '그들은 그 결정에 항의했어요.',
     usageNuance:
-      "'protest against'는 '어떤 대상이나 상황에 항의하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 protest + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'protest against A는 ‘~에 항의하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘They protested against the decision.’라고 말하면 ‘그들은 그 결정에 항의했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0164-queue-up-for',
     sourceId: 164,
-    phrase: 'queue up for',
+    phrase: 'queue up for A',
     meaningKo: '~을 위해 줄을 서다',
     category: 'Daily',
     level: 'B1',
     example: 'People queued up for the new café.',
     exampleKo: '사람들이 새 카페에 줄을 섰어요.',
     usageNuance:
-      "'queue up for'는 '무언가를 위해 줄을 서다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 queue up + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'queue up for A는 ‘~을 위해 줄을 서다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘People queued up for the new café.’라고 말하면 ‘사람들이 새 카페에 줄을 섰어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0165-rely-on',
     sourceId: 165,
-    phrase: 'rely on',
+    phrase: 'rely on A',
     meaningKo: '~에 의지하다',
     category: 'Daily',
     level: 'B1',
     example: 'You can rely on me.',
     exampleKo: '저를 믿고 의지해도 돼요.',
     usageNuance:
-      "'rely on'는 '어떤 대상이나 상황에 의지하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'rely on A는 ‘~에 의지하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘You can rely on me.’라고 말하면 ‘저를 믿고 의지해도 돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0166-remind-of',
     sourceId: 166,
-    phrase: 'remind of',
+    phrase: 'remind of A',
     meaningKo: '~을 생각나게 하다',
     category: 'Daily',
     level: 'B1',
     example: 'This place reminds me of home.',
     exampleKo: '이 장소는 집을 생각나게 해요.',
     usageNuance:
-      "'remind of'는 '무언가를 생각나게 하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 remind + person + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'remind of A는 ‘~을 생각나게 하다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘This place reminds me of home.’라고 말하면 ‘이 장소는 집을 생각나게 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0167-rescue-from',
     sourceId: 167,
-    phrase: 'rescue from',
-    meaningKo: '~로부터 구하다',
+    phrase: 'rescue A from B',
+    meaningKo: 'A를 B에서 구하다',
     category: 'Daily',
     level: 'B1',
     example: 'They rescued the dog from the river.',
     exampleKo: '그들은 강에서 개를 구했어요.',
     usageNuance:
-      "'rescue from'는 '어떤 곳이나 방법으로 부터 구하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rescue + person/animal + from + danger처럼 잡으면 이해하기 쉽습니다.",
+      'rescue A from B는 ‘A를 B에서 구하다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘They rescued the dog from the river.’라고 말하면 ‘그들은 강에서 개를 구했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0168-revolve-around',
     sourceId: 168,
-    phrase: 'revolve around',
+    phrase: 'revolve around A',
     meaningKo: '~을 중심으로 돌아가다',
     category: 'Daily',
     level: 'B1',
     example: 'The story revolves around friendship.',
     exampleKo: '그 이야기는 우정을 중심으로 전개돼요.',
     usageNuance:
-      "'revolve around'는 '무언가를 중심으로 돌아가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 revolve + around + thing처럼 잡으면 이해하기 쉽습니다.",
+      'revolve around A는 ‘~을 중심으로 돌아가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 주변을 둘러볼 장소나 중심 주제를 넣을 수 있어요. 예문처럼 ‘The story revolves around friendship.’라고 말하면 ‘그 이야기는 우정을 중심으로 전개돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0169-rush-into',
     sourceId: 169,
-    phrase: 'rush into',
+    phrase: 'rush into A',
     meaningKo: '~을 서두르다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t rush into a decision.',
     exampleKo: '결정을 서두르지 마세요.',
     usageNuance:
-      "'rush into'는 '무언가를 서두르다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rush + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'rush into A는 ‘~을 서두르다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Don’t rush into a decision.’라고 말하면 ‘결정을 서두르지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0170-sacrifice-for',
     sourceId: 170,
-    phrase: 'sacrifice for',
+    phrase: 'sacrifice for A',
     meaningKo: '~을 위해 희생하다',
     category: 'Daily',
     level: 'B1',
     example: 'She sacrificed a lot for her family.',
     exampleKo: '그녀는 가족을 위해 많은 것을 희생했어요.',
     usageNuance:
-      "'sacrifice for'는 '무언가를 위해 희생하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sacrifice + for + person/thing처럼 잡으면 이해하기 쉽습니다.",
+      'sacrifice for A는 ‘~을 위해 희생하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘She sacrificed a lot for her family.’라고 말하면 ‘그녀는 가족을 위해 많은 것을 희생했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0171-save-from',
     sourceId: 171,
-    phrase: 'save from',
-    meaningKo: '~로부터 구하다',
+    phrase: 'save A from B',
+    meaningKo: 'A를 B에서 구하다 / 막다',
     category: 'Daily',
     level: 'B1',
     example: 'This shortcut saved me from extra work.',
     exampleKo: '이 단축키 덕분에 추가 작업을 피했어요.',
     usageNuance:
-      "'save from'는 '어떤 곳이나 방법으로 부터 구하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 save + person + from + problem처럼 잡으면 이해하기 쉽습니다.",
+      'save A from B는 ‘A를 B에서 구하다 / 막다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘This shortcut saved me from extra work.’라고 말하면 ‘이 단축키 덕분에 추가 작업을 피했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0172-save-someone-from',
     sourceId: 172,
-    phrase: 'save someone from',
-    meaningKo: '누구를 ~로부터 구하다 / 덜어주다',
+    phrase: 'save someone from A',
+    meaningKo: '누군가를 ~에서 구하다',
     category: 'Daily',
     level: 'B1',
     example: 'This app saved me from making the same mistake.',
     exampleKo: '이 앱 덕분에 같은 실수를 하지 않을 수 있었어요.',
     usageNuance:
-      "'save someone from'는 '누구를 ~로부터 구하다 / 덜어주다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 save + person + from + noun/verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'save someone from A는 ‘누군가를 ~에서 구하다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘This app saved me from making the same mistake.’라고 말하면 ‘이 앱 덕분에 같은 실수를 하지 않을 수 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0173-search-through',
     sourceId: 173,
-    phrase: 'search through',
+    phrase: 'search through A',
     meaningKo: '~을 뒤지다',
     category: 'Daily',
     level: 'B1',
     example: 'I searched through my bag.',
     exampleKo: '가방을 뒤졌어요.',
     usageNuance:
-      "'search through'는 '무언가를 뒤지다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 search + through + place처럼 잡으면 이해하기 쉽습니다.",
+      'search through A는 ‘~을 뒤지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I searched through my bag.’라고 말하면 ‘가방을 뒤졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0174-settle-for',
     sourceId: 174,
-    phrase: 'settle for',
+    phrase: 'settle for A',
     meaningKo: '~에 만족하다, 받아들이다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t settle for less than you deserve.',
     exampleKo: '네가 받을 자격보다 적은 것에 만족하지 마세요.',
     usageNuance:
-      "'settle for'는 '어떤 대상이나 상황에 만족하다, 받아들이다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 settle + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'settle for A는 ‘~에 만족하다, 받아들이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Don’t settle for less than you deserve.’라고 말하면 ‘네가 받을 자격보다 적은 것에 만족하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0175-share-among',
     sourceId: 175,
-    phrase: 'share among',
-    meaningKo: '~끼리 나누다',
+    phrase: 'share A among B',
+    meaningKo: 'A를 여러 사람 사이에 나누다',
     category: 'Daily',
     level: 'B1',
     example: 'We shared the food among the group.',
     exampleKo: '우리는 음식을 그룹끼리 나눴어요.',
     usageNuance:
-      "'share among'는 '무언가끼리 나누다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 share + among + group처럼 잡으면 이해하기 쉽습니다.",
+      'share A among B는 ‘A를 여러 사람 사이에 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘We shared the food among the group.’라고 말하면 ‘우리는 음식을 그룹끼리 나눴어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0176-slide-into',
     sourceId: 176,
-    phrase: 'slide into',
+    phrase: 'slide into A',
     meaningKo: '~에 슬쩍 들어가다',
     category: 'Daily',
     level: 'B1',
     example: 'He slid into the seat quietly.',
     exampleKo: '그는 조용히 자리에 앉았어요.',
     usageNuance:
-      "'slide into'는 '어떤 대상이나 상황에 슬쩍 들어가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 slide + into + place처럼 잡으면 이해하기 쉽습니다.",
+      'slide into A는 ‘~에 슬쩍 들어가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘He slid into the seat quietly.’라고 말하면 ‘그는 조용히 자리에 앉았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0177-sneak-into',
     sourceId: 177,
-    phrase: 'sneak into',
+    phrase: 'sneak into A',
     meaningKo: '~에 몰래 들어가다',
     category: 'Daily',
     level: 'B1',
     example: 'The cat sneaked into my room.',
     exampleKo: '고양이가 내 방에 몰래 들어왔어요.',
     usageNuance:
-      "'sneak into'는 '어떤 대상이나 상황에 몰래 들어가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sneak + into + place처럼 잡으면 이해하기 쉽습니다.",
+      'sneak into A는 ‘~에 몰래 들어가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The cat sneaked into my room.’라고 말하면 ‘고양이가 내 방에 몰래 들어왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0178-speak-about',
     sourceId: 178,
-    phrase: 'speak about',
-    meaningKo: '~에 대해 말하다',
+    phrase: 'speak about A',
+    meaningKo: '~에 대해 이야기하다',
     category: 'Daily',
     level: 'B1',
     example: 'He spoke about his experience.',
     exampleKo: '그는 자신의 경험에 대해 말했어요.',
     usageNuance:
-      "'speak about'는 '어떤 것에 대해 말하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'speak about A는 ‘~에 대해 이야기하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘He spoke about his experience.’라고 말하면 ‘그는 자신의 경험에 대해 말했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0179-split-between',
     sourceId: 179,
-    phrase: 'split between',
-    meaningKo: '~사이에 나누다',
+    phrase: 'split A between B and C',
+    meaningKo: 'A를 둘 사이에 나누다',
     category: 'Daily',
     level: 'B1',
     example: 'We split the bill between four people.',
     exampleKo: '우리는 계산서를 네 명이 나눠 냈어요.',
     usageNuance:
-      "'split between'는 '무언가사이에 나누다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 split + between + people처럼 잡으면 이해하기 쉽습니다.",
+      'split A between B and C는 ‘A를 둘 사이에 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘We split the bill between four people.’라고 말하면 ‘우리는 계산서를 네 명이 나눠 냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0180-step-into',
     sourceId: 180,
-    phrase: 'step into',
+    phrase: 'step into A',
     meaningKo: '~에 발을 들이다',
     category: 'Daily',
     level: 'B1',
     example: 'I stepped into the room quietly.',
     exampleKo: '조용히 방 안으로 들어갔어요.',
     usageNuance:
-      "'step into'는 '어떤 대상이나 상황에 발을 들이다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 step + into + place처럼 잡으면 이해하기 쉽습니다.",
+      'step into A는 ‘~에 발을 들이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I stepped into the room quietly.’라고 말하면 ‘조용히 방 안으로 들어갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0181-stick-with',
     sourceId: 181,
-    phrase: 'stick with',
+    phrase: 'stick with A',
     meaningKo: '~을 계속하다',
     category: 'Daily',
     level: 'B1',
     example: 'Stick with your study routine.',
     exampleKo: '공부 루틴을 계속 유지하세요.',
     usageNuance:
-      "'stick with'는 '무언가를 계속하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 stick + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'stick with A는 ‘~을 계속하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Stick with your study routine.’라고 말하면 ‘공부 루틴을 계속 유지하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0182-suffer-from',
     sourceId: 182,
-    phrase: 'suffer from',
+    phrase: 'suffer from A',
     meaningKo: '~로 고생하다',
     category: 'Daily',
     level: 'B1',
     example: 'He suffers from back pain.',
     exampleKo: '그는 허리 통증으로 고생해요.',
     usageNuance:
-      "'suffer from'는 '어떤 곳이나 방법으로 고생하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'suffer from A는 ‘~로 고생하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘He suffers from back pain.’라고 말하면 ‘그는 허리 통증으로 고생해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -2378,397 +2378,397 @@ export const wordBank = [
     example: 'I switched from coffee to tea.',
     exampleKo: '커피에서 차로 바꿨어요.',
     usageNuance:
-      "'switch from A to B'는 'A에서 B로 바꾸다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'switch from A to B는 ‘A에서 B로 바꾸다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘I switched from coffee to tea.’라고 말하면 ‘커피에서 차로 바꿨어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0184-switch-to',
     sourceId: 184,
-    phrase: 'switch to',
+    phrase: 'switch to A',
     meaningKo: '~로 바꾸다',
     category: 'Daily',
     level: 'B1',
     example: 'I switched to a cheaper plan.',
     exampleKo: '더 저렴한 요금제로 바꿨어요.',
     usageNuance:
-      "'switch to'는 '어떤 곳이나 방법으로 바꾸다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 switch + to + new thing처럼 잡으면 이해하기 쉽습니다.",
+      'switch to A는 ‘~로 바꾸다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I switched to a cheaper plan.’라고 말하면 ‘더 저렴한 요금제로 바꿨어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0185-think-over',
     sourceId: 185,
-    phrase: 'think over',
+    phrase: 'think over A',
     meaningKo: '~을 곰곰이 생각하다',
     category: 'Daily',
     level: 'B1',
     example: 'Let me think it over.',
     exampleKo: '그걸 좀 생각해볼게요.',
     usageNuance:
-      "'think over'는 '무언가를 곰곰이 생각하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 think + over + thing처럼 잡으면 이해하기 쉽습니다.",
+      'think over A는 ‘~을 곰곰이 생각하다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘Let me think it over.’라고 말하면 ‘그걸 좀 생각해볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0186-tie-to',
     sourceId: 186,
-    phrase: 'tie to',
-    meaningKo: '~에 묶다, 연결하다',
+    phrase: 'tie to A',
+    meaningKo: 'A를 B에 묶다 / 연결하다',
     category: 'Daily',
     level: 'B1',
     example: 'The result is tied to attendance.',
     exampleKo: '결과는 출석과 연결돼요.',
     usageNuance:
-      "'tie to'는 '어떤 대상이나 상황에 묶다, 연결하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tie + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'tie to A는 ‘A를 B에 묶다 / 연결하다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The result is tied to attendance.’라고 말하면 ‘결과는 출석과 연결돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0187-trade-for',
     sourceId: 187,
-    phrase: 'trade for',
+    phrase: 'trade for A',
     meaningKo: '~와 맞바꾸다',
     category: 'Daily',
     level: 'B1',
     example: 'I traded my shift for Saturday off.',
     exampleKo: '토요일 휴무와 근무를 바꿨어요.',
     usageNuance:
-      "'trade for'는 '누군가와 맞바꾸다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 trade + thing + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'trade for A는 ‘~와 맞바꾸다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I traded my shift for Saturday off.’라고 말하면 ‘토요일 휴무와 근무를 바꿨어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0188-translate-into',
     sourceId: 188,
-    phrase: 'translate into',
-    meaningKo: '~로 번역하다',
+    phrase: 'translate A into B',
+    meaningKo: 'A를 B로 번역하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can you translate this into Korean?',
     exampleKo: '이걸 한국어로 번역해줄 수 있나요?',
     usageNuance:
-      "'translate into'는 '어떤 곳이나 방법으로 번역하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'translate A into B는 ‘A를 B로 번역하다’라는 뜻이에요. 문장이나 말을 다른 언어로 바꿀 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Can you translate this into Korean?’라고 말하면 ‘이걸 한국어로 번역해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0189-trust-in',
     sourceId: 189,
-    phrase: 'trust in',
+    phrase: 'trust in A',
     meaningKo: '~을 신뢰하다',
     category: 'Daily',
     level: 'B1',
     example: 'You need to trust in yourself.',
     exampleKo: '자신을 믿어야 해요.',
     usageNuance:
-      "'trust in'는 '무언가를 신뢰하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 trust + in + person/thing처럼 잡으면 이해하기 쉽습니다.",
+      'trust in A는 ‘~을 신뢰하다’라는 뜻이에요. 사람, 정보, 시스템을 믿거나 의존할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘You need to trust in yourself.’라고 말하면 ‘자신을 믿어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0190-turn-into',
     sourceId: 190,
-    phrase: 'turn into',
+    phrase: 'turn into A',
     meaningKo: '~로 변하다',
     category: 'Daily',
     level: 'B1',
     example: 'The conversation turned into an argument.',
     exampleKo: '대화가 말다툼으로 변했어요.',
     usageNuance:
-      "'turn into'는 '어떤 곳이나 방법으로 변하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'turn into A는 ‘~로 변하다’라는 뜻이에요. 옷을 바꾸거나 상태가 다른 모습으로 바뀔 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The conversation turned into an argument.’라고 말하면 ‘대화가 말다툼으로 변했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0191-vote-for',
     sourceId: 191,
-    phrase: 'vote for',
+    phrase: 'vote for A',
     meaningKo: '~에 투표하다, 선택하다',
     category: 'Daily',
     level: 'B1',
     example: 'I voted for the simpler option.',
     exampleKo: '더 간단한 선택지에 표를 줬어요.',
     usageNuance:
-      "'vote for'는 '어떤 대상이나 상황에 투표하다, 선택하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 vote + for + option처럼 잡으면 이해하기 쉽습니다.",
+      'vote for A는 ‘~에 투표하다, 선택하다’라는 뜻이에요. 여러 선택지 중 하나를 고를 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I voted for the simpler option.’라고 말하면 ‘더 간단한 선택지에 표를 줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0192-warn-about',
     sourceId: 192,
-    phrase: 'warn about',
+    phrase: 'warn someone about A / warn about A',
     meaningKo: '~에 대해 경고하다',
     category: 'Daily',
     level: 'B1',
     example: 'They warned us about the storm.',
     exampleKo: '그들은 폭풍에 대해 우리에게 경고했어요.',
     usageNuance:
-      "'warn about'는 '어떤 것에 대해 경고하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 warn + person + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'warn someone about A / warn about A는 ‘~에 대해 경고하다’라는 뜻이에요. 위험이나 문제를 미리 알려줄 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They warned us about the storm.’라고 말하면 ‘그들은 폭풍에 대해 우리에게 경고했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0193-wish-for',
     sourceId: 193,
-    phrase: 'wish for',
+    phrase: 'wish for A',
     meaningKo: '~을 바라다',
     category: 'Daily',
     level: 'B1',
     example: 'She wished for a better life.',
     exampleKo: '그녀는 더 나은 삶을 바랐어요.',
     usageNuance:
-      "'wish for'는 '무언가를 바라다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'wish for A는 ‘~을 바라다’라는 뜻이에요. 좋은 소식, 결과, 기회처럼 원하는 일이 있음을 말할 때 써요. A 자리에는 good news, a better result처럼 기대하는 결과를 넣으면 돼요. 예문처럼 ‘She wished for a better life.’라고 말하면 ‘그녀는 더 나은 삶을 바랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0194-be-accustomed-to',
     sourceId: 194,
-    phrase: 'be accustomed to',
+    phrase: 'be accustomed to A',
     meaningKo: '~에 익숙하다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m not accustomed to this weather yet.',
     exampleKo: '아직 이 날씨에 익숙하지 않아요.',
     usageNuance:
-      "'be accustomed to'는 '어떤 대상이나 상황에 익숙하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + accustomed + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be accustomed to A는 ‘~에 익숙하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m not accustomed to this weather yet.’라고 말하면 ‘아직 이 날씨에 익숙하지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0195-be-conscious-of',
     sourceId: 195,
-    phrase: 'be conscious of',
+    phrase: 'be conscious of A',
     meaningKo: '~을 의식하다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m conscious of my accent.',
     exampleKo: '제 억양을 의식하고 있어요.',
     usageNuance:
-      "'be conscious of'는 '무언가를 의식하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + conscious + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be conscious of A는 ‘~을 의식하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m conscious of my accent.’라고 말하면 ‘제 억양을 의식하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0196-be-exposed-to',
     sourceId: 196,
-    phrase: 'be exposed to',
+    phrase: 'be exposed to A',
     meaningKo: '~에 노출되다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m exposed to English every day.',
     exampleKo: '매일 영어에 노출돼요.',
     usageNuance:
-      "'be exposed to'는 '어떤 대상이나 상황에 노출되다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + exposed + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be exposed to A는 ‘~에 노출되다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m exposed to English every day.’라고 말하면 ‘매일 영어에 노출돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0197-lean-toward',
     sourceId: 197,
-    phrase: 'lean toward',
+    phrase: 'lean toward A',
     meaningKo: '~쪽으로 기울다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m leaning toward the cheaper option.',
     exampleKo: '더 저렴한 선택지 쪽으로 마음이 기울고 있어요.',
     usageNuance:
-      "'lean toward'는 '무언가쪽으로 기울다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 lean + toward + option처럼 잡으면 이해하기 쉽습니다.",
+      'lean toward A는 ‘~쪽으로 기울다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I’m leaning toward the cheaper option.’라고 말하면 ‘더 저렴한 선택지 쪽으로 마음이 기울고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0198-long-for',
     sourceId: 198,
-    phrase: 'long for',
+    phrase: 'long for A',
     meaningKo: '~을 갈망하다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m longing for a proper rest.',
     exampleKo: '제대로 쉬고 싶어 죽겠어요.',
     usageNuance:
-      "'long for'는 '무언가를 갈망하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 long + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'long for A는 ‘~을 갈망하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m longing for a proper rest.’라고 말하면 ‘제대로 쉬고 싶어 죽겠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0199-toy-with',
     sourceId: 199,
-    phrase: 'toy with',
+    phrase: 'toy with A',
     meaningKo: '~을 가볍게 생각하다, 만지작거리다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m toying with the idea of moving.',
     exampleKo: '이사할 생각을 가볍게 해보고 있어요.',
     usageNuance:
-      "'toy with'는 '무언가를 가볍게 생각하다, 만지작거리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 toy + with + idea처럼 잡으면 이해하기 쉽습니다.",
+      'toy with A는 ‘~을 가볍게 생각하다, 만지작거리다’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m toying with the idea of moving.’라고 말하면 ‘이사할 생각을 가볍게 해보고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0200-abstain-from',
     sourceId: 200,
-    phrase: 'abstain from',
+    phrase: 'abstain from A',
     meaningKo: '~을 삼가다',
     category: 'Daily',
     level: 'B2',
     example: 'I abstain from alcohol during the week.',
     exampleKo: '저는 평일에는 술을 삼가요.',
     usageNuance:
-      "'abstain from'는 '무언가를 삼가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 abstain + from + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'abstain from A는 ‘~을 삼가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I abstain from alcohol during the week.’라고 말하면 ‘저는 평일에는 술을 삼가요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0201-accuse-of',
     sourceId: 201,
-    phrase: 'accuse of',
+    phrase: 'accuse of A',
     meaningKo: '~의 혐의를 제기하다',
     category: 'Daily',
     level: 'B2',
     example: 'He was accused of breaking the rule.',
     exampleKo: '그는 규칙을 어긴 혐의를 받았어요.',
     usageNuance:
-      "'accuse of'는 '무언가의 혐의를 제기하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 accuse + person + of + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'accuse of A는 ‘~의 혐의를 제기하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘He was accused of breaking the rule.’라고 말하면 ‘그는 규칙을 어긴 혐의를 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0202-adjust-from-a-to-b',
     sourceId: 202,
     phrase: 'adjust from A to B',
-    meaningKo: 'A에서 B로 전환해 적응하다',
+    meaningKo: 'A에서 B로 적응해 전환하다',
     category: 'Daily',
     level: 'B2',
     example: 'It took time to adjust from night shifts to day shifts.',
     exampleKo: '야간 근무에서 주간 근무로 적응하는 데 시간이 걸렸어요.',
     usageNuance:
-      "'adjust from A to B'는 'A에서 B로 전환해 적응하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 adjust + from + old situation처럼 잡으면 이해하기 쉽습니다.",
+      'adjust from A to B는 ‘A에서 B로 적응해 전환하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘It took time to adjust from night shifts to day shifts.’라고 말하면 ‘야간 근무에서 주간 근무로 적응하는 데 시간이 걸렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0203-advise-against',
     sourceId: 203,
-    phrase: 'advise against',
+    phrase: 'advise against A',
     meaningKo: '~하지 말라고 조언하다',
     category: 'Daily',
     level: 'B2',
     example: 'The doctor advised against heavy lifting.',
     exampleKo: '의사는 무거운 물건 들기를 피하라고 조언했어요.',
     usageNuance:
-      "'advise against'는 '무언가하지 말라고 조언하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 advise + against + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'advise against A는 ‘~하지 말라고 조언하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘The doctor advised against heavy lifting.’라고 말하면 ‘의사는 무거운 물건 들기를 피하라고 조언했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0204-agree-with',
     sourceId: 204,
-    phrase: 'agree with',
+    phrase: 'agree with A',
     meaningKo: '~에 동의하다 / 잘 맞다',
     category: 'Daily',
     level: 'A2',
     example: 'I agree with you.',
     exampleKo: '네 말에 동의해요.',
     usageNuance:
-      "'agree with'는 '어떤 대상이나 상황에 동의하다 / 잘 맞다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'agree with A는 ‘~에 동의하다 / 잘 맞다’라는 뜻이에요. 의견, 조건, 계획에 찬성하거나 합의할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I agree with you.’라고 말하면 ‘네 말에 동의해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0205-alternate-between',
     sourceId: 205,
-    phrase: 'alternate between',
-    meaningKo: '~ 사이를 번갈아 하다',
+    phrase: 'alternate between A and B',
+    meaningKo: 'A와 B를 번갈아 하다',
     category: 'Daily',
     level: 'B2',
     example: 'I alternate between running and swimming.',
     exampleKo: '저는 달리기와 수영을 번갈아 해요.',
     usageNuance:
-      "'alternate between'는 '무언가 사이를 번갈아 하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 alternate + between + A and B처럼 잡으면 이해하기 쉽습니다.",
+      'alternate between A and B는 ‘A와 B를 번갈아 하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A와 B에는 비교하거나 선택하는 두 대상을 넣으면 돼요. A와 B 자리에는 비교하거나 선택하는 두 대상을 넣으면 돼요. 예문처럼 ‘I alternate between running and swimming.’라고 말하면 ‘저는 달리기와 수영을 번갈아 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0206-appeal-to',
     sourceId: 206,
-    phrase: 'appeal to',
+    phrase: 'appeal to A',
     meaningKo: '~의 마음을 끌다',
     category: 'Daily',
     level: 'B2',
     example: 'That job appeals to me.',
     exampleKo: '그 일은 저에게 끌려요.',
     usageNuance:
-      "'appeal to'는 '무언가의 마음을 끌다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 appeal + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'appeal to A는 ‘~의 마음을 끌다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘That job appeals to me.’라고 말하면 ‘그 일은 저에게 끌려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0207-back-away-from',
     sourceId: 207,
-    phrase: 'back away from',
+    phrase: 'back away from A',
     meaningKo: '~에서 물러나다',
     category: 'Daily',
     level: 'B2',
     example: 'He backed away from the deal.',
     exampleKo: '그는 그 거래에서 물러났어요.',
     usageNuance:
-      "'back away from'는 '어떤 대상이나 상황에 서 물러나다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 back away + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'back away from A는 ‘~에서 물러나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘He backed away from the deal.’라고 말하면 ‘그는 그 거래에서 물러났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0208-bargain-for',
     sourceId: 208,
-    phrase: 'bargain for',
+    phrase: 'bargain for A',
     meaningKo: '~을 예상하다',
     category: 'Daily',
     level: 'B2',
     example: 'I got more work than I bargained for.',
     exampleKo: '예상보다 일이 많아졌어요.',
     usageNuance:
-      "'bargain for'는 '무언가를 예상하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'bargain for A는 ‘~을 예상하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I got more work than I bargained for.’라고 말하면 ‘예상보다 일이 많아졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0209-be-faithful-to',
     sourceId: 209,
-    phrase: 'be faithful to',
+    phrase: 'be faithful to A',
     meaningKo: '~에 충실하다',
     category: 'Daily',
     level: 'B2',
     example: 'He is faithful to his principles.',
     exampleKo: '그는 자신의 원칙에 충실해요.',
     usageNuance:
-      "'be faithful to'는 '어떤 대상이나 상황에 충실하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + faithful + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be faithful to A는 ‘~에 충실하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘He is faithful to his principles.’라고 말하면 ‘그는 자신의 원칙에 충실해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0210-be-free-from',
     sourceId: 210,
-    phrase: 'be free from',
+    phrase: 'be free from A',
     meaningKo: '~이 없다, 자유롭다',
     category: 'Daily',
     level: 'B2',
     example: 'The product is free from artificial colors.',
     exampleKo: '그 제품은 인공 색소가 없어요.',
     usageNuance:
-      "'be free from'는 '무언가이 없다, 자유롭다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + free + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be free from A는 ‘~이 없다, 자유롭다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The product is free from artificial colors.’라고 말하면 ‘그 제품은 인공 색소가 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0211-be-guilty-of',
     sourceId: 211,
-    phrase: 'be guilty of',
+    phrase: 'be guilty of A',
     meaningKo: '~의 죄가 있다',
     category: 'Daily',
     level: 'B2',
     example: 'He was guilty of lying.',
     exampleKo: '그는 거짓말한 죄가 있었어요.',
     usageNuance:
-      "'be guilty of'는 '무언가의 죄가 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + guilty + of + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be guilty of A는 ‘~의 죄가 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘He was guilty of lying.’라고 말하면 ‘그는 거짓말한 죄가 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0212-believe-in',
     sourceId: 212,
-    phrase: 'believe in',
+    phrase: 'believe in A',
     meaningKo: '~을 믿다',
     category: 'Daily',
     level: 'A2',
     example: 'I believe in you.',
     exampleKo: '난 널 믿어.',
     usageNuance:
-      "'believe in'는 '무언가를 믿다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'believe in A는 ‘~을 믿다’라는 뜻이에요. 사람, 정보, 시스템을 믿거나 의존할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I believe in you.’라고 말하면 ‘난 널 믿어.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0213-benefit-from',
     sourceId: 213,
-    phrase: 'benefit from',
+    phrase: 'benefit from A',
     meaningKo: '~로부터 이익을 얻다',
     category: 'Daily',
     level: 'B2',
     example: 'I benefited from the training.',
     exampleKo: '그 교육에서 도움을 받았어요.',
     usageNuance:
-      "'benefit from'는 '어떤 곳이나 방법으로 부터 이익을 얻다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'benefit from A는 ‘~로부터 이익을 얻다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I benefited from the training.’라고 말하면 ‘그 교육에서 도움을 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -2781,332 +2781,332 @@ export const wordBank = [
     example: 'He blamed the delay on traffic.',
     exampleKo: '그는 지연을 교통 체증 탓으로 돌렸어요.',
     usageNuance:
-      "'blame something on'는 '무언가를 ~탓으로 돌리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'blame something on는 ‘~을 ~탓으로 돌리다’라는 뜻이에요. 문제의 책임을 누구에게 돌릴 때 써요. something 자리에는 말하고 싶은 사물이나 내용을 넣으면 돼요. 예문처럼 ‘He blamed the delay on traffic.’라고 말하면 ‘그는 지연을 교통 체증 탓으로 돌렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0215-burst-into',
     sourceId: 215,
-    phrase: 'burst into',
+    phrase: 'burst into A',
     meaningKo: '갑자기 ~하기 시작하다',
     category: 'Daily',
     level: 'B2',
     example: 'She burst into tears.',
     exampleKo: '그녀는 갑자기 울음을 터뜨렸어요.',
     usageNuance:
-      "'burst into'는 '갑자기 ~하기 시작하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 burst + into + noun처럼 잡으면 이해하기 쉽습니다.",
+      'burst into A는 ‘갑자기 ~하기 시작하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘She burst into tears.’라고 말하면 ‘그녀는 갑자기 울음을 터뜨렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0216-cling-to',
     sourceId: 216,
-    phrase: 'cling to',
+    phrase: 'cling to A',
     meaningKo: '~에 매달리다, 집착하다',
     category: 'Daily',
     level: 'B2',
     example: 'He clings to old habits.',
     exampleKo: '그는 오래된 습관에 집착해요.',
     usageNuance:
-      "'cling to'는 '어떤 대상이나 상황에 매달리다, 집착하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cling + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'cling to A는 ‘~에 매달리다, 집착하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘He clings to old habits.’라고 말하면 ‘그는 오래된 습관에 집착해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0217-collide-with',
     sourceId: 217,
-    phrase: 'collide with',
+    phrase: 'collide with A',
     meaningKo: '~와 충돌하다',
     category: 'Daily',
     level: 'B2',
     example: 'The car collided with a truck.',
     exampleKo: '차가 트럭과 충돌했어요.',
     usageNuance:
-      "'collide with'는 '누군가와 충돌하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 collide + with + object처럼 잡으면 이해하기 쉽습니다.",
+      'collide with A는 ‘~와 충돌하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The car collided with a truck.’라고 말하면 ‘차가 트럭과 충돌했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0218-confess-to',
     sourceId: 218,
-    phrase: 'confess to',
+    phrase: 'confess to A',
     meaningKo: '~을 고백하다',
     category: 'Daily',
     level: 'B2',
     example: 'He confessed to the mistake.',
     exampleKo: '그는 그 실수를 고백했어요.',
     usageNuance:
-      "'confess to'는 '무언가를 고백하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 confess + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'confess to A는 ‘~을 고백하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘He confessed to the mistake.’라고 말하면 ‘그는 그 실수를 고백했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0219-dabble-in',
     sourceId: 219,
-    phrase: 'dabble in',
+    phrase: 'dabble in A',
     meaningKo: '~을 조금 해보다',
     category: 'Daily',
     level: 'B2',
     example: 'I dabble in graphic design.',
     exampleKo: '그래픽 디자인을 조금 해봐요.',
     usageNuance:
-      "'dabble in'는 '무언가를 조금 해보다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dabble + in + field처럼 잡으면 이해하기 쉽습니다.",
+      'dabble in A는 ‘~을 조금 해보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I dabble in graphic design.’라고 말하면 ‘그래픽 디자인을 조금 해봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0220-dip-into',
     sourceId: 220,
-    phrase: 'dip into',
+    phrase: 'dip into A',
     meaningKo: '~을 잠깐 보다, 손대다',
     category: 'Daily',
     level: 'B2',
     example: 'I dipped into the book last night.',
     exampleKo: '어젯밤 그 책을 잠깐 읽어봤어요.',
     usageNuance:
-      "'dip into'는 '무언가를 잠깐 보다, 손대다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dip + into + book/fund처럼 잡으면 이해하기 쉽습니다.",
+      'dip into A는 ‘~을 잠깐 보다, 손대다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I dipped into the book last night.’라고 말하면 ‘어젯밤 그 책을 잠깐 읽어봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0221-double-as',
     sourceId: 221,
-    phrase: 'double as',
+    phrase: 'double as A',
     meaningKo: '~의 역할도 하다',
     category: 'Daily',
     level: 'B2',
     example: 'This room doubles as an office.',
     exampleKo: '이 방은 사무실 역할도 해요.',
     usageNuance:
-      "'double as'는 '무언가의 역할도 하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 double + as + role처럼 잡으면 이해하기 쉽습니다.",
+      'double as A는 ‘~의 역할도 하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘This room doubles as an office.’라고 말하면 ‘이 방은 사무실 역할도 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0222-drift-toward',
     sourceId: 222,
-    phrase: 'drift toward',
+    phrase: 'drift toward A',
     meaningKo: '~쪽으로 흘러가다',
     category: 'Daily',
     level: 'B2',
     example: 'The conversation drifted toward travel.',
     exampleKo: '대화가 여행 쪽으로 흘러갔어요.',
     usageNuance:
-      "'drift toward'는 '무언가쪽으로 흘러가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 drift + toward + topic처럼 잡으면 이해하기 쉽습니다.",
+      'drift toward A는 ‘~쪽으로 흘러가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘The conversation drifted toward travel.’라고 말하면 ‘대화가 여행 쪽으로 흘러갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0223-dwell-on',
     sourceId: 223,
-    phrase: 'dwell on',
+    phrase: 'dwell on A',
     meaningKo: '~을 곱씹다',
     category: 'Daily',
     level: 'B2',
     example: 'Don’t dwell on the mistake.',
     exampleKo: '그 실수를 계속 곱씹지 마세요.',
     usageNuance:
-      "'dwell on'는 '무언가를 곱씹다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dwell + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'dwell on A는 ‘~을 곱씹다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Don’t dwell on the mistake.’라고 말하면 ‘그 실수를 계속 곱씹지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0224-edge-toward',
     sourceId: 224,
-    phrase: 'edge toward',
+    phrase: 'edge toward A',
     meaningKo: '~쪽으로 조금씩 나아가다',
     category: 'Daily',
     level: 'B2',
     example: 'Prices are edging toward record highs.',
     exampleKo: '가격이 사상 최고치 쪽으로 조금씩 오르고 있어요.',
     usageNuance:
-      "'edge toward'는 '무언가쪽으로 조금씩 나아가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 edge + toward + level처럼 잡으면 이해하기 쉽습니다.",
+      'edge toward A는 ‘~쪽으로 조금씩 나아가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘Prices are edging toward record highs.’라고 말하면 ‘가격이 사상 최고치 쪽으로 조금씩 오르고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0225-empathize-with',
     sourceId: 225,
-    phrase: 'empathize with',
+    phrase: 'empathize with A',
     meaningKo: '~에게 공감하다',
     category: 'Daily',
     level: 'B2',
     example: 'I empathize with your struggle.',
     exampleKo: '당신의 어려움에 공감해요.',
     usageNuance:
-      "'empathize with'는 '어떤 대상이나 상황에 게 공감하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 empathize + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'empathize with A는 ‘~에게 공감하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I empathize with your struggle.’라고 말하면 ‘당신의 어려움에 공감해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0226-gravitate-toward',
     sourceId: 226,
-    phrase: 'gravitate toward',
+    phrase: 'gravitate toward A',
     meaningKo: '~쪽으로 끌리다',
     category: 'Daily',
     level: 'B2',
     example: 'I gravitate toward practical apps.',
     exampleKo: '저는 실용적인 앱 쪽에 끌려요.',
     usageNuance:
-      "'gravitate toward'는 '무언가쪽으로 끌리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 gravitate + toward + thing처럼 잡으면 이해하기 쉽습니다.",
+      'gravitate toward A는 ‘~쪽으로 끌리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I gravitate toward practical apps.’라고 말하면 ‘저는 실용적인 앱 쪽에 끌려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0227-hint-at',
     sourceId: 227,
-    phrase: 'hint at',
+    phrase: 'hint at A',
     meaningKo: '~을 암시하다',
     category: 'Daily',
     level: 'B2',
     example: 'She hinted at a possible change.',
     exampleKo: '그녀는 가능한 변화를 암시했어요.',
     usageNuance:
-      "'hint at'는 '무언가를 암시하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hint + at + possibility처럼 잡으면 이해하기 쉽습니다.",
+      'hint at A는 ‘~을 암시하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘She hinted at a possible change.’라고 말하면 ‘그녀는 가능한 변화를 암시했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0228-identify-as',
     sourceId: 228,
-    phrase: 'identify as',
+    phrase: 'identify as A',
     meaningKo: '~라고 밝히다, 정체성을 두다',
     category: 'Daily',
     level: 'B2',
     example: 'He identifies as a designer.',
     exampleKo: '그는 자신을 디자이너라고 해요.',
     usageNuance:
-      "'identify as'는 '무언가라고 밝히다, 정체성을 두다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 identify + as + role처럼 잡으면 이해하기 쉽습니다.",
+      'identify as A는 ‘~라고 밝히다, 정체성을 두다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘He identifies as a designer.’라고 말하면 ‘그는 자신을 디자이너라고 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0229-incline-toward',
     sourceId: 229,
-    phrase: 'incline toward',
+    phrase: 'incline toward A',
     meaningKo: '~쪽으로 기울다',
     category: 'Daily',
     level: 'B2',
     example: 'I incline toward the first option.',
     exampleKo: '첫 번째 선택지 쪽으로 마음이 기울어요.',
     usageNuance:
-      "'incline toward'는 '무언가쪽으로 기울다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 incline + toward + option처럼 잡으면 이해하기 쉽습니다.",
+      'incline toward A는 ‘~쪽으로 기울다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I incline toward the first option.’라고 말하면 ‘첫 번째 선택지 쪽으로 마음이 기울어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0230-indulge-in',
     sourceId: 230,
-    phrase: 'indulge in',
+    phrase: 'indulge in A',
     meaningKo: '~을 마음껏 즐기다',
     category: 'Daily',
     level: 'B2',
     example: 'I indulged in some dessert.',
     exampleKo: '디저트를 좀 마음껏 먹었어요.',
     usageNuance:
-      "'indulge in'는 '무언가를 마음껏 즐기다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 indulge + in + thing처럼 잡으면 이해하기 쉽습니다.",
+      'indulge in A는 ‘~을 마음껏 즐기다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘I indulged in some dessert.’라고 말하면 ‘디저트를 좀 마음껏 먹었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0231-interfere-in',
     sourceId: 231,
-    phrase: 'interfere in',
+    phrase: 'interfere in A',
     meaningKo: '~에 간섭하다',
     category: 'Daily',
     level: 'B2',
     example: 'I don’t want to interfere in your decision.',
     exampleKo: '네 결정에 간섭하고 싶지 않아.',
     usageNuance:
-      "'interfere in'는 '어떤 대상이나 상황에 간섭하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 interfere + in + matter처럼 잡으면 이해하기 쉽습니다.",
+      'interfere in A는 ‘~에 간섭하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I don’t want to interfere in your decision.’라고 말하면 ‘네 결정에 간섭하고 싶지 않아.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0232-linger-over',
     sourceId: 232,
-    phrase: 'linger over',
+    phrase: 'linger over A',
     meaningKo: '~을 오래 하다, 꾸물거리다',
     category: 'Daily',
     level: 'B2',
     example: 'We lingered over coffee after lunch.',
     exampleKo: '점심 후 커피를 마시며 오래 머물렀어요.',
     usageNuance:
-      "'linger over'는 '무언가를 오래 하다, 꾸물거리다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 linger + over + meal/drink처럼 잡으면 이해하기 쉽습니다.",
+      'linger over A는 ‘~을 오래 하다, 꾸물거리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘We lingered over coffee after lunch.’라고 말하면 ‘점심 후 커피를 마시며 오래 머물렀어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0233-obsess-over',
     sourceId: 233,
-    phrase: 'obsess over',
+    phrase: 'obsess over A',
     meaningKo: '~에 집착하다',
     category: 'Daily',
     level: 'B2',
     example: 'Don’t obsess over small mistakes.',
     exampleKo: '작은 실수에 집착하지 마세요.',
     usageNuance:
-      "'obsess over'는 '어떤 대상이나 상황에 집착하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 obsess + over + thing처럼 잡으면 이해하기 쉽습니다.",
+      'obsess over A는 ‘~에 집착하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘Don’t obsess over small mistakes.’라고 말하면 ‘작은 실수에 집착하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0234-operate-on',
     sourceId: 234,
-    phrase: 'operate on',
+    phrase: 'operate on A',
     meaningKo: '~을 수술하다, 작동하다',
     category: 'Daily',
     level: 'B2',
     example: 'The doctor operated on his knee.',
     exampleKo: '의사가 그의 무릎을 수술했어요.',
     usageNuance:
-      "'operate on'는 '무언가를 수술하다, 작동하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 operate + on + body part처럼 잡으면 이해하기 쉽습니다.",
+      'operate on A는 ‘~을 수술하다, 작동하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘The doctor operated on his knee.’라고 말하면 ‘의사가 그의 무릎을 수술했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0235-react-against',
     sourceId: 235,
-    phrase: 'react against',
+    phrase: 'react against A',
     meaningKo: '~에 반발하다',
     category: 'Daily',
     level: 'B2',
     example: 'People reacted against the change.',
     exampleKo: '사람들은 그 변화에 반발했어요.',
     usageNuance:
-      "'react against'는 '어떤 대상이나 상황에 반발하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 react + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'react against A는 ‘~에 반발하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘People reacted against the change.’라고 말하면 ‘사람들은 그 변화에 반발했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0236-read-into',
     sourceId: 236,
-    phrase: 'read into',
+    phrase: 'read into A',
     meaningKo: '~을 과하게 해석하다',
     category: 'Daily',
     level: 'B2',
     example: 'Don’t read too much into it.',
     exampleKo: '그걸 너무 깊게 해석하지 마세요.',
     usageNuance:
-      "'read into'는 '무언가를 과하게 해석하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 read + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'read into A는 ‘~을 과하게 해석하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Don’t read too much into it.’라고 말하면 ‘그걸 너무 깊게 해석하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0237-reckon-on',
     sourceId: 237,
-    phrase: 'reckon on',
+    phrase: 'reckon on A',
     meaningKo: '~을 예상하다',
     category: 'Daily',
     level: 'B2',
     example: 'I didn’t reckon on the traffic.',
     exampleKo: '교통체증은 예상하지 못했어요.',
     usageNuance:
-      "'reckon on'는 '무언가를 예상하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reckon + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'reckon on A는 ‘~을 예상하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I didn’t reckon on the traffic.’라고 말하면 ‘교통체증은 예상하지 못했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0238-resort-to',
     sourceId: 238,
-    phrase: 'resort to',
+    phrase: 'resort to A',
     meaningKo: '~에 의존하다',
     category: 'Daily',
     level: 'B2',
     example: 'Don’t resort to guessing.',
     exampleKo: '추측에 의존하지 마세요.',
     usageNuance:
-      "'resort to'는 '어떤 대상이나 상황에 의존하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 resort + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'resort to A는 ‘~에 의존하다’라는 뜻이에요. 사람, 정보, 시스템을 믿거나 의존할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Don’t resort to guessing.’라고 말하면 ‘추측에 의존하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0239-retreat-from',
     sourceId: 239,
-    phrase: 'retreat from',
+    phrase: 'retreat from A',
     meaningKo: '~에서 물러나다',
     category: 'Daily',
     level: 'B2',
     example: 'The team retreated from the plan.',
     exampleKo: '팀은 그 계획에서 물러났어요.',
     usageNuance:
-      "'retreat from'는 '어떤 대상이나 상황에 서 물러나다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 retreat + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'retreat from A는 ‘~에서 물러나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The team retreated from the plan.’라고 말하면 ‘팀은 그 계획에서 물러났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -3119,124 +3119,124 @@ export const wordBank = [
     example: 'She rose above the criticism.',
     exampleKo: '그녀는 비판을 이겨냈어요.',
     usageNuance:
-      "'rise above'는 '무언가를 극복하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rise + above + thing처럼 잡으면 이해하기 쉽습니다.",
+      'rise above는 ‘~을 극복하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘She rose above the criticism.’라고 말하면 ‘그녀는 비판을 이겨냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0241-shake-with',
     sourceId: 241,
-    phrase: 'shake with',
+    phrase: 'shake with A',
     meaningKo: '~으로 떨다',
     category: 'Daily',
     level: 'B2',
     example: 'She was shaking with fear.',
     exampleKo: '그녀는 두려움으로 떨고 있었어요.',
     usageNuance:
-      "'shake with'는 '어떤 방향이나 방식으로 떨다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shake + with + emotion처럼 잡으면 이해하기 쉽습니다.",
+      'shake with A는 ‘~으로 떨다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘She was shaking with fear.’라고 말하면 ‘그녀는 두려움으로 떨고 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0242-shine-through',
     sourceId: 242,
-    phrase: 'shine through',
+    phrase: 'shine through A',
     meaningKo: '~을 통해 드러나다',
     category: 'Daily',
     level: 'B2',
     example: 'Her confidence shone through in the interview.',
     exampleKo: '면접에서 그녀의 자신감이 드러났어요.',
     usageNuance:
-      "'shine through'는 '무언가를 통해 드러나다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shine + through + situation처럼 잡으면 이해하기 쉽습니다.",
+      'shine through A는 ‘~을 통해 드러나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘Her confidence shone through in the interview.’라고 말하면 ‘면접에서 그녀의 자신감이 드러났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0243-shoot-at',
     sourceId: 243,
-    phrase: 'shoot at',
+    phrase: 'shoot at A',
     meaningKo: '~을 향해 쏘다 / 슛하다',
     category: 'Daily',
     level: 'B2',
     example: 'He shot at the basket.',
     exampleKo: '그는 골대를 향해 슛을 쐈어요.',
     usageNuance:
-      "'shoot at'는 '무언가를 향해 쏘다 / 슛하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shoot + at + target처럼 잡으면 이해하기 쉽습니다.",
+      'shoot at A는 ‘~을 향해 쏘다 / 슛하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘He shot at the basket.’라고 말하면 ‘그는 골대를 향해 슛을 쐈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0244-shrink-from',
     sourceId: 244,
-    phrase: 'shrink from',
+    phrase: 'shrink from A',
     meaningKo: '~을 피하다',
     category: 'Daily',
     level: 'B2',
     example: 'Don’t shrink from difficult tasks.',
     exampleKo: '어려운 일을 피하지 마세요.',
     usageNuance:
-      "'shrink from'는 '무언가를 피하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shrink + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'shrink from A는 ‘~을 피하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Don’t shrink from difficult tasks.’라고 말하면 ‘어려운 일을 피하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0245-smile-at',
     sourceId: 245,
-    phrase: 'smile at',
+    phrase: 'smile at A',
     meaningKo: '~에게 미소 짓다',
     category: 'Daily',
     level: 'A2',
     example: 'She smiled at me.',
     exampleKo: '그녀가 저에게 미소 지었어요.',
     usageNuance:
-      "'smile at'는 '어떤 대상이나 상황에 게 미소 짓다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'smile at A는 ‘~에게 미소 짓다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘She smiled at me.’라고 말하면 ‘그녀가 저에게 미소 지었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0246-snowball-into',
     sourceId: 246,
-    phrase: 'snowball into',
+    phrase: 'snowball into A',
     meaningKo: '~로 커지다',
     category: 'Daily',
     level: 'B2',
     example: 'A small issue snowballed into a big problem.',
     exampleKo: '작은 문제가 큰 문제로 커졌어요.',
     usageNuance:
-      "'snowball into'는 '어떤 곳이나 방법으로 커지다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 snowball + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'snowball into A는 ‘~로 커지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘A small issue snowballed into a big problem.’라고 말하면 ‘작은 문제가 큰 문제로 커졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0247-spiral-into',
     sourceId: 247,
-    phrase: 'spiral into',
+    phrase: 'spiral into A',
     meaningKo: '~로 악화되다',
     category: 'Daily',
     level: 'B2',
     example: 'The argument spiraled into a fight.',
     exampleKo: '말다툼이 싸움으로 번졌어요.',
     usageNuance:
-      "'spiral into'는 '어떤 곳이나 방법으로 악화되다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 spiral + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'spiral into A는 ‘~로 악화되다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The argument spiraled into a fight.’라고 말하면 ‘말다툼이 싸움으로 번졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0248-stack-against',
     sourceId: 248,
-    phrase: 'stack against',
+    phrase: 'stack against A',
     meaningKo: '~에 불리하게 쌓이다',
     category: 'Daily',
     level: 'B2',
     example: 'The odds are stacked against us.',
     exampleKo: '상황이 우리에게 불리해요.',
     usageNuance:
-      "'stack against'는 '어떤 대상이나 상황에 불리하게 쌓이다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 stack + against + person처럼 잡으면 이해하기 쉽습니다.",
+      'stack against A는 ‘~에 불리하게 쌓이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘The odds are stacked against us.’라고 말하면 ‘상황이 우리에게 불리해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0249-struggle-against',
     sourceId: 249,
-    phrase: 'struggle against',
+    phrase: 'struggle against A',
     meaningKo: '~에 맞서 싸우다',
     category: 'Daily',
     level: 'B2',
     example: 'She struggled against self-doubt.',
     exampleKo: '그녀는 자기 의심과 싸웠어요.',
     usageNuance:
-      "'struggle against'는 '어떤 대상이나 상황에 맞서 싸우다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 struggle + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'struggle against A는 ‘~에 맞서 싸우다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘She struggled against self-doubt.’라고 말하면 ‘그녀는 자기 의심과 싸웠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -3249,111 +3249,111 @@ export const wordBank = [
     example: 'I stumbled across a useful website.',
     exampleKo: '유용한 웹사이트를 우연히 발견했어요.',
     usageNuance:
-      "'stumble across'는 '무언가를 우연히 발견하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 stumble + across + thing처럼 잡으면 이해하기 쉽습니다.",
+      'stumble across는 ‘~을 우연히 발견하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘I stumbled across a useful website.’라고 말하면 ‘유용한 웹사이트를 우연히 발견했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0251-sympathize-with',
     sourceId: 251,
-    phrase: 'sympathize with',
+    phrase: 'sympathize with A',
     meaningKo: '~에게 공감하다',
     category: 'Daily',
     level: 'B2',
     example: 'I sympathize with your situation.',
     exampleKo: '당신의 상황에 공감해요.',
     usageNuance:
-      "'sympathize with'는 '어떤 대상이나 상황에 게 공감하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sympathize + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'sympathize with A는 ‘~에게 공감하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I sympathize with your situation.’라고 말하면 ‘당신의 상황에 공감해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0252-tempt-into',
     sourceId: 252,
-    phrase: 'tempt into',
+    phrase: 'tempt into A',
     meaningKo: '~하도록 유혹하다',
     category: 'Daily',
     level: 'B2',
     example: 'The discount tempted me into buying it.',
     exampleKo: '할인 때문에 그걸 사게 됐어요.',
     usageNuance:
-      "'tempt into'는 '무언가하도록 유혹하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tempt + person + into + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'tempt into A는 ‘~하도록 유혹하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The discount tempted me into buying it.’라고 말하면 ‘할인 때문에 그걸 사게 됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0253-tend-toward',
     sourceId: 253,
-    phrase: 'tend toward',
+    phrase: 'tend toward A',
     meaningKo: '~하는 경향이 있다',
     category: 'Daily',
     level: 'B2',
     example: 'I tend toward simple designs.',
     exampleKo: '저는 단순한 디자인을 선호하는 경향이 있어요.',
     usageNuance:
-      "'tend toward'는 '무언가하는 경향이 있다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tend + toward + thing처럼 잡으면 이해하기 쉽습니다.",
+      'tend toward A는 ‘~하는 경향이 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I tend toward simple designs.’라고 말하면 ‘저는 단순한 디자인을 선호하는 경향이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0254-tip-into',
     sourceId: 254,
-    phrase: 'tip into',
+    phrase: 'tip into A',
     meaningKo: '~로 넘어가다',
     category: 'Daily',
     level: 'B2',
     example: 'Stress can tip into burnout.',
     exampleKo: '스트레스는 번아웃으로 넘어갈 수 있어요.',
     usageNuance:
-      "'tip into'는 '어떤 곳이나 방법으로 넘어가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tip + into + state처럼 잡으면 이해하기 쉽습니다.",
+      'tip into A는 ‘~로 넘어가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Stress can tip into burnout.’라고 말하면 ‘스트레스는 번아웃으로 넘어갈 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0255-tune-into',
     sourceId: 255,
-    phrase: 'tune into',
+    phrase: 'tune into A',
     meaningKo: '~에 맞추다, 주의를 기울이다',
     category: 'Daily',
     level: 'B2',
     example: 'Tune into how people actually speak.',
     exampleKo: '사람들이 실제로 말하는 방식에 주의를 기울이세요.',
     usageNuance:
-      "'tune into'는 '어떤 대상이나 상황에 맞추다, 주의를 기울이다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tune + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'tune into A는 ‘~에 맞추다, 주의를 기울이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Tune into how people actually speak.’라고 말하면 ‘사람들이 실제로 말하는 방식에 주의를 기울이세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0256-venture-into',
     sourceId: 256,
-    phrase: 'venture into',
+    phrase: 'venture into A',
     meaningKo: '~에 과감히 들어가다',
     category: 'Daily',
     level: 'B2',
     example: 'We ventured into a new market.',
     exampleKo: '우리는 새 시장에 과감히 진출했어요.',
     usageNuance:
-      "'venture into'는 '어떤 대상이나 상황에 과감히 들어가다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 venture + into + place/field처럼 잡으면 이해하기 쉽습니다.",
+      'venture into A는 ‘~에 과감히 들어가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘We ventured into a new market.’라고 말하면 ‘우리는 새 시장에 과감히 진출했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0257-warn-against',
     sourceId: 257,
-    phrase: 'warn against',
+    phrase: 'warn against A',
     meaningKo: '~하지 말라고 경고하다',
     category: 'Daily',
     level: 'B2',
     example: 'The sign warns against swimming here.',
     exampleKo: '표지판은 여기서 수영하지 말라고 경고해요.',
     usageNuance:
-      "'warn against'는 '무언가하지 말라고 경고하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 warn + against + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'warn against A는 ‘~하지 말라고 경고하다’라는 뜻이에요. 위험이나 문제를 미리 알려줄 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘The sign warns against swimming here.’라고 말하면 ‘표지판은 여기서 수영하지 말라고 경고해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0258-yearn-for',
     sourceId: 258,
-    phrase: 'yearn for',
+    phrase: 'yearn for A',
     meaningKo: '~을 갈망하다',
     category: 'Daily',
     level: 'B2',
     example: 'I yearn for more freedom.',
     exampleKo: '더 많은 자유를 갈망해요.',
     usageNuance:
-      "'yearn for'는 '무언가를 갈망하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 yearn + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'yearn for A는 ‘~을 갈망하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I yearn for more freedom.’라고 말하면 ‘더 많은 자유를 갈망해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -3366,1320 +3366,1320 @@ export const wordBank = [
     example: 'I paid in advance.',
     exampleKo: '미리 결제했어요.',
     usageNuance:
-      "'pay in advance'는 '미리 결제하다 / 선불로 내다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'pay in advance는 ‘미리 결제하다 / 선불로 내다’라는 뜻이에요. 카드, 현금, 계좌이체처럼 결제수단을 말할 때 써요. 예문처럼 ‘I paid in advance.’라고 말하면 ‘미리 결제했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0260-relate-to',
     sourceId: 260,
-    phrase: 'relate to',
+    phrase: 'relate to A',
     meaningKo: '~와 관련되다, 공감하다',
     category: 'Daily',
     level: 'B1',
     example: 'I can relate to that feeling.',
     exampleKo: '그 감정에 공감할 수 있어요.',
     usageNuance:
-      "'relate to'는 '누군가와 관련되다, 공감하다'라는 뜻으로, 일상에서 부탁, 계획, 상태, 감정 등을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 relate + to + feeling/topic처럼 잡으면 이해하기 쉽습니다.",
+      'relate to A는 ‘~와 관련되다, 공감하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I can relate to that feeling.’라고 말하면 ‘그 감정에 공감할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0261-reply-to',
     sourceId: 261,
-    phrase: 'reply to',
+    phrase: 'reply to A',
     meaningKo: '~에 답장하다',
     category: 'Work',
     level: 'A2',
     example: 'I need to reply to this message.',
     exampleKo: '이 메시지에 답장해야 해요.',
     usageNuance:
-      "'reply to'는 '어떤 대상이나 상황에 답장하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'reply to A는 ‘~에 답장하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I need to reply to this message.’라고 말하면 ‘이 메시지에 답장해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0262-save-for',
     sourceId: 262,
-    phrase: 'save for',
+    phrase: 'save for A',
     meaningKo: '~을 위해 저축하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m saving for university.',
     exampleKo: '대학을 위해 저축하고 있어요.',
     usageNuance:
-      "'save for'는 '무언가를 위해 저축하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'save for A는 ‘~을 위해 저축하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m saving for university.’라고 말하면 ‘대학을 위해 저축하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0263-work-on',
     sourceId: 263,
-    phrase: 'work on',
+    phrase: 'work on A',
     meaningKo: '~을 작업하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m working on a new project.',
     exampleKo: '새 프로젝트를 작업 중이에요.',
     usageNuance:
-      "'work on'는 '무언가를 작업하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work on A는 ‘~을 작업하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I’m working on a new project.’라고 말하면 ‘새 프로젝트를 작업 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0264-adapt-to',
     sourceId: 264,
-    phrase: 'adapt to',
+    phrase: 'adapt to A',
     meaningKo: '~에 적응하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m adapting to the new workplace.',
     exampleKo: '새 직장에 적응하고 있어요.',
     usageNuance:
-      "'adapt to'는 '어떤 대상이나 상황에 적응하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'adapt to A는 ‘~에 적응하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m adapting to the new workplace.’라고 말하면 ‘새 직장에 적응하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0265-be-aware-of',
     sourceId: 265,
-    phrase: 'be aware of',
+    phrase: 'be aware of A',
     meaningKo: '~을 알고 있다',
     category: 'Work',
     level: 'B1',
     example: 'I’m aware of the rule.',
     exampleKo: '그 규칙을 알고 있어요.',
     usageNuance:
-      "'be aware of'는 '무언가를 알고 있다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + aware + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be aware of A는 ‘~을 알고 있다’라는 뜻이에요. 장소, 규칙, 소식, 사람에 대해 알고 있는지 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m aware of the rule.’라고 말하면 ‘그 규칙을 알고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0266-be-concerned-about',
     sourceId: 266,
-    phrase: 'be concerned about',
+    phrase: 'be concerned about A',
     meaningKo: '~에 대해 걱정하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m concerned about the schedule.',
     exampleKo: '일정이 걱정돼요.',
     usageNuance:
-      "'be concerned about'는 '어떤 것에 대해 걱정하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + concerned + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be concerned about A는 ‘~에 대해 걱정하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m concerned about the schedule.’라고 말하면 ‘일정이 걱정돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0267-cope-with',
     sourceId: 267,
-    phrase: 'cope with',
+    phrase: 'cope with A',
     meaningKo: '~에 대처하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m learning to cope with stress.',
     exampleKo: '스트레스에 대처하는 법을 배우고 있어요.',
     usageNuance:
-      "'cope with'는 '어떤 대상이나 상황에 대처하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'cope with A는 ‘~에 대처하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m learning to cope with stress.’라고 말하면 ‘스트레스에 대처하는 법을 배우고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0268-invest-in',
     sourceId: 268,
-    phrase: 'invest in',
+    phrase: 'invest in A',
     meaningKo: '~에 투자하다',
     category: 'Work',
     level: 'B1',
     example: 'I want to invest in my skills.',
     exampleKo: '제 능력에 투자하고 싶어요.',
     usageNuance:
-      "'invest in'는 '어떤 대상이나 상황에 투자하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'invest in A는 ‘~에 투자하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I want to invest in my skills.’라고 말하면 ‘제 능력에 투자하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0269-spell-out',
     sourceId: 269,
-    phrase: 'spell out',
-    meaningKo: '~을 분명히 설명하다',
+    phrase: 'spell out A',
+    meaningKo: 'A를 자세히 설명하다 / 철자를 말하다',
     category: 'Work',
     level: 'B1',
     example: 'Could you spell out the details?',
     exampleKo: '세부 내용을 분명히 설명해주실 수 있나요?',
     usageNuance:
-      "'spell out'는 '무언가를 분명히 설명하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 spell + out + thing처럼 잡으면 이해하기 쉽습니다.",
+      'spell out A는 ‘A를 자세히 설명하다 / 철자를 말하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘Could you spell out the details?’라고 말하면 ‘세부 내용을 분명히 설명해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0270-try-for',
     sourceId: 270,
-    phrase: 'try for',
+    phrase: 'try for A',
     meaningKo: '~에 도전하다, 얻으려 하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m trying for a better position.',
     exampleKo: '더 좋은 자리에 도전하고 있어요.',
     usageNuance:
-      "'try for'는 '어떤 대상이나 상황에 도전하다, 얻으려 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 try + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'try for A는 ‘~에 도전하다, 얻으려 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m trying for a better position.’라고 말하면 ‘더 좋은 자리에 도전하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0271-be-used-for',
     sourceId: 271,
-    phrase: 'be used for',
+    phrase: 'be used for A',
     meaningKo: '~에 사용되다',
     category: 'Work',
     level: 'A2',
     example: 'This tool is used for cutting boxes.',
     exampleKo: '이 도구는 상자를 자르는 데 사용돼요.',
     usageNuance:
-      "'be used for'는 '어떤 대상이나 상황에 사용되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + used + for + purpose처럼 잡으면 이해하기 쉽습니다.",
+      'be used for A는 ‘~에 사용되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘This tool is used for cutting boxes.’라고 말하면 ‘이 도구는 상자를 자르는 데 사용돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0272-commute-to',
     sourceId: 272,
-    phrase: 'commute to',
+    phrase: 'commute to A',
     meaningKo: '~로 통근하다',
     category: 'Work',
     level: 'A2',
     example: 'I commute to work by bus.',
     exampleKo: '버스로 출근해요.',
     usageNuance:
-      "'commute to'는 '어떤 곳이나 방법으로 통근하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 commute + to + place처럼 잡으면 이해하기 쉽습니다.",
+      'commute to A는 ‘~로 통근하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I commute to work by bus.’라고 말하면 ‘버스로 출근해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0273-connect-to',
     sourceId: 273,
-    phrase: 'connect to',
+    phrase: 'connect to A',
     meaningKo: '~에 연결하다',
     category: 'Work',
     level: 'A2',
     example: 'Connect your phone to the Wi-Fi.',
     exampleKo: '휴대폰을 와이파이에 연결하세요.',
     usageNuance:
-      "'connect to'는 '어떤 대상이나 상황에 연결하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'connect to A는 ‘~에 연결하다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Connect your phone to the Wi-Fi.’라고 말하면 ‘휴대폰을 와이파이에 연결하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0274-explain-to',
     sourceId: 274,
-    phrase: 'explain to',
-    meaningKo: '~에게 설명하다',
+    phrase: 'explain A to B',
+    meaningKo: 'A를 B에게 설명하다',
     category: 'Work',
     level: 'A2',
     example: 'Can you explain it to me?',
     exampleKo: '저에게 설명해줄 수 있나요?',
     usageNuance:
-      "'explain to'는 '어떤 대상이나 상황에 게 설명하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'explain A to B는 ‘A를 B에게 설명하다’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘Can you explain it to me?’라고 말하면 ‘저에게 설명해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0275-help-someone-with',
     sourceId: 275,
-    phrase: 'help someone with',
+    phrase: 'help someone with A',
     meaningKo: '누구의 ~을 도와주다',
     category: 'Work',
     level: 'A2',
     example: 'She helped me with the paperwork.',
     exampleKo: '그녀가 서류 작업을 도와줬어요.',
     usageNuance:
-      "'help someone with'는 '누구의 ~을 도와주다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'help someone with A는 ‘누구의 ~을 도와주다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘She helped me with the paperwork.’라고 말하면 ‘그녀가 서류 작업을 도와줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0276-help-with',
     sourceId: 276,
-    phrase: 'help with',
+    phrase: 'help with A',
     meaningKo: '~을 도와주다',
     category: 'Work',
     level: 'A2',
     example: 'Can you help me with this task?',
     exampleKo: '이 일 좀 도와줄 수 있나요?',
     usageNuance:
-      "'help with'는 '무언가를 도와주다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'help with A는 ‘~을 도와주다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Can you help me with this task?’라고 말하면 ‘이 일 좀 도와줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0277-send-to',
     sourceId: 277,
-    phrase: 'send to',
-    meaningKo: '~에게 보내다',
+    phrase: 'send to A',
+    meaningKo: 'A를 B에게 보내다',
     category: 'Work',
     level: 'A2',
     example: 'I sent the file to my manager.',
     exampleKo: '파일을 매니저에게 보냈어요.',
     usageNuance:
-      "'send to'는 '어떤 대상이나 상황에 게 보내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'send to A는 ‘A를 B에게 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I sent the file to my manager.’라고 말하면 ‘파일을 매니저에게 보냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0278-stop-from',
     sourceId: 278,
-    phrase: 'stop from',
+    phrase: 'stop someone from doing A',
     meaningKo: '~하지 못하게 막다',
     category: 'Work',
     level: 'A2',
     example: 'The rain stopped us from working outside.',
     exampleKo: '비 때문에 밖에서 일하지 못했어요.',
     usageNuance:
-      "'stop from'는 '무언가하지 못하게 막다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'stop someone from doing A는 ‘~하지 못하게 막다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람, doing A 자리에는 말리거나 막으려는 행동을 동명사로 넣으면 돼요. 예문처럼 ‘The rain stopped us from working outside.’라고 말하면 ‘비 때문에 밖에서 일하지 못했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0279-upgrade-to',
     sourceId: 279,
-    phrase: 'upgrade to',
+    phrase: 'upgrade to A',
     meaningKo: '~로 업그레이드하다',
     category: 'Work',
     level: 'A2',
     example: 'I upgraded to the pro plan.',
     exampleKo: '프로 플랜으로 업그레이드했어요.',
     usageNuance:
-      "'upgrade to'는 '어떤 곳이나 방법으로 업그레이드하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 upgrade + to + plan/version처럼 잡으면 이해하기 쉽습니다.",
+      'upgrade to A는 ‘~로 업그레이드하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I upgraded to the pro plan.’라고 말하면 ‘프로 플랜으로 업그레이드했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0280-work-as',
     sourceId: 280,
-    phrase: 'work as',
+    phrase: 'work as A',
     meaningKo: '~로 일하다',
     category: 'Work',
     level: 'A2',
     example: 'I work as a kitchen hand.',
     exampleKo: '저는 주방 보조로 일해요.',
     usageNuance:
-      "'work as'는 '어떤 곳이나 방법으로 일하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work as A는 ‘~로 일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I work as a kitchen hand.’라고 말하면 ‘저는 주방 보조로 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0281-work-for',
     sourceId: 281,
-    phrase: 'work for',
+    phrase: 'work for A',
     meaningKo: '~에서 일하다',
     category: 'Work',
     level: 'A2',
     example: 'I work for a local company.',
     exampleKo: '지역 회사에서 일해요.',
     usageNuance:
-      "'work for'는 '어떤 대상이나 상황에 서 일하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work for A는 ‘~에서 일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I work for a local company.’라고 말하면 ‘지역 회사에서 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0282-work-with',
     sourceId: 282,
-    phrase: 'work with',
+    phrase: 'work with A',
     meaningKo: '~와 함께 일하다',
     category: 'Work',
     level: 'A2',
     example: 'I work with a friendly team.',
     exampleKo: '친절한 팀과 함께 일해요.',
     usageNuance:
-      "'work with'는 '누군가와 함께 일하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work with A는 ‘~와 함께 일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I work with a friendly team.’라고 말하면 ‘친절한 팀과 함께 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0283-add-to',
     sourceId: 283,
-    phrase: 'add to',
-    meaningKo: '~을 더하다 / 증가시키다',
+    phrase: 'add to A',
+    meaningKo: 'A를 B에 추가하다',
     category: 'Work',
     level: 'B1',
     example: 'This adds to the workload.',
     exampleKo: '이것은 업무량을 늘려요.',
     usageNuance:
-      "'add to'는 '무언가를 더하다 / 증가시키다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'add to A는 ‘A를 B에 추가하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This adds to the workload.’라고 말하면 ‘이것은 업무량을 늘려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0284-adjust-to',
     sourceId: 284,
-    phrase: 'adjust to',
+    phrase: 'adjust to A',
     meaningKo: '~에 적응하다 / 조정하다',
     category: 'Work',
     level: 'B1',
     example: 'It takes time to adjust to shift work.',
     exampleKo: '교대 근무에 적응하는 데 시간이 걸려요.',
     usageNuance:
-      "'adjust to'는 '어떤 대상이나 상황에 적응하다 / 조정하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'adjust to A는 ‘~에 적응하다 / 조정하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘It takes time to adjust to shift work.’라고 말하면 ‘교대 근무에 적응하는 데 시간이 걸려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0285-arrange-for',
     sourceId: 285,
-    phrase: 'arrange for',
+    phrase: 'arrange for A',
     meaningKo: '~을 준비하다',
     category: 'Work',
     level: 'B1',
     example: 'I arranged for a taxi to pick us up.',
     exampleKo: '택시가 우리를 태우러 오도록 준비했어요.',
     usageNuance:
-      "'arrange for'는 '무언가를 준비하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 arrange + for + person/thing + to verb처럼 잡으면 이해하기 쉽습니다.",
+      'arrange for A는 ‘~을 준비하다’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. A 자리에는 interview, trip, test처럼 준비하는 일을 넣으면 돼요. 예문처럼 ‘I arranged for a taxi to pick us up.’라고 말하면 ‘택시가 우리를 태우러 오도록 준비했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0286-assist-with',
     sourceId: 286,
-    phrase: 'assist with',
+    phrase: 'assist with A',
     meaningKo: '~을 돕다',
     category: 'Work',
     level: 'B1',
     example: 'Can you assist with this task?',
     exampleKo: '이 작업을 도와줄 수 있나요?',
     usageNuance:
-      "'assist with'는 '무언가를 돕다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 assist + with + task처럼 잡으면 이해하기 쉽습니다.",
+      'assist with A는 ‘~을 돕다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Can you assist with this task?’라고 말하면 ‘이 작업을 도와줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0287-attach-to',
     sourceId: 287,
-    phrase: 'attach to',
-    meaningKo: '~에 첨부하다, 붙이다',
+    phrase: 'attach to A',
+    meaningKo: 'A를 B에 붙이다 / 첨부하다',
     category: 'Work',
     level: 'B1',
     example: 'I attached the file to the email.',
     exampleKo: '이메일에 파일을 첨부했어요.',
     usageNuance:
-      "'attach to'는 '어떤 대상이나 상황에 첨부하다, 붙이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 attach + thing + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'attach to A는 ‘A를 B에 붙이다 / 첨부하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I attached the file to the email.’라고 말하면 ‘이메일에 파일을 첨부했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0288-base-on',
     sourceId: 288,
-    phrase: 'base on',
+    phrase: 'base on A',
     meaningKo: '~에 기반을 두다',
     category: 'Work',
     level: 'B1',
     example: 'Base your answer on the facts.',
     exampleKo: '사실에 근거해서 답하세요.',
     usageNuance:
-      "'base on'는 '어떤 대상이나 상황에 기반을 두다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 base + thing + on + evidence처럼 잡으면 이해하기 쉽습니다.",
+      'base on A는 ‘~에 기반을 두다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Base your answer on the facts.’라고 말하면 ‘사실에 근거해서 답하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0289-be-absent-from',
     sourceId: 289,
-    phrase: 'be absent from',
+    phrase: 'be absent from A',
     meaningKo: '~에 결석하다, 빠지다',
     category: 'Work',
     level: 'B1',
     example: 'I was absent from work yesterday.',
     exampleKo: '어제 일에 빠졌어요.',
     usageNuance:
-      "'be absent from'는 '어떤 대상이나 상황에 결석하다, 빠지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + absent + from + place처럼 잡으면 이해하기 쉽습니다.",
+      'be absent from A는 ‘~에 결석하다, 빠지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I was absent from work yesterday.’라고 말하면 ‘어제 일에 빠졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0290-be-connected-to',
     sourceId: 290,
-    phrase: 'be connected to',
+    phrase: 'be connected to A',
     meaningKo: '~와 연결되다',
     category: 'Work',
     level: 'B1',
     example: 'The printer is connected to the computer.',
     exampleKo: '프린터가 컴퓨터에 연결되어 있어요.',
     usageNuance:
-      "'be connected to'는 '누군가와 연결되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + connected + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be connected to A는 ‘~와 연결되다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The printer is connected to the computer.’라고 말하면 ‘프린터가 컴퓨터에 연결되어 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0291-be-covered-by',
     sourceId: 291,
-    phrase: 'be covered by',
+    phrase: 'be covered by A',
     meaningKo: '~에 의해 보장되다',
     category: 'Work',
     level: 'B1',
     example: 'This is covered by insurance.',
     exampleKo: '이건 보험으로 보장돼요.',
     usageNuance:
-      "'be covered by'는 '어떤 대상이나 상황에 의해 보장되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + covered + by + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be covered by A는 ‘~에 의해 보장되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘This is covered by insurance.’라고 말하면 ‘이건 보험으로 보장돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0292-be-equal-to',
     sourceId: 292,
-    phrase: 'be equal to',
+    phrase: 'be equal to A',
     meaningKo: '~와 같다',
     category: 'Work',
     level: 'B1',
     example: 'One dollar is not equal to one pound.',
     exampleKo: '1달러는 1파운드와 같지 않아요.',
     usageNuance:
-      "'be equal to'는 '누군가와 같다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + equal + to + value처럼 잡으면 이해하기 쉽습니다.",
+      'be equal to A는 ‘~와 같다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘One dollar is not equal to one pound.’라고 말하면 ‘1달러는 1파운드와 같지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0293-be-involved-in',
     sourceId: 293,
-    phrase: 'be involved in',
+    phrase: 'be involved in A',
     meaningKo: '~에 관여하다, 참여하다',
     category: 'Work',
     level: 'B1',
     example: 'I was involved in the project.',
     exampleKo: '그 프로젝트에 참여했어요.',
     usageNuance:
-      "'be involved in'는 '어떤 대상이나 상황에 관여하다, 참여하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + involved + in + activity처럼 잡으면 이해하기 쉽습니다.",
+      'be involved in A는 ‘~에 관여하다, 참여하다’라는 뜻이에요. 수업, 회의, 프로젝트, 활동에 참여할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I was involved in the project.’라고 말하면 ‘그 프로젝트에 참여했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0294-be-prepared-for',
     sourceId: 294,
-    phrase: 'be prepared for',
+    phrase: 'be prepared for A',
     meaningKo: '~에 대비하다',
     category: 'Work',
     level: 'B1',
     example: 'Be prepared for a long day.',
     exampleKo: '긴 하루에 대비하세요.',
     usageNuance:
-      "'be prepared for'는 '어떤 대상이나 상황에 대비하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + prepared + for + event처럼 잡으면 이해하기 쉽습니다.",
+      'be prepared for A는 ‘~에 대비하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Be prepared for a long day.’라고 말하면 ‘긴 하루에 대비하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0295-charge-for',
     sourceId: 295,
-    phrase: 'charge for',
+    phrase: 'charge for A',
     meaningKo: '~에 대해 요금을 청구하다',
     category: 'Work',
     level: 'B1',
     example: 'They charge for delivery.',
     exampleKo: '배송비를 청구해요.',
     usageNuance:
-      "'charge for'는 '어떤 것에 대해 요금을 청구하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'charge for A는 ‘~에 대해 요금을 청구하다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘They charge for delivery.’라고 말하면 ‘배송비를 청구해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0296-check-against',
     sourceId: 296,
-    phrase: 'check against',
+    phrase: 'check against A',
     meaningKo: '~와 대조해 확인하다',
     category: 'Work',
     level: 'B1',
     example: 'Check the numbers against the report.',
     exampleKo: '숫자를 보고서와 대조해 확인하세요.',
     usageNuance:
-      "'check against'는 '누군가와 대조해 확인하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 check + against + source처럼 잡으면 이해하기 쉽습니다.",
+      'check against A는 ‘~와 대조해 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘Check the numbers against the report.’라고 말하면 ‘숫자를 보고서와 대조해 확인하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0297-collaborate-on',
     sourceId: 297,
-    phrase: 'collaborate on',
+    phrase: 'collaborate on A',
     meaningKo: '~에 대해 협업하다',
     category: 'Work',
     level: 'B1',
     example: 'We collaborated on a small project.',
     exampleKo: '우리는 작은 프로젝트를 함께 작업했어요.',
     usageNuance:
-      "'collaborate on'는 '어떤 것에 대해 협업하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 collaborate + on + project처럼 잡으면 이해하기 쉽습니다.",
+      'collaborate on A는 ‘~에 대해 협업하다’라는 뜻이에요. 사람이나 팀과 함께 일할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We collaborated on a small project.’라고 말하면 ‘우리는 작은 프로젝트를 함께 작업했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0298-comment-on',
     sourceId: 298,
-    phrase: 'comment on',
+    phrase: 'comment on A',
     meaningKo: '~에 대해 논평하다',
     category: 'Work',
     level: 'B1',
     example: 'Can you comment on this design?',
     exampleKo: '이 디자인에 대해 의견을 줄 수 있나요?',
     usageNuance:
-      "'comment on'는 '어떤 것에 대해 논평하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 comment + on + topic처럼 잡으면 이해하기 쉽습니다.",
+      'comment on A는 ‘~에 대해 논평하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Can you comment on this design?’라고 말하면 ‘이 디자인에 대해 의견을 줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0299-communicate-with',
     sourceId: 299,
-    phrase: 'communicate with',
+    phrase: 'communicate with A',
     meaningKo: '~와 소통하다',
     category: 'Work',
     level: 'B1',
     example: 'I communicate with customers daily.',
     exampleKo: '매일 고객과 소통해요.',
     usageNuance:
-      "'communicate with'는 '누군가와 소통하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'communicate with A는 ‘~와 소통하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I communicate with customers daily.’라고 말하면 ‘매일 고객과 소통해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0300-commute-from',
     sourceId: 300,
-    phrase: 'commute from',
+    phrase: 'commute from A',
     meaningKo: '~에서 통근하다',
     category: 'Work',
     level: 'B1',
     example: 'I commute from the hostel to work.',
     exampleKo: '호스텔에서 직장까지 통근해요.',
     usageNuance:
-      "'commute from'는 '어떤 대상이나 상황에 서 통근하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 commute + from + place처럼 잡으면 이해하기 쉽습니다.",
+      'commute from A는 ‘~에서 통근하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I commute from the hostel to work.’라고 말하면 ‘호스텔에서 직장까지 통근해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0301-compare-to',
     sourceId: 301,
-    phrase: 'compare to',
-    meaningKo: '~에 비유하다 / 비교하다',
+    phrase: 'compare A to B',
+    meaningKo: 'A를 B에 비유하다 / 비교하다',
     category: 'Work',
     level: 'B1',
     example: 'People compare this app to a personal tutor.',
     exampleKo: '사람들은 이 앱을 개인 튜터에 비유해요.',
     usageNuance:
-      "'compare to'는 '어떤 대상이나 상황에 비유하다 / 비교하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'compare A to B는 ‘A를 B에 비유하다 / 비교하다’라는 뜻이에요. 두 대상의 차이점이나 비슷한 점을 말할 때 써요. A 자리에는 보내거나 연결하는 대상, B 자리에는 받는 사람·장소·목적지를 넣으면 돼요. 예문처럼 ‘People compare this app to a personal tutor.’라고 말하면 ‘사람들은 이 앱을 개인 튜터에 비유해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0302-compare-with',
     sourceId: 302,
-    phrase: 'compare with',
-    meaningKo: '~와 비교하다',
+    phrase: 'compare A with B',
+    meaningKo: 'A를 B와 비교하다',
     category: 'Work',
     level: 'B1',
     example: 'Compare this result with last week’s data.',
     exampleKo: '이 결과를 지난주 데이터와 비교해보세요.',
     usageNuance:
-      "'compare with'는 '누군가와 비교하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'compare A with B는 ‘A를 B와 비교하다’라는 뜻이에요. 두 대상의 차이점이나 비슷한 점을 말할 때 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘Compare this result with last week’s data.’라고 말하면 ‘이 결과를 지난주 데이터와 비교해보세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0303-compete-against',
     sourceId: 303,
-    phrase: 'compete against',
+    phrase: 'compete against A',
     meaningKo: '~와 경쟁하다',
     category: 'Work',
     level: 'B1',
     example: 'We compete against bigger companies.',
     exampleKo: '우리는 더 큰 회사들과 경쟁해요.',
     usageNuance:
-      "'compete against'는 '누군가와 경쟁하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compete + against + opponent처럼 잡으면 이해하기 쉽습니다.",
+      'compete against A는 ‘~와 경쟁하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘We compete against bigger companies.’라고 말하면 ‘우리는 더 큰 회사들과 경쟁해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0304-compete-for',
     sourceId: 304,
-    phrase: 'compete for',
+    phrase: 'compete for A',
     meaningKo: '~을 두고 경쟁하다',
     category: 'Work',
     level: 'B1',
     example: 'Many people compete for the same jobs.',
     exampleKo: '많은 사람들이 같은 일자리를 두고 경쟁해요.',
     usageNuance:
-      "'compete for'는 '무언가를 두고 경쟁하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compete + for + prize/job처럼 잡으면 이해하기 쉽습니다.",
+      'compete for A는 ‘~을 두고 경쟁하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Many people compete for the same jobs.’라고 말하면 ‘많은 사람들이 같은 일자리를 두고 경쟁해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0305-compete-with',
     sourceId: 305,
-    phrase: 'compete with',
+    phrase: 'compete with A',
     meaningKo: '~와 경쟁하다',
     category: 'Work',
     level: 'B1',
     example: 'We compete with bigger companies.',
     exampleKo: '우리는 더 큰 회사들과 경쟁해요.',
     usageNuance:
-      "'compete with'는 '누군가와 경쟁하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compete with + person/company처럼 잡으면 이해하기 쉽습니다.",
+      'compete with A는 ‘~와 경쟁하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘We compete with bigger companies.’라고 말하면 ‘우리는 더 큰 회사들과 경쟁해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0306-connect-with',
     sourceId: 306,
-    phrase: 'connect with',
+    phrase: 'connect with A',
     meaningKo: '~와 연결되다 / 관계를 맺다',
     category: 'Work',
     level: 'B1',
     example: 'I connected with new coworkers.',
     exampleKo: '새 동료들과 관계를 맺었어요.',
     usageNuance:
-      "'connect with'는 '누군가와 연결되다 / 관계를 맺다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'connect with A는 ‘~와 연결되다 / 관계를 맺다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I connected with new coworkers.’라고 말하면 ‘새 동료들과 관계를 맺었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0307-contribute-to',
     sourceId: 307,
-    phrase: 'contribute to',
+    phrase: 'contribute to A',
     meaningKo: '~에 기여하다',
     category: 'Work',
     level: 'B1',
     example: 'Everyone contributed to the project.',
     exampleKo: '모두가 프로젝트에 기여했어요.',
     usageNuance:
-      "'contribute to'는 '어떤 대상이나 상황에 기여하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'contribute to A는 ‘~에 기여하다’라는 뜻이에요. 일, 팀, 프로젝트에 보탬이 되는 행동을 말할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Everyone contributed to the project.’라고 말하면 ‘모두가 프로젝트에 기여했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0308-cooperate-in',
     sourceId: 308,
-    phrase: 'cooperate in',
+    phrase: 'cooperate in A',
     meaningKo: '~에 협력하다',
     category: 'Work',
     level: 'B1',
     example: 'Everyone cooperated in the cleanup.',
     exampleKo: '모두가 청소에 협력했어요.',
     usageNuance:
-      "'cooperate in'는 '어떤 대상이나 상황에 협력하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cooperate + in + activity처럼 잡으면 이해하기 쉽습니다.",
+      'cooperate in A는 ‘~에 협력하다’라는 뜻이에요. 사람이나 팀과 함께 일할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘Everyone cooperated in the cleanup.’라고 말하면 ‘모두가 청소에 협력했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0309-cooperate-on',
     sourceId: 309,
-    phrase: 'cooperate on',
+    phrase: 'cooperate on A',
     meaningKo: '~에 대해 협력하다',
     category: 'Work',
     level: 'B1',
     example: 'The teams cooperated on the launch.',
     exampleKo: '팀들이 출시 작업에 협력했어요.',
     usageNuance:
-      "'cooperate on'는 '어떤 것에 대해 협력하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cooperate + on + project처럼 잡으면 이해하기 쉽습니다.",
+      'cooperate on A는 ‘~에 대해 협력하다’라는 뜻이에요. 사람이나 팀과 함께 일할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘The teams cooperated on the launch.’라고 말하면 ‘팀들이 출시 작업에 협력했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0310-cooperate-with',
     sourceId: 310,
-    phrase: 'cooperate with',
+    phrase: 'cooperate with A',
     meaningKo: '~와 협력하다',
     category: 'Work',
     level: 'B1',
     example: 'We cooperate with other teams.',
     exampleKo: '다른 팀들과 협력해요.',
     usageNuance:
-      "'cooperate with'는 '누군가와 협력하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'cooperate with A는 ‘~와 협력하다’라는 뜻이에요. 사람이나 팀과 함께 일할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘We cooperate with other teams.’라고 말하면 ‘다른 팀들과 협력해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0311-coordinate-with',
     sourceId: 311,
-    phrase: 'coordinate with',
+    phrase: 'coordinate with A',
     meaningKo: '~와 조율하다',
     category: 'Work',
     level: 'B1',
     example: 'I coordinated with the kitchen team.',
     exampleKo: '주방 팀과 조율했어요.',
     usageNuance:
-      "'coordinate with'는 '누군가와 조율하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 coordinate + with + team/person처럼 잡으면 이해하기 쉽습니다.",
+      'coordinate with A는 ‘~와 조율하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I coordinated with the kitchen team.’라고 말하면 ‘주방 팀과 조율했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0312-cover-with',
     sourceId: 312,
-    phrase: 'cover with',
-    meaningKo: '~로 덮다',
+    phrase: 'cover A with B',
+    meaningKo: 'A를 B로 덮다',
     category: 'Work',
     level: 'B1',
     example: 'Cover the food with plastic wrap.',
     exampleKo: '음식을 랩으로 덮으세요.',
     usageNuance:
-      "'cover with'는 '어떤 곳이나 방법으로 덮다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'cover A with B는 ‘A를 B로 덮다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘Cover the food with plastic wrap.’라고 말하면 ‘음식을 랩으로 덮으세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0313-criticize-someone-for',
     sourceId: 313,
-    phrase: 'criticize someone for',
+    phrase: 'criticize someone for A',
     meaningKo: '누구를 ~ 때문에 비판하다',
     category: 'Work',
     level: 'B1',
     example: 'They criticized him for missing the deadline.',
     exampleKo: '그들은 마감일을 놓친 것 때문에 그를 비판했어요.',
     usageNuance:
-      "'criticize someone for'는 '누구를 ~ 때문에 비판하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 criticize + person + for + noun/verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'criticize someone for A는 ‘누구를 ~ 때문에 비판하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They criticized him for missing the deadline.’라고 말하면 ‘그들은 마감일을 놓친 것 때문에 그를 비판했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0314-deal-with',
     sourceId: 314,
-    phrase: 'deal with',
+    phrase: 'deal with A',
     meaningKo: '~을 처리하다 / 상대하다',
     category: 'Work',
     level: 'B1',
     example: 'I deal with customers every day.',
     exampleKo: '저는 매일 고객을 상대해요.',
     usageNuance:
-      "'deal with'는 '무언가를 처리하다 / 상대하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'deal with A는 ‘~을 처리하다 / 상대하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I deal with customers every day.’라고 말하면 ‘저는 매일 고객을 상대해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0315-differ-from',
     sourceId: 315,
-    phrase: 'differ from',
+    phrase: 'differ from A',
     meaningKo: '~와 다르다',
     category: 'Work',
     level: 'B1',
     example: 'This process differs from the old one.',
     exampleKo: '이 과정은 예전 방식과 달라요.',
     usageNuance:
-      "'differ from'는 '누군가와 다르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'differ from A는 ‘~와 다르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This process differs from the old one.’라고 말하면 ‘이 과정은 예전 방식과 달라요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0316-disagree-over',
     sourceId: 316,
-    phrase: 'disagree over',
+    phrase: 'disagree over A',
     meaningKo: '~을 두고 의견이 다르다',
     category: 'Work',
     level: 'B1',
     example: 'They disagreed over the budget.',
     exampleKo: '그들은 예산을 두고 의견이 달랐어요.',
     usageNuance:
-      "'disagree over'는 '무언가를 두고 의견이 다르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 disagree + over + issue처럼 잡으면 이해하기 쉽습니다.",
+      'disagree over A는 ‘~을 두고 의견이 다르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘They disagreed over the budget.’라고 말하면 ‘그들은 예산을 두고 의견이 달랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0317-explain-something-to-someone',
     sourceId: 317,
     phrase: 'explain something to someone',
-    meaningKo: '누구에게 ~을 설명하다',
+    meaningKo: '무언가를 누군가에게 설명하다',
     category: 'Work',
     level: 'B1',
     example: 'She explained the safety rules to us.',
     exampleKo: '그녀가 우리에게 안전 규칙을 설명해줬어요.',
     usageNuance:
-      "'explain something to someone'는 '누구에게 ~을 설명하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'explain something to someone는 ‘무언가를 누군가에게 설명하다’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. someone, something 자리에는 문맥에 맞는 단어를 각각 넣으면 돼요. 예문처럼 ‘She explained the safety rules to us.’라고 말하면 ‘그녀가 우리에게 안전 규칙을 설명해줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0318-file-away',
     sourceId: 318,
-    phrase: 'file away',
-    meaningKo: '~을 정리해 보관하다',
+    phrase: 'file A away',
+    meaningKo: 'A를 정리해서 보관하다',
     category: 'Work',
     level: 'B1',
     example: 'File these documents away after scanning.',
     exampleKo: '스캔 후 이 문서들을 정리해 보관하세요.',
     usageNuance:
-      "'file away'는 '무언가를 정리해 보관하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 file + away + document처럼 잡으면 이해하기 쉽습니다.",
+      'file A away는 ‘A를 정리해서 보관하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘File these documents away after scanning.’라고 말하면 ‘스캔 후 이 문서들을 정리해 보관하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0319-fill-with',
     sourceId: 319,
-    phrase: 'fill with',
-    meaningKo: '~로 채우다',
+    phrase: 'fill A with B',
+    meaningKo: 'A를 B로 채우다',
     category: 'Work',
     level: 'B1',
     example: 'Please fill the container with water.',
     exampleKo: '용기에 물을 채워주세요.',
     usageNuance:
-      "'fill with'는 '어떤 곳이나 방법으로 채우다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'fill A with B는 ‘A를 B로 채우다’라는 뜻이에요. 빈 공간, 양식, 용기 등을 채울 때 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘Please fill the container with water.’라고 말하면 ‘용기에 물을 채워주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0320-filter-by',
     sourceId: 320,
-    phrase: 'filter by',
+    phrase: 'filter by A',
     meaningKo: '~로 필터링하다',
     category: 'Work',
     level: 'B1',
     example: 'Filter the list by category.',
     exampleKo: '목록을 카테고리별로 필터링하세요.',
     usageNuance:
-      "'filter by'는 '어떤 곳이나 방법으로 필터링하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 filter + by + criterion처럼 잡으면 이해하기 쉽습니다.",
+      'filter by A는 ‘~로 필터링하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘Filter the list by category.’라고 말하면 ‘목록을 카테고리별로 필터링하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0321-forward-to',
     sourceId: 321,
-    phrase: 'forward to',
+    phrase: 'forward to A',
     meaningKo: '~에게 전달하다',
     category: 'Work',
     level: 'B1',
     example: 'Can you forward this to HR?',
     exampleKo: '이걸 HR에 전달해줄 수 있나요?',
     usageNuance:
-      "'forward to'는 '어떤 대상이나 상황에 게 전달하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'forward to A는 ‘~에게 전달하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Can you forward this to HR?’라고 말하면 ‘이걸 HR에 전달해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0322-gear-up-for',
     sourceId: 322,
-    phrase: 'gear up for',
+    phrase: 'gear up for A',
     meaningKo: '~을 준비하다',
     category: 'Work',
     level: 'B1',
     example: 'We’re gearing up for the busy season.',
     exampleKo: '바쁜 시즌을 준비하고 있어요.',
     usageNuance:
-      "'gear up for'는 '무언가를 준비하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 gear up + for + event처럼 잡으면 이해하기 쉽습니다.",
+      'gear up for A는 ‘~을 준비하다’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. A 자리에는 interview, trip, test처럼 준비하는 일을 넣으면 돼요. 예문처럼 ‘We’re gearing up for the busy season.’라고 말하면 ‘바쁜 시즌을 준비하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0323-include-in',
     sourceId: 323,
-    phrase: 'include in',
+    phrase: 'include in A',
     meaningKo: '~에 포함하다',
     category: 'Work',
     level: 'B1',
     example: 'Please include me in the email.',
     exampleKo: '이메일에 저도 포함해주세요.',
     usageNuance:
-      "'include in'는 '어떤 대상이나 상황에 포함하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'include in A는 ‘~에 포함하다’라는 뜻이에요. 의견, 정보, 항목을 계획이나 문서 안에 넣을 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘Please include me in the email.’라고 말하면 ‘이메일에 저도 포함해주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0324-increase-by',
     sourceId: 324,
-    phrase: 'increase by',
+    phrase: 'increase by A',
     meaningKo: '~만큼 증가하다',
     category: 'Work',
     level: 'B1',
     example: 'The price increased by ten percent.',
     exampleKo: '가격이 10퍼센트 증가했어요.',
     usageNuance:
-      "'increase by'는 '무언가만큼 증가하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 increase + by + amount처럼 잡으면 이해하기 쉽습니다.",
+      'increase by A는 ‘~만큼 증가하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘The price increased by ten percent.’라고 말하면 ‘가격이 10퍼센트 증가했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0325-increase-from',
     sourceId: 325,
-    phrase: 'increase from',
+    phrase: 'increase from A',
     meaningKo: '~에서 증가하다',
     category: 'Work',
     level: 'B1',
     example: 'The number increased from 20 to 50.',
     exampleKo: '숫자가 20에서 50으로 증가했어요.',
     usageNuance:
-      "'increase from'는 '어떤 대상이나 상황에 서 증가하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 increase + from + start처럼 잡으면 이해하기 쉽습니다.",
+      'increase from A는 ‘~에서 증가하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The number increased from 20 to 50.’라고 말하면 ‘숫자가 20에서 50으로 증가했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0326-increase-to',
     sourceId: 326,
-    phrase: 'increase to',
+    phrase: 'increase to A',
     meaningKo: '~까지 증가하다',
     category: 'Work',
     level: 'B1',
     example: 'The total increased to 100.',
     exampleKo: '총합이 100까지 증가했어요.',
     usageNuance:
-      "'increase to'는 '어떤 시점이나 장소까지 증가하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 increase + to + final amount처럼 잡으면 이해하기 쉽습니다.",
+      'increase to A는 ‘~까지 증가하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The total increased to 100.’라고 말하면 ‘총합이 100까지 증가했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0327-inform-someone-about',
     sourceId: 327,
-    phrase: 'inform someone about',
+    phrase: 'inform someone about A',
     meaningKo: '누구에게 ~에 대해 알리다',
     category: 'Work',
     level: 'B1',
     example: 'Please inform me about any changes.',
     exampleKo: '변경사항이 있으면 알려주세요.',
     usageNuance:
-      "'inform someone about'는 '누구에게 ~에 대해 알리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 inform + person + about + topic처럼 잡으면 이해하기 쉽습니다.",
+      'inform someone about A는 ‘누구에게 ~에 대해 알리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘Please inform me about any changes.’라고 말하면 ‘변경사항이 있으면 알려주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0328-interact-with',
     sourceId: 328,
-    phrase: 'interact with',
+    phrase: 'interact with A',
     meaningKo: '~와 상호작용하다',
     category: 'Work',
     level: 'B1',
     example: 'The app interacts with local storage.',
     exampleKo: '앱은 로컬 저장소와 상호작용해요.',
     usageNuance:
-      "'interact with'는 '누군가와 상호작용하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'interact with A는 ‘~와 상호작용하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The app interacts with local storage.’라고 말하면 ‘앱은 로컬 저장소와 상호작용해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0329-keep-from',
     sourceId: 329,
-    phrase: 'keep from',
+    phrase: 'keep someone from doing A',
     meaningKo: '~하지 못하게 하다',
     category: 'Work',
     level: 'B1',
     example: 'The alarm kept us from missing the deadline.',
     exampleKo: '알람 덕분에 마감일을 놓치지 않았어요.',
     usageNuance:
-      "'keep from'는 '무언가하지 못하게 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'keep someone from doing A는 ‘~하지 못하게 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람, doing A 자리에는 말리거나 막으려는 행동을 동명사로 넣으면 돼요. 예문처럼 ‘The alarm kept us from missing the deadline.’라고 말하면 ‘알람 덕분에 마감일을 놓치지 않았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0330-key-into',
     sourceId: 330,
-    phrase: 'key into',
-    meaningKo: '~에 입력하다',
+    phrase: 'key A into B',
+    meaningKo: 'A를 B에 입력하다',
     category: 'Work',
     level: 'B1',
     example: 'Key the code into the system.',
     exampleKo: '코드를 시스템에 입력하세요.',
     usageNuance:
-      "'key into'는 '어떤 대상이나 상황에 입력하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 key + thing + into + system처럼 잡으면 이해하기 쉽습니다.",
+      'key A into B는 ‘A를 B에 입력하다’라는 뜻이에요. 코드, 번호, 정보를 시스템이나 칸에 넣을 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Key the code into the system.’라고 말하면 ‘코드를 시스템에 입력하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0331-lead-to',
     sourceId: 331,
-    phrase: 'lead to',
+    phrase: 'lead to A',
     meaningKo: '~로 이어지다',
     category: 'Work',
     level: 'B1',
     example: 'Good habits lead to better results.',
     exampleKo: '좋은 습관은 더 나은 결과로 이어져요.',
     usageNuance:
-      "'lead to'는 '어떤 곳이나 방법으로 이어지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'lead to A는 ‘~로 이어지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Good habits lead to better results.’라고 말하면 ‘좋은 습관은 더 나은 결과로 이어져요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0332-link-back-to',
     sourceId: 332,
-    phrase: 'link back to',
+    phrase: 'link back to A',
     meaningKo: '~로 다시 연결되다',
     category: 'Work',
     level: 'B1',
     example: 'This page links back to the homepage.',
     exampleKo: '이 페이지는 홈페이지로 다시 연결돼요.',
     usageNuance:
-      "'link back to'는 '어떤 곳이나 방법으로 다시 연결되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 link back + to + place처럼 잡으면 이해하기 쉽습니다.",
+      'link back to A는 ‘~로 다시 연결되다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This page links back to the homepage.’라고 말하면 ‘이 페이지는 홈페이지로 다시 연결돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0333-link-to',
     sourceId: 333,
-    phrase: 'link to',
+    phrase: 'link to A',
     meaningKo: '~와 연결하다',
     category: 'Work',
     level: 'B1',
     example: 'Link this button to the settings page.',
     exampleKo: '이 버튼을 설정 페이지에 연결하세요.',
     usageNuance:
-      "'link to'는 '누군가와 연결하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 link + thing + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'link to A는 ‘~와 연결하다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Link this button to the settings page.’라고 말하면 ‘이 버튼을 설정 페이지에 연결하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0334-load-onto',
     sourceId: 334,
-    phrase: 'load onto',
-    meaningKo: '~에 싣다',
+    phrase: 'load A onto B',
+    meaningKo: 'A를 B에 싣다',
     category: 'Work',
     level: 'B1',
     example: 'Load the boxes onto the truck.',
     exampleKo: '상자들을 트럭에 실으세요.',
     usageNuance:
-      "'load onto'는 '어떤 대상이나 상황에 싣다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 load + thing + onto + vehicle처럼 잡으면 이해하기 쉽습니다.",
+      'load A onto B는 ‘A를 B에 싣다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 올리거나 싣는 대상, B 자리에는 트럭·표면·플랫폼 같은 놓이는 곳을 넣으면 돼요. 예문처럼 ‘Load the boxes onto the truck.’라고 말하면 ‘상자들을 트럭에 실으세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0335-move-on-to',
     sourceId: 335,
-    phrase: 'move on to',
+    phrase: 'move on to A',
     meaningKo: '다음으로 넘어가다',
     category: 'Work',
     level: 'B1',
     example: 'Let’s move on to the next topic.',
     exampleKo: '다음 주제로 넘어갑시다.',
     usageNuance:
-      "'move on to'는 '다음으로 넘어가다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 move + onto + thing처럼 잡으면 이해하기 쉽습니다.",
+      'move on to A는 ‘다음으로 넘어가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Let’s move on to the next topic.’라고 말하면 ‘다음 주제로 넘어갑시다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0336-participate-in',
     sourceId: 336,
-    phrase: 'participate in',
+    phrase: 'participate in A',
     meaningKo: '~에 참여하다',
     category: 'Work',
     level: 'B1',
     example: 'I participated in the training.',
     exampleKo: '교육에 참여했어요.',
     usageNuance:
-      "'participate in'는 '어떤 대상이나 상황에 참여하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'participate in A는 ‘~에 참여하다’라는 뜻이에요. 수업, 회의, 프로젝트, 활동에 참여할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I participated in the training.’라고 말하면 ‘교육에 참여했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0337-plug-into',
     sourceId: 337,
-    phrase: 'plug into',
-    meaningKo: '~에 연결하다',
+    phrase: 'plug A into B',
+    meaningKo: 'A를 B에 꽂다 / 연결하다',
     category: 'Work',
     level: 'B1',
     example: 'Plug the charger into the wall.',
     exampleKo: '충전기를 콘센트에 꽂으세요.',
     usageNuance:
-      "'plug into'는 '어떤 대상이나 상황에 연결하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 plug + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'plug A into B는 ‘A를 B에 꽂다 / 연결하다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Plug the charger into the wall.’라고 말하면 ‘충전기를 콘센트에 꽂으세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0338-power-through',
     sourceId: 338,
-    phrase: 'power through',
+    phrase: 'power through A',
     meaningKo: '~을 참고 해내다',
     category: 'Work',
     level: 'B1',
     example: 'I powered through the last hour of work.',
     exampleKo: '마지막 한 시간 근무를 참고 해냈어요.',
     usageNuance:
-      "'power through'는 '무언가를 참고 해내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 power + through + task/time처럼 잡으면 이해하기 쉽습니다.",
+      'power through A는 ‘~을 참고 해내다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I powered through the last hour of work.’라고 말하면 ‘마지막 한 시간 근무를 참고 해냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0339-praise-someone-for',
     sourceId: 339,
-    phrase: 'praise someone for',
+    phrase: 'praise someone for A',
     meaningKo: '누구를 ~에 대해 칭찬하다',
     category: 'Work',
     level: 'B1',
     example: 'The supervisor praised her for her hard work.',
     exampleKo: '감독자가 그녀의 성실한 근무를 칭찬했어요.',
     usageNuance:
-      "'praise someone for'는 '누구를 ~에 대해 칭찬하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 praise + person + for + noun/verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'praise someone for A는 ‘누구를 ~에 대해 칭찬하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘The supervisor praised her for her hard work.’라고 말하면 ‘감독자가 그녀의 성실한 근무를 칭찬했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0340-prevent-from',
     sourceId: 340,
-    phrase: 'prevent from',
-    meaningKo: '~하지 못하게 막다',
+    phrase: 'prevent A from B',
+    meaningKo: 'A가 ~하지 못하게 막다',
     category: 'Work',
     level: 'B1',
     example: 'Safety rules prevent people from getting hurt.',
     exampleKo: '안전 규칙은 사람들이 다치는 것을 막아요.',
     usageNuance:
-      "'prevent from'는 '무언가하지 못하게 막다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'prevent A from B는 ‘A가 ~하지 못하게 막다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘Safety rules prevent people from getting hurt.’라고 말하면 ‘안전 규칙은 사람들이 다치는 것을 막아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0341-prevent-someone-from',
     sourceId: 341,
-    phrase: 'prevent someone from',
-    meaningKo: '누구가 ~하지 못하게 막다',
+    phrase: 'prevent someone from doing A',
+    meaningKo: '누군가가 ~하지 못하게 막다',
     category: 'Work',
     level: 'B1',
     example: 'The rule prevents workers from entering without PPE.',
     exampleKo: '그 규칙은 직원들이 PPE 없이 들어가는 것을 막아요.',
     usageNuance:
-      "'prevent someone from'는 '누구가 ~하지 못하게 막다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 prevent + person + from + verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'prevent someone from doing A는 ‘누군가가 ~하지 못하게 막다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람, doing A 자리에는 말리거나 막으려는 행동을 동명사로 넣으면 돼요. 예문처럼 ‘The rule prevents workers from entering without PPE.’라고 말하면 ‘그 규칙은 직원들이 PPE 없이 들어가는 것을 막아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0342-protect-from',
     sourceId: 342,
-    phrase: 'protect from',
-    meaningKo: '~로부터 보호하다',
+    phrase: 'protect A from B',
+    meaningKo: 'A를 B로부터 보호하다',
     category: 'Work',
     level: 'B1',
     example: 'The gloves protect your hands from cuts.',
     exampleKo: '장갑은 손을 베임으로부터 보호해요.',
     usageNuance:
-      "'protect from'는 '어떤 곳이나 방법으로 부터 보호하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'protect A from B는 ‘A를 B로부터 보호하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘The gloves protect your hands from cuts.’라고 말하면 ‘장갑은 손을 베임으로부터 보호해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0343-provide-someone-with',
     sourceId: 343,
-    phrase: 'provide someone with',
-    meaningKo: '누구에게 ~을 제공하다',
+    phrase: 'provide someone with A',
+    meaningKo: '누군가에게 ~을 제공하다',
     category: 'Work',
     level: 'B1',
     example: 'The company provided us with uniforms.',
     exampleKo: '회사가 우리에게 유니폼을 제공했어요.',
     usageNuance:
-      "'provide someone with'는 '누구에게 ~을 제공하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 provide + person + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'provide someone with A는 ‘누군가에게 ~을 제공하다’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘The company provided us with uniforms.’라고 말하면 ‘회사가 우리에게 유니폼을 제공했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0344-provide-with',
     sourceId: 344,
-    phrase: 'provide with',
-    meaningKo: '~에게 ~을 제공하다',
+    phrase: 'provide A with B',
+    meaningKo: 'A에게 B를 제공하다',
     category: 'Work',
     level: 'B1',
     example: 'They provided us with uniforms.',
     exampleKo: '그들은 우리에게 유니폼을 제공했어요.',
     usageNuance:
-      "'provide with'는 '어떤 대상이나 상황에 게 ~을 제공하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'provide A with B는 ‘A에게 B를 제공하다’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘They provided us with uniforms.’라고 말하면 ‘그들은 우리에게 유니폼을 제공했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0345-reduce-by',
     sourceId: 345,
-    phrase: 'reduce by',
+    phrase: 'reduce by A',
     meaningKo: '~만큼 줄이다',
     category: 'Work',
     level: 'B1',
     example: 'We reduced the cost by 20 percent.',
     exampleKo: '비용을 20퍼센트 줄였어요.',
     usageNuance:
-      "'reduce by'는 '무언가만큼 줄이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reduce + by + amount처럼 잡으면 이해하기 쉽습니다.",
+      'reduce by A는 ‘~만큼 줄이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘We reduced the cost by 20 percent.’라고 말하면 ‘비용을 20퍼센트 줄였어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0346-reduce-from',
     sourceId: 346,
-    phrase: 'reduce from',
+    phrase: 'reduce A from B',
     meaningKo: '~에서 줄이다',
     category: 'Work',
     level: 'B1',
     example: 'We reduced the list from 100 to 50 items.',
     exampleKo: '목록을 100개에서 50개로 줄였어요.',
     usageNuance:
-      "'reduce from'는 '어떤 대상이나 상황에 서 줄이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reduce + from + start처럼 잡으면 이해하기 쉽습니다.",
+      'reduce A from B는 ‘~에서 줄이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘We reduced the list from 100 to 50 items.’라고 말하면 ‘목록을 100개에서 50개로 줄였어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0347-reduce-to',
     sourceId: 347,
-    phrase: 'reduce to',
+    phrase: 'reduce to A',
     meaningKo: '~까지 줄이다',
     category: 'Work',
     level: 'B1',
     example: 'The price was reduced to ten dollars.',
     exampleKo: '가격이 10달러로 낮아졌어요.',
     usageNuance:
-      "'reduce to'는 '어떤 시점이나 장소까지 줄이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reduce + to + final amount처럼 잡으면 이해하기 쉽습니다.",
+      'reduce to A는 ‘~까지 줄이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The price was reduced to ten dollars.’라고 말하면 ‘가격이 10달러로 낮아졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0348-remind-about',
     sourceId: 348,
-    phrase: 'remind about',
+    phrase: 'remind about A',
     meaningKo: '~에 대해 상기시키다',
     category: 'Work',
     level: 'B1',
     example: 'Can you remind me about the meeting?',
     exampleKo: '회의에 대해 저에게 알려줄 수 있나요?',
     usageNuance:
-      "'remind about'는 '어떤 것에 대해 상기시키다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 remind + person + about + event처럼 잡으면 이해하기 쉽습니다.",
+      'remind about A는 ‘~에 대해 상기시키다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘Can you remind me about the meeting?’라고 말하면 ‘회의에 대해 저에게 알려줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0349-remind-someone-about',
     sourceId: 349,
-    phrase: 'remind someone about',
+    phrase: 'remind someone about A',
     meaningKo: '누구에게 ~을 상기시키다',
     category: 'Work',
     level: 'B1',
     example: 'Please remind me about the meeting.',
     exampleKo: '회의를 저에게 상기시켜 주세요.',
     usageNuance:
-      "'remind someone about'는 '누구에게 ~을 상기시키다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'remind someone about A는 ‘누구에게 ~을 상기시키다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘Please remind me about the meeting.’라고 말하면 ‘회의를 저에게 상기시켜 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0350-remind-someone-of',
     sourceId: 350,
-    phrase: 'remind someone of',
+    phrase: 'remind someone of A',
     meaningKo: '누구에게 ~을 떠올리게 하다',
     category: 'Work',
     level: 'B1',
     example: 'This smell reminds me of home.',
     exampleKo: '이 냄새는 고향을 떠올리게 해요.',
     usageNuance:
-      "'remind someone of'는 '누구에게 ~을 떠올리게 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'remind someone of A는 ‘누구에게 ~을 떠올리게 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘This smell reminds me of home.’라고 말하면 ‘이 냄새는 고향을 떠올리게 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0351-replace-with',
     sourceId: 351,
-    phrase: 'replace with',
-    meaningKo: '~로 대체하다',
+    phrase: 'replace A with B',
+    meaningKo: 'A를 B로 교체하다',
     category: 'Work',
     level: 'B1',
     example: 'We replaced the old system with a new one.',
     exampleKo: '오래된 시스템을 새 시스템으로 바꿨어요.',
     usageNuance:
-      "'replace with'는 '어떤 곳이나 방법으로 대체하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'replace A with B는 ‘A를 B로 교체하다’라는 뜻이에요. 기존 것을 다른 것으로 바꿀 때 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘We replaced the old system with a new one.’라고 말하면 ‘오래된 시스템을 새 시스템으로 바꿨어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0352-report-to',
     sourceId: 352,
-    phrase: 'report to',
+    phrase: 'report to A',
     meaningKo: '~에게 보고하다',
     category: 'Work',
     level: 'B1',
     example: 'I report to the supervisor.',
     exampleKo: '저는 슈퍼바이저에게 보고해요.',
     usageNuance:
-      "'report to'는 '어떤 대상이나 상황에 게 보고하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'report to A는 ‘~에게 보고하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I report to the supervisor.’라고 말하면 ‘저는 슈퍼바이저에게 보고해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0353-respond-to',
     sourceId: 353,
-    phrase: 'respond to',
+    phrase: 'respond to A',
     meaningKo: '~에 응답하다',
     category: 'Work',
     level: 'B1',
     example: 'I responded to the email.',
     exampleKo: '이메일에 답장했어요.',
     usageNuance:
-      "'respond to'는 '어떤 대상이나 상황에 응답하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'respond to A는 ‘~에 응답하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I responded to the email.’라고 말하면 ‘이메일에 답장했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0354-result-in',
     sourceId: 354,
-    phrase: 'result in',
+    phrase: 'result in A',
     meaningKo: '~라는 결과를 낳다',
     category: 'Work',
     level: 'B1',
     example: 'The mistake resulted in a delay.',
     exampleKo: '그 실수는 지연으로 이어졌어요.',
     usageNuance:
-      "'result in'는 '무언가라는 결과를 낳다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'result in A는 ‘~라는 결과를 낳다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘The mistake resulted in a delay.’라고 말하면 ‘그 실수는 지연으로 이어졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0355-retire-from',
     sourceId: 355,
-    phrase: 'retire from',
+    phrase: 'retire from A',
     meaningKo: '~에서 은퇴하다',
     category: 'Work',
     level: 'B1',
     example: 'She retired from teaching.',
     exampleKo: '그녀는 교직에서 은퇴했어요.',
     usageNuance:
-      "'retire from'는 '어떤 대상이나 상황에 서 은퇴하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 retire + from + job처럼 잡으면 이해하기 쉽습니다.",
+      'retire from A는 ‘~에서 은퇴하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘She retired from teaching.’라고 말하면 ‘그녀는 교직에서 은퇴했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0356-rise-by',
     sourceId: 356,
-    phrase: 'rise by',
+    phrase: 'rise by A',
     meaningKo: '~만큼 오르다',
     category: 'Work',
     level: 'B1',
     example: 'Rent rose by five percent.',
     exampleKo: '렌트가 5퍼센트 올랐어요.',
     usageNuance:
-      "'rise by'는 '무언가만큼 오르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rise + by + amount처럼 잡으면 이해하기 쉽습니다.",
+      'rise by A는 ‘~만큼 오르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘Rent rose by five percent.’라고 말하면 ‘렌트가 5퍼센트 올랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0357-rise-from',
     sourceId: 357,
-    phrase: 'rise from',
+    phrase: 'rise from A',
     meaningKo: '~에서 오르다',
     category: 'Work',
     level: 'B1',
     example: 'The price rose from $10 to $15.',
     exampleKo: '가격이 10달러에서 15달러로 올랐어요.',
     usageNuance:
-      "'rise from'는 '어떤 대상이나 상황에 서 오르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rise + from + start처럼 잡으면 이해하기 쉽습니다.",
+      'rise from A는 ‘~에서 오르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The price rose from $10 to $15.’라고 말하면 ‘가격이 10달러에서 15달러로 올랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0358-rise-to',
     sourceId: 358,
-    phrase: 'rise to',
+    phrase: 'rise to A',
     meaningKo: '~까지 오르다',
     category: 'Work',
     level: 'B1',
     example: 'The temperature rose to 30 degrees.',
     exampleKo: '기온이 30도까지 올랐어요.',
     usageNuance:
-      "'rise to'는 '어떤 시점이나 장소까지 오르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rise + to + final amount처럼 잡으면 이해하기 쉽습니다.",
+      'rise to A는 ‘~까지 오르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The temperature rose to 30 degrees.’라고 말하면 ‘기온이 30도까지 올랐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0359-scan-for',
     sourceId: 359,
-    phrase: 'scan for',
+    phrase: 'scan for A',
     meaningKo: '~을 찾으려고 훑어보다',
     category: 'Work',
     level: 'B1',
     example: 'Scan the list for your name.',
     exampleKo: '목록에서 당신 이름을 찾아보세요.',
     usageNuance:
-      "'scan for'는 '무언가를 찾으려고 훑어보다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 scan + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'scan for A는 ‘~을 찾으려고 훑어보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Scan the list for your name.’라고 말하면 ‘목록에서 당신 이름을 찾아보세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0360-separate-from',
     sourceId: 360,
-    phrase: 'separate from',
+    phrase: 'separate from A',
     meaningKo: '~에서 분리하다',
     category: 'Work',
     level: 'B1',
     example: 'Keep raw food separate from cooked food.',
     exampleKo: '날음식은 조리된 음식과 분리해두세요.',
     usageNuance:
-      "'separate from'는 '어떤 대상이나 상황에 서 분리하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'separate from A는 ‘~에서 분리하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Keep raw food separate from cooked food.’라고 말하면 ‘날음식은 조리된 음식과 분리해두세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -4692,306 +4692,306 @@ export const wordBank = [
     example: 'He showed me around the workplace.',
     exampleKo: '그가 직장을 안내해줬어요.',
     usageNuance:
-      "'show someone around'는 '누구에게 주변을 안내하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'show someone around는 ‘누구에게 주변을 안내하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘He showed me around the workplace.’라고 말하면 ‘그가 직장을 안내해줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0362-specialize-in',
     sourceId: 362,
-    phrase: 'specialize in',
+    phrase: 'specialize in A',
     meaningKo: '~을 전문으로 하다',
     category: 'Work',
     level: 'B1',
     example: 'She specializes in customer service.',
     exampleKo: '그녀는 고객 서비스를 전문으로 해요.',
     usageNuance:
-      "'specialize in'는 '무언가를 전문으로 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'specialize in A는 ‘~을 전문으로 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘She specializes in customer service.’라고 말하면 ‘그녀는 고객 서비스를 전문으로 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0363-succeed-in',
     sourceId: 363,
-    phrase: 'succeed in',
+    phrase: 'succeed in A',
     meaningKo: '~에 성공하다',
     category: 'Work',
     level: 'B1',
     example: 'We succeeded in solving the problem.',
     exampleKo: '문제를 해결하는 데 성공했어요.',
     usageNuance:
-      "'succeed in'는 '어떤 대상이나 상황에 성공하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'succeed in A는 ‘~에 성공하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘We succeeded in solving the problem.’라고 말하면 ‘문제를 해결하는 데 성공했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0364-switch-between',
     sourceId: 364,
-    phrase: 'switch between',
-    meaningKo: '~사이를 전환하다',
+    phrase: 'switch between A and B',
+    meaningKo: 'A와 B를 오가다 / 전환하다',
     category: 'Work',
     level: 'B1',
     example: 'I switch between Korean and English.',
     exampleKo: '한국어와 영어를 오가며 전환해요.',
     usageNuance:
-      "'switch between'는 '무언가사이를 전환하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 switch + between + things처럼 잡으면 이해하기 쉽습니다.",
+      'switch between A and B는 ‘A와 B를 오가다 / 전환하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A와 B에는 비교하거나 선택하는 두 대상을 넣으면 돼요. A와 B 자리에는 비교하거나 선택하는 두 대상을 넣으면 돼요. 예문처럼 ‘I switch between Korean and English.’라고 말하면 ‘한국어와 영어를 오가며 전환해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0365-sync-with',
     sourceId: 365,
-    phrase: 'sync with',
+    phrase: 'sync with A',
     meaningKo: '~와 동기화하다',
     category: 'Work',
     level: 'B1',
     example: 'The app syncs with your calendar.',
     exampleKo: '앱이 캘린더와 동기화돼요.',
     usageNuance:
-      "'sync with'는 '누군가와 동기화하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sync + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'sync with A는 ‘~와 동기화하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The app syncs with your calendar.’라고 말하면 ‘앱이 캘린더와 동기화돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0366-tailor-to',
     sourceId: 366,
-    phrase: 'tailor to',
+    phrase: 'tailor to A',
     meaningKo: '~에 맞추다',
     category: 'Work',
     level: 'B1',
     example: 'Tailor your resume to the job.',
     exampleKo: '이력서를 그 일에 맞추세요.',
     usageNuance:
-      "'tailor to'는 '어떤 대상이나 상황에 맞추다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tailor + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'tailor to A는 ‘~에 맞추다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Tailor your resume to the job.’라고 말하면 ‘이력서를 그 일에 맞추세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0367-team-up-with',
     sourceId: 367,
-    phrase: 'team up with',
+    phrase: 'team up with A',
     meaningKo: '~와 팀을 이루다',
     category: 'Work',
     level: 'B1',
     example: 'I teamed up with two classmates.',
     exampleKo: '두 명의 반 친구와 팀을 이뤘어요.',
     usageNuance:
-      "'team up with'는 '누군가와 팀을 이루다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 team + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'team up with A는 ‘~와 팀을 이루다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I teamed up with two classmates.’라고 말하면 ‘두 명의 반 친구와 팀을 이뤘어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0368-transfer-from',
     sourceId: 368,
-    phrase: 'transfer from',
+    phrase: 'transfer from A',
     meaningKo: '~에서 옮기다',
     category: 'Work',
     level: 'B1',
     example: 'I transferred from another branch.',
     exampleKo: '다른 지점에서 옮겨왔어요.',
     usageNuance:
-      "'transfer from'는 '어떤 대상이나 상황에 서 옮기다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 transfer + from + place처럼 잡으면 이해하기 쉽습니다.",
+      'transfer from A는 ‘~에서 옮기다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘I transferred from another branch.’라고 말하면 ‘다른 지점에서 옮겨왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0369-vote-against',
     sourceId: 369,
-    phrase: 'vote against',
+    phrase: 'vote against A',
     meaningKo: '~에 반대표를 던지다',
     category: 'Work',
     level: 'B1',
     example: 'They voted against the proposal.',
     exampleKo: '그들은 그 제안에 반대표를 던졌어요.',
     usageNuance:
-      "'vote against'는 '어떤 대상이나 상황에 반대표를 던지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 vote + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'vote against A는 ‘~에 반대표를 던지다’라는 뜻이에요. 의견, 결정, 규칙에 반대하거나 맞설 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘They voted against the proposal.’라고 말하면 ‘그들은 그 제안에 반대표를 던졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0370-warn-someone-about',
     sourceId: 370,
-    phrase: 'warn someone about',
+    phrase: 'warn someone about A',
     meaningKo: '누구에게 ~에 대해 경고하다',
     category: 'Work',
     level: 'B1',
     example: 'They warned us about the wet floor.',
     exampleKo: '그들은 젖은 바닥에 대해 경고했어요.',
     usageNuance:
-      "'warn someone about'는 '누구에게 ~에 대해 경고하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'warn someone about A는 ‘누구에게 ~에 대해 경고하다’라는 뜻이에요. 위험이나 문제를 미리 알려줄 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They warned us about the wet floor.’라고 말하면 ‘그들은 젖은 바닥에 대해 경고했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0371-zoom-in-on',
     sourceId: 371,
-    phrase: 'zoom in on',
+    phrase: 'zoom in on A',
     meaningKo: '~을 확대하다, 집중하다',
     category: 'Work',
     level: 'B1',
     example: 'Let’s zoom in on this section.',
     exampleKo: '이 부분을 확대해서 봅시다.',
     usageNuance:
-      "'zoom in on'는 '무언가를 확대하다, 집중하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 zoom in + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'zoom in on A는 ‘~을 확대하다, 집중하다’라는 뜻이에요. 공부, 일, 문제처럼 집중할 대상을 말할 때 써요. A 자리에는 English, work, this task처럼 집중할 대상을 넣으면 돼요. 예문처럼 ‘Let’s zoom in on this section.’라고 말하면 ‘이 부분을 확대해서 봅시다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0372-attend-to',
     sourceId: 372,
-    phrase: 'attend to',
+    phrase: 'attend to A',
     meaningKo: '~을 처리하다, 돌보다',
     category: 'Work',
     level: 'B2',
     example: 'I need to attend to a customer.',
     exampleKo: '고객을 응대해야 해요.',
     usageNuance:
-      "'attend to'는 '무언가를 처리하다, 돌보다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 attend + to + person/task처럼 잡으면 이해하기 쉽습니다.",
+      'attend to A는 ‘~을 처리하다, 돌보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I need to attend to a customer.’라고 말하면 ‘고객을 응대해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0373-be-enthusiastic-about',
     sourceId: 373,
-    phrase: 'be enthusiastic about',
+    phrase: 'be enthusiastic about A',
     meaningKo: '~에 열정적이다',
     category: 'Work',
     level: 'B2',
     example: 'I’m enthusiastic about learning new skills.',
     exampleKo: '새로운 기술을 배우는 것에 열정적이에요.',
     usageNuance:
-      "'be enthusiastic about'는 '어떤 대상이나 상황에 열정적이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + enthusiastic + about + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be enthusiastic about A는 ‘~에 열정적이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m enthusiastic about learning new skills.’라고 말하면 ‘새로운 기술을 배우는 것에 열정적이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0374-be-opposed-to',
     sourceId: 374,
-    phrase: 'be opposed to',
+    phrase: 'be opposed to A',
     meaningKo: '~에 반대하다',
     category: 'Work',
     level: 'B2',
     example: 'I’m opposed to that plan.',
     exampleKo: '저는 그 계획에 반대해요.',
     usageNuance:
-      "'be opposed to'는 '어떤 대상이나 상황에 반대하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + opposed + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be opposed to A는 ‘~에 반대하다’라는 뜻이에요. 의견, 결정, 규칙에 반대하거나 맞설 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m opposed to that plan.’라고 말하면 ‘저는 그 계획에 반대해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0375-be-qualified-for',
     sourceId: 375,
-    phrase: 'be qualified for',
+    phrase: 'be qualified for A',
     meaningKo: '~에 자격이 있다',
     category: 'Work',
     level: 'B2',
     example: 'I’m qualified for this position.',
     exampleKo: '저는 이 직무에 필요한 자격을 갖추고 있어요.',
     usageNuance:
-      "'be qualified for'는 '어떤 대상이나 상황에 자격이 있다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + qualified + for + role처럼 잡으면 이해하기 쉽습니다.",
+      'be qualified for A는 ‘~에 자격이 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m qualified for this position.’라고 말하면 ‘저는 이 직무에 필요한 자격을 갖추고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0376-be-responsible-to',
     sourceId: 376,
-    phrase: 'be responsible to',
+    phrase: 'be responsible to A',
     meaningKo: '~에게 책임을 지다',
     category: 'Work',
     level: 'B2',
     example: 'I’m responsible to my supervisor.',
     exampleKo: '저는 제 슈퍼바이저에게 책임을 져요.',
     usageNuance:
-      "'be responsible to'는 '어떤 대상이나 상황에 게 책임을 지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + responsible + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'be responsible to A는 ‘~에게 책임을 지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m responsible to my supervisor.’라고 말하면 ‘저는 제 슈퍼바이저에게 책임을 져요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0377-commit-to',
     sourceId: 377,
-    phrase: 'commit to',
+    phrase: 'commit to A',
     meaningKo: '~에 전념하다',
     category: 'Work',
     level: 'B2',
     example: 'I’m committed to doing my best.',
     exampleKo: '최선을 다하는 데 전념하고 있어요.',
     usageNuance:
-      "'commit to'는 '어떤 대상이나 상황에 전념하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'commit to A는 ‘~에 전념하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m committed to doing my best.’라고 말하면 ‘최선을 다하는 데 전념하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0378-defer-to',
     sourceId: 378,
-    phrase: 'defer to',
+    phrase: 'defer to A',
     meaningKo: '~의 의견에 따르다',
     category: 'Work',
     level: 'B2',
     example: 'I’ll defer to your judgment.',
     exampleKo: '당신의 판단에 따르겠습니다.',
     usageNuance:
-      "'defer to'는 '무언가의 의견에 따르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 defer + to + person/judgment처럼 잡으면 이해하기 쉽습니다.",
+      'defer to A는 ‘~의 의견에 따르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’ll defer to your judgment.’라고 말하면 ‘당신의 판단에 따르겠습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0379-elaborate-on',
     sourceId: 379,
-    phrase: 'elaborate on',
+    phrase: 'elaborate on A',
     meaningKo: '~에 대해 자세히 설명하다',
     category: 'Work',
     level: 'B2',
     example: 'Could you elaborate on that point?',
     exampleKo: '그 부분에 대해 자세히 설명해주실 수 있나요?',
     usageNuance:
-      "'elaborate on'는 '어떤 것에 대해 자세히 설명하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 elaborate + on + topic처럼 잡으면 이해하기 쉽습니다.",
+      'elaborate on A는 ‘~에 대해 자세히 설명하다’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Could you elaborate on that point?’라고 말하면 ‘그 부분에 대해 자세히 설명해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0380-experiment-with',
     sourceId: 380,
-    phrase: 'experiment with',
+    phrase: 'experiment with A',
     meaningKo: '~을 실험해보다',
     category: 'Work',
     level: 'B2',
     example: 'I’m experimenting with new study methods.',
     exampleKo: '새로운 공부 방법을 실험해보고 있어요.',
     usageNuance:
-      "'experiment with'는 '무언가를 실험해보다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 experiment + with + method/idea처럼 잡으면 이해하기 쉽습니다.",
+      'experiment with A는 ‘~을 실험해보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m experimenting with new study methods.’라고 말하면 ‘새로운 공부 방법을 실험해보고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0381-grapple-with',
     sourceId: 381,
-    phrase: 'grapple with',
+    phrase: 'grapple with A',
     meaningKo: '~와 씨름하다',
     category: 'Work',
     level: 'B2',
     example: 'I’m grappling with this problem.',
     exampleKo: '이 문제와 씨름하고 있어요.',
     usageNuance:
-      "'grapple with'는 '누군가와 씨름하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 grapple + with + problem처럼 잡으면 이해하기 쉽습니다.",
+      'grapple with A는 ‘~와 씨름하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m grappling with this problem.’라고 말하면 ‘이 문제와 씨름하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0382-transition-into',
     sourceId: 382,
-    phrase: 'transition into',
+    phrase: 'transition into A',
     meaningKo: '~로 전환하다',
     category: 'Work',
     level: 'B2',
     example: 'I’m transitioning into software development.',
     exampleKo: '소프트웨어 개발로 전환하고 있어요.',
     usageNuance:
-      "'transition into'는 '어떤 곳이나 방법으로 전환하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 transition + into + field처럼 잡으면 이해하기 쉽습니다.",
+      'transition into A는 ‘~로 전환하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I’m transitioning into software development.’라고 말하면 ‘소프트웨어 개발로 전환하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0383-abide-by',
     sourceId: 383,
-    phrase: 'abide by',
+    phrase: 'abide by A',
     meaningKo: '~을 준수하다',
     category: 'Work',
     level: 'B2',
     example: 'You must abide by the safety rules.',
     exampleKo: '안전 규칙을 반드시 준수해야 해요.',
     usageNuance:
-      "'abide by'는 '무언가를 준수하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 abide + by + rule처럼 잡으면 이해하기 쉽습니다.",
+      'abide by A는 ‘~을 준수하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘You must abide by the safety rules.’라고 말하면 ‘안전 규칙을 반드시 준수해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0384-accelerate-to',
     sourceId: 384,
-    phrase: 'accelerate to',
+    phrase: 'accelerate to A',
     meaningKo: '~까지 가속하다',
     category: 'Work',
     level: 'B2',
     example: 'The car accelerated to 100 kilometers per hour.',
     exampleKo: '차가 시속 100킬로미터까지 가속했어요.',
     usageNuance:
-      "'accelerate to'는 '어떤 시점이나 장소까지 가속하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 accelerate + to + speed처럼 잡으면 이해하기 쉽습니다.",
+      'accelerate to A는 ‘~까지 가속하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The car accelerated to 100 kilometers per hour.’라고 말하면 ‘차가 시속 100킬로미터까지 가속했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -5004,930 +5004,930 @@ export const wordBank = [
     example: 'We adjusted the schedule to the team’s needs.',
     exampleKo: '팀의 필요에 맞춰 일정을 조정했어요.',
     usageNuance:
-      "'adjust something to'는 '무언가를 ~에 맞게 조정하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 accommodate + thing + to + need처럼 잡으면 이해하기 쉽습니다.",
+      'adjust something to는 ‘~을 ~에 맞게 조정하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. something 자리에는 말하고 싶은 사물이나 내용을 넣으면 돼요. 예문처럼 ‘We adjusted the schedule to the team’s needs.’라고 말하면 ‘팀의 필요에 맞춰 일정을 조정했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0386-account-for',
     sourceId: 386,
-    phrase: 'account for',
+    phrase: 'account for A',
     meaningKo: '~을 설명하다, 차지하다',
     category: 'Work',
     level: 'B2',
     example: 'These costs account for most of our budget.',
     exampleKo: '이 비용들이 우리 예산의 대부분을 차지해요.',
     usageNuance:
-      "'account for'는 '무언가를 설명하다, 차지하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 account + for + reason/amount처럼 잡으면 이해하기 쉽습니다.",
+      'account for A는 ‘~을 설명하다, 차지하다’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘These costs account for most of our budget.’라고 말하면 ‘이 비용들이 우리 예산의 대부분을 차지해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0387-accuse-someone-of',
     sourceId: 387,
-    phrase: 'accuse someone of',
+    phrase: 'accuse someone of A',
     meaningKo: '누구를 ~로 비난하다 / 고발하다',
     category: 'Work',
     level: 'B2',
     example: 'He was accused of stealing.',
     exampleKo: '그는 절도 혐의를 받았어요.',
     usageNuance:
-      "'accuse someone of'는 '누구를 ~로 비난하다 / 고발하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'accuse someone of A는 ‘누구를 ~로 비난하다 / 고발하다’라는 뜻이에요. 문제의 책임을 누구에게 돌릴 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘He was accused of stealing.’라고 말하면 ‘그는 절도 혐의를 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0388-acquaint-someone-with',
     sourceId: 388,
-    phrase: 'acquaint someone with',
+    phrase: 'acquaint someone with A',
     meaningKo: '누구에게 ~을 익숙하게 하다 / 알려주다',
     category: 'Work',
     level: 'B2',
     example: 'The trainer acquainted us with the safety rules.',
     exampleKo: '트레이너가 우리에게 안전 규칙을 알려줬어요.',
     usageNuance:
-      "'acquaint someone with'는 '누구에게 ~을 익숙하게 하다 / 알려주다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 acquaint + person + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'acquaint someone with A는 ‘누구에게 ~을 익숙하게 하다 / 알려주다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘The trainer acquainted us with the safety rules.’라고 말하면 ‘트레이너가 우리에게 안전 규칙을 알려줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0389-advance-toward',
     sourceId: 389,
-    phrase: 'advance toward',
+    phrase: 'advance toward A',
     meaningKo: '~을 향해 나아가다',
     category: 'Work',
     level: 'B2',
     example: 'We’re advancing toward our goal.',
     exampleKo: '우리는 목표를 향해 나아가고 있어요.',
     usageNuance:
-      "'advance toward'는 '무언가를 향해 나아가다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 advance + toward + goal처럼 잡으면 이해하기 쉽습니다.",
+      'advance toward A는 ‘~을 향해 나아가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘We’re advancing toward our goal.’라고 말하면 ‘우리는 목표를 향해 나아가고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0390-advise-on',
     sourceId: 390,
-    phrase: 'advise on',
+    phrase: 'advise on A',
     meaningKo: '~에 대해 조언하다',
     category: 'Work',
     level: 'B2',
     example: 'Can you advise me on my resume?',
     exampleKo: '제 이력서에 대해 조언해줄 수 있나요?',
     usageNuance:
-      "'advise on'는 '어떤 것에 대해 조언하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 advise + person + on + topic처럼 잡으면 이해하기 쉽습니다.",
+      'advise on A는 ‘~에 대해 조언하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Can you advise me on my resume?’라고 말하면 ‘제 이력서에 대해 조언해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0391-aim-at',
     sourceId: 391,
-    phrase: 'aim at',
+    phrase: 'aim at A',
     meaningKo: '~을 겨냥하다',
     category: 'Work',
     level: 'B2',
     example: 'This training is aimed at new employees.',
     exampleKo: '이 교육은 신입 직원을 대상으로 해요.',
     usageNuance:
-      "'aim at'는 '무언가를 겨냥하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 aim + at + target처럼 잡으면 이해하기 쉽습니다.",
+      'aim at A는 ‘~을 겨냥하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘This training is aimed at new employees.’라고 말하면 ‘이 교육은 신입 직원을 대상으로 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0392-allocate-to',
     sourceId: 392,
-    phrase: 'allocate to',
+    phrase: 'allocate to A',
     meaningKo: '~에 배정하다',
     category: 'Work',
     level: 'B2',
     example: 'We allocated more time to testing.',
     exampleKo: '테스트에 더 많은 시간을 배정했어요.',
     usageNuance:
-      "'allocate to'는 '어떤 대상이나 상황에 배정하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 allocate + thing + to + purpose처럼 잡으면 이해하기 쉽습니다.",
+      'allocate to A는 ‘~에 배정하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘We allocated more time to testing.’라고 말하면 ‘테스트에 더 많은 시간을 배정했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0393-amount-to',
     sourceId: 393,
-    phrase: 'amount to',
+    phrase: 'amount to A',
     meaningKo: '~에 달하다',
     category: 'Work',
     level: 'B2',
     example: 'The total amounts to 500 dollars.',
     exampleKo: '총액은 500달러에 달해요.',
     usageNuance:
-      "'amount to'는 '어떤 대상이나 상황에 달하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 amount + to + total처럼 잡으면 이해하기 쉽습니다.",
+      'amount to A는 ‘~에 달하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The total amounts to 500 dollars.’라고 말하면 ‘총액은 500달러에 달해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0394-angle-for',
     sourceId: 394,
-    phrase: 'angle for',
+    phrase: 'angle for A',
     meaningKo: '~을 은근히 노리다',
     category: 'Work',
     level: 'B2',
     example: 'He’s angling for a promotion.',
     exampleKo: '그는 승진을 은근히 노리고 있어요.',
     usageNuance:
-      "'angle for'는 '무언가를 은근히 노리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 angle + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'angle for A는 ‘~을 은근히 노리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘He’s angling for a promotion.’라고 말하면 ‘그는 승진을 은근히 노리고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0395-appeal-against',
     sourceId: 395,
-    phrase: 'appeal against',
+    phrase: 'appeal against A',
     meaningKo: '~에 항소하다, 이의를 제기하다',
     category: 'Work',
     level: 'B2',
     example: 'He appealed against the decision.',
     exampleKo: '그는 그 결정에 이의를 제기했어요.',
     usageNuance:
-      "'appeal against'는 '어떤 대상이나 상황에 항소하다, 이의를 제기하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 appeal + against + decision처럼 잡으면 이해하기 쉽습니다.",
+      'appeal against A는 ‘~에 항소하다, 이의를 제기하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘He appealed against the decision.’라고 말하면 ‘그는 그 결정에 이의를 제기했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0396-be-approved-for',
     sourceId: 396,
-    phrase: 'be approved for',
+    phrase: 'be approved for A',
     meaningKo: '~에 대해 승인받다',
     category: 'Work',
     level: 'B2',
     example: 'My leave was approved for Friday.',
     exampleKo: '제 금요일 휴가가 승인됐어요.',
     usageNuance:
-      "'be approved for'는 '어떤 것에 대해 승인받다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be approved for A는 ‘~에 대해 승인받다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘My leave was approved for Friday.’라고 말하면 ‘제 금요일 휴가가 승인됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0397-approve-of',
     sourceId: 397,
-    phrase: 'approve of',
+    phrase: 'approve of A',
     meaningKo: '~을 좋게 여기다 / 찬성하다',
     category: 'Work',
     level: 'B2',
     example: 'My manager approved of the idea.',
     exampleKo: '매니저가 그 아이디어를 좋게 봤어요.',
     usageNuance:
-      "'approve of'는 '무언가를 좋게 여기다 / 찬성하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'approve of A는 ‘~을 좋게 여기다 / 찬성하다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘My manager approved of the idea.’라고 말하면 ‘매니저가 그 아이디어를 좋게 봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0398-aspire-to',
     sourceId: 398,
-    phrase: 'aspire to',
+    phrase: 'aspire to A',
     meaningKo: '~을 열망하다',
     category: 'Work',
     level: 'B2',
     example: 'I aspire to become a software engineer.',
     exampleKo: '소프트웨어 엔지니어가 되기를 열망해요.',
     usageNuance:
-      "'aspire to'는 '무언가를 열망하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 aspire + to + goal처럼 잡으면 이해하기 쉽습니다.",
+      'aspire to A는 ‘~을 열망하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I aspire to become a software engineer.’라고 말하면 ‘소프트웨어 엔지니어가 되기를 열망해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0399-assist-in',
     sourceId: 399,
-    phrase: 'assist in',
+    phrase: 'assist in A',
     meaningKo: '~을 돕다',
     category: 'Work',
     level: 'B2',
     example: 'I assisted in preparing the event.',
     exampleKo: '행사 준비를 도왔어요.',
     usageNuance:
-      "'assist in'는 '무언가를 돕다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 assist + in + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'assist in A는 ‘~을 돕다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I assisted in preparing the event.’라고 말하면 ‘행사 준비를 도왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0400-associate-with',
     sourceId: 400,
-    phrase: 'associate with',
+    phrase: 'associate with A',
     meaningKo: '~와 연관 짓다',
     category: 'Work',
     level: 'B2',
     example: 'People often associate Australia with beaches.',
     exampleKo: '사람들은 호주를 해변과 자주 연관 지어요.',
     usageNuance:
-      "'associate with'는 '누군가와 연관 짓다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 associate + thing + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'associate with A는 ‘~와 연관 짓다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘People often associate Australia with beaches.’라고 말하면 ‘사람들은 호주를 해변과 자주 연관 지어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0401-balance-against',
     sourceId: 401,
-    phrase: 'balance against',
+    phrase: 'balance against A',
     meaningKo: '~와 비교해 따져보다',
     category: 'Work',
     level: 'B2',
     example: 'Balance the cost against the benefit.',
     exampleKo: '비용을 이익과 비교해서 따져보세요.',
     usageNuance:
-      "'balance against'는 '누군가와 비교해 따져보다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 balance + against + thing처럼 잡으면 이해하기 쉽습니다.",
+      'balance against A는 ‘~와 비교해 따져보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘Balance the cost against the benefit.’라고 말하면 ‘비용을 이익과 비교해서 따져보세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0402-be-associated-with',
     sourceId: 402,
-    phrase: 'be associated with',
+    phrase: 'be associated with A',
     meaningKo: '~와 관련 있다',
     category: 'Work',
     level: 'B2',
     example: 'This symptom is associated with stress.',
     exampleKo: '이 증상은 스트레스와 관련이 있어요.',
     usageNuance:
-      "'be associated with'는 '누군가와 관련 있다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + associated + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be associated with A는 ‘~와 관련 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘This symptom is associated with stress.’라고 말하면 ‘이 증상은 스트레스와 관련이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0403-be-dedicated-to',
     sourceId: 403,
-    phrase: 'be dedicated to',
+    phrase: 'be dedicated to A',
     meaningKo: '~에 전념하다',
     category: 'Work',
     level: 'B2',
     example: 'This app is dedicated to practical English.',
     exampleKo: '이 앱은 실용 영어에 전념해요.',
     usageNuance:
-      "'be dedicated to'는 '어떤 대상이나 상황에 전념하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + dedicated + to + purpose처럼 잡으면 이해하기 쉽습니다.",
+      'be dedicated to A는 ‘~에 전념하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This app is dedicated to practical English.’라고 말하면 ‘이 앱은 실용 영어에 전념해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0404-be-dependent-on',
     sourceId: 404,
-    phrase: 'be dependent on',
+    phrase: 'be dependent on A',
     meaningKo: '~에 의존하다',
     category: 'Work',
     level: 'B2',
     example: 'The result is dependent on the weather.',
     exampleKo: '결과는 날씨에 달려 있어요.',
     usageNuance:
-      "'be dependent on'는 '어떤 대상이나 상황에 의존하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + dependent + on + factor처럼 잡으면 이해하기 쉽습니다.",
+      'be dependent on A는 ‘~에 의존하다’라는 뜻이에요. 사람, 정보, 시스템을 믿거나 의존할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘The result is dependent on the weather.’라고 말하면 ‘결과는 날씨에 달려 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0405-be-engaged-in',
     sourceId: 405,
-    phrase: 'be engaged in',
+    phrase: 'be engaged in A',
     meaningKo: '~에 참여하다, 종사하다',
     category: 'Work',
     level: 'B2',
     example: 'She is engaged in volunteer work.',
     exampleKo: '그녀는 봉사활동에 참여하고 있어요.',
     usageNuance:
-      "'be engaged in'는 '어떤 대상이나 상황에 참여하다, 종사하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + engaged + in + activity처럼 잡으면 이해하기 쉽습니다.",
+      'be engaged in A는 ‘~에 참여하다, 종사하다’라는 뜻이에요. 수업, 회의, 프로젝트, 활동에 참여할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘She is engaged in volunteer work.’라고 말하면 ‘그녀는 봉사활동에 참여하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0406-be-identical-to',
     sourceId: 406,
-    phrase: 'be identical to',
+    phrase: 'be identical to A',
     meaningKo: '~와 동일하다',
     category: 'Work',
     level: 'B2',
     example: 'This file is identical to the original.',
     exampleKo: '이 파일은 원본과 동일해요.',
     usageNuance:
-      "'be identical to'는 '누군가와 동일하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + identical + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be identical to A는 ‘~와 동일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This file is identical to the original.’라고 말하면 ‘이 파일은 원본과 동일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0407-be-independent-of',
     sourceId: 407,
-    phrase: 'be independent of',
+    phrase: 'be independent of A',
     meaningKo: '~로부터 독립적이다',
     category: 'Work',
     level: 'B2',
     example: 'The result is independent of age.',
     exampleKo: '그 결과는 나이와 무관해요.',
     usageNuance:
-      "'be independent of'는 '어떤 곳이나 방법으로 부터 독립적이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + independent + of + factor처럼 잡으면 이해하기 쉽습니다.",
+      'be independent of A는 ‘~로부터 독립적이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘The result is independent of age.’라고 말하면 ‘그 결과는 나이와 무관해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0408-be-limited-to',
     sourceId: 408,
-    phrase: 'be limited to',
+    phrase: 'be limited to A',
     meaningKo: '~로 제한되다',
     category: 'Work',
     level: 'B2',
     example: 'The offer is limited to new users.',
     exampleKo: '그 제안은 신규 사용자에게 제한돼요.',
     usageNuance:
-      "'be limited to'는 '어떤 곳이나 방법으로 제한되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + limited + to + group처럼 잡으면 이해하기 쉽습니다.",
+      'be limited to A는 ‘~로 제한되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The offer is limited to new users.’라고 말하면 ‘그 제안은 신규 사용자에게 제한돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0409-be-relevant-to',
     sourceId: 409,
-    phrase: 'be relevant to',
+    phrase: 'be relevant to A',
     meaningKo: '~와 관련 있다',
     category: 'Work',
     level: 'B2',
     example: 'This experience is relevant to the job.',
     exampleKo: '이 경험은 그 일과 관련이 있어요.',
     usageNuance:
-      "'be relevant to'는 '누군가와 관련 있다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + relevant + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'be relevant to A는 ‘~와 관련 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This experience is relevant to the job.’라고 말하면 ‘이 경험은 그 일과 관련이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0410-be-skilled-at',
     sourceId: 410,
-    phrase: 'be skilled at',
+    phrase: 'be skilled at A',
     meaningKo: '~에 능숙하다',
     category: 'Work',
     level: 'B2',
     example: 'She is skilled at solving problems.',
     exampleKo: '그녀는 문제 해결에 능숙해요.',
     usageNuance:
-      "'be skilled at'는 '어떤 대상이나 상황에 능숙하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 be + skilled + at + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'be skilled at A는 ‘~에 능숙하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘She is skilled at solving problems.’라고 말하면 ‘그녀는 문제 해결에 능숙해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0411-branch-into',
     sourceId: 411,
-    phrase: 'branch into',
+    phrase: 'branch into A',
     meaningKo: '~로 사업/관심을 확장하다',
     category: 'Work',
     level: 'B2',
     example: 'The company branched into online sales.',
     exampleKo: '회사는 온라인 판매로 확장했어요.',
     usageNuance:
-      "'branch into'는 '어떤 곳이나 방법으로 사업/관심을 확장하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 branch + into + area처럼 잡으면 이해하기 쉽습니다.",
+      'branch into A는 ‘~로 사업/관심을 확장하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘The company branched into online sales.’라고 말하면 ‘회사는 온라인 판매로 확장했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0412-budget-for',
     sourceId: 412,
-    phrase: 'budget for',
+    phrase: 'budget for A',
     meaningKo: '~을 위해 예산을 잡다',
     category: 'Work',
     level: 'B2',
     example: 'We budgeted for extra costs.',
     exampleKo: '추가 비용을 위해 예산을 잡았어요.',
     usageNuance:
-      "'budget for'는 '무언가를 위해 예산을 잡다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'budget for A는 ‘~을 위해 예산을 잡다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘We budgeted for extra costs.’라고 말하면 ‘추가 비용을 위해 예산을 잡았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0413-cater-for',
     sourceId: 413,
-    phrase: 'cater for',
+    phrase: 'cater for A',
     meaningKo: '~을 대상으로 하다, ~의 필요를 충족시키다',
     category: 'Work',
     level: 'B2',
     example: 'This service caters for beginners.',
     exampleKo: '이 서비스는 초보자에게 맞춰져 있어요.',
     usageNuance:
-      "'cater for'는 '무언가를 대상으로 하다, ~의 필요를 충족시키다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cater + for + group/need처럼 잡으면 이해하기 쉽습니다.",
+      'cater for A는 ‘~을 대상으로 하다, ~의 필요를 충족시키다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘This service caters for beginners.’라고 말하면 ‘이 서비스는 초보자에게 맞춰져 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0414-coincide-with',
     sourceId: 414,
-    phrase: 'coincide with',
+    phrase: 'coincide with A',
     meaningKo: '~와 동시에 일어나다',
     category: 'Work',
     level: 'B2',
     example: 'The meeting coincides with my shift.',
     exampleKo: '그 회의가 제 근무 시간과 겹쳐요.',
     usageNuance:
-      "'coincide with'는 '누군가와 동시에 일어나다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 coincide + with + event처럼 잡으면 이해하기 쉽습니다.",
+      'coincide with A는 ‘~와 동시에 일어나다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The meeting coincides with my shift.’라고 말하면 ‘그 회의가 제 근무 시간과 겹쳐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0415-collaborate-with',
     sourceId: 415,
-    phrase: 'collaborate with',
+    phrase: 'collaborate with A',
     meaningKo: '~와 협업하다',
     category: 'Work',
     level: 'B2',
     example: 'I collaborated with designers.',
     exampleKo: '디자이너들과 협업했어요.',
     usageNuance:
-      "'collaborate with'는 '누군가와 협업하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'collaborate with A는 ‘~와 협업하다’라는 뜻이에요. 사람이나 팀과 함께 일할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I collaborated with designers.’라고 말하면 ‘디자이너들과 협업했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0416-combine-with',
     sourceId: 416,
-    phrase: 'combine with',
+    phrase: 'combine with A',
     meaningKo: '~와 결합하다',
     category: 'Work',
     level: 'B2',
     example: 'This feature combines with the widget system.',
     exampleKo: '이 기능은 위젯 시스템과 결합돼요.',
     usageNuance:
-      "'combine with'는 '누군가와 결합하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 combine + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'combine with A는 ‘~와 결합하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘This feature combines with the widget system.’라고 말하면 ‘이 기능은 위젯 시스템과 결합돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0417-compensate-for',
     sourceId: 417,
-    phrase: 'compensate for',
+    phrase: 'compensate for A',
     meaningKo: '~을 보상하다, 메우다',
     category: 'Work',
     level: 'B2',
     example: 'Extra practice compensates for a lack of experience.',
     exampleKo: '추가 연습은 경험 부족을 메워줘요.',
     usageNuance:
-      "'compensate for'는 '무언가를 보상하다, 메우다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compensate + for + lack/problem처럼 잡으면 이해하기 쉽습니다.",
+      'compensate for A는 ‘~을 보상하다, 메우다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Extra practice compensates for a lack of experience.’라고 말하면 ‘추가 연습은 경험 부족을 메워줘요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0418-compromise-on',
     sourceId: 418,
-    phrase: 'compromise on',
+    phrase: 'compromise on A',
     meaningKo: '~에 대해 타협하다',
     category: 'Work',
     level: 'B2',
     example: 'We can compromise on the schedule.',
     exampleKo: '일정은 타협할 수 있어요.',
     usageNuance:
-      "'compromise on'는 '어떤 것에 대해 타협하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compromise + on + issue처럼 잡으면 이해하기 쉽습니다.",
+      'compromise on A는 ‘~에 대해 타협하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We can compromise on the schedule.’라고 말하면 ‘일정은 타협할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0419-conform-to',
     sourceId: 419,
-    phrase: 'conform to',
+    phrase: 'conform to A',
     meaningKo: '~에 따르다',
     category: 'Work',
     level: 'B2',
     example: 'The design conforms to the guidelines.',
     exampleKo: '디자인은 가이드라인을 따라요.',
     usageNuance:
-      "'conform to'는 '어떤 대상이나 상황에 따르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 conform + to + rule/standard처럼 잡으면 이해하기 쉽습니다.",
+      'conform to A는 ‘~에 따르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The design conforms to the guidelines.’라고 말하면 ‘디자인은 가이드라인을 따라요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0420-consent-to',
     sourceId: 420,
-    phrase: 'consent to',
+    phrase: 'consent to A',
     meaningKo: '~에 동의하다',
     category: 'Work',
     level: 'B2',
     example: 'You need to consent to the terms.',
     exampleKo: '약관에 동의해야 해요.',
     usageNuance:
-      "'consent to'는 '어떤 대상이나 상황에 동의하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 consent + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'consent to A는 ‘~에 동의하다’라는 뜻이에요. 의견, 조건, 계획에 찬성하거나 합의할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘You need to consent to the terms.’라고 말하면 ‘약관에 동의해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0421-consult-with',
     sourceId: 421,
-    phrase: 'consult with',
+    phrase: 'consult with A',
     meaningKo: '~와 상담하다',
     category: 'Work',
     level: 'B2',
     example: 'I consulted with my supervisor.',
     exampleKo: '슈퍼바이저와 상담했어요.',
     usageNuance:
-      "'consult with'는 '누군가와 상담하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 consult + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'consult with A는 ‘~와 상담하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I consulted with my supervisor.’라고 말하면 ‘슈퍼바이저와 상담했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0422-contend-with',
     sourceId: 422,
-    phrase: 'contend with',
+    phrase: 'contend with A',
     meaningKo: '~와 씨름하다, 대처하다',
     category: 'Work',
     level: 'B2',
     example: 'We had to contend with bad weather.',
     exampleKo: '우리는 나쁜 날씨에 대처해야 했어요.',
     usageNuance:
-      "'contend with'는 '누군가와 씨름하다, 대처하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 contend + with + problem처럼 잡으면 이해하기 쉽습니다.",
+      'contend with A는 ‘~와 씨름하다, 대처하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘We had to contend with bad weather.’라고 말하면 ‘우리는 나쁜 날씨에 대처해야 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0423-contribute-towards',
     sourceId: 423,
-    phrase: 'contribute towards',
+    phrase: 'contribute towards A',
     meaningKo: '~에 기여하다',
     category: 'Work',
     level: 'B2',
     example: 'This will contribute towards our goal.',
     exampleKo: '이것은 우리의 목표에 기여할 거예요.',
     usageNuance:
-      "'contribute towards'는 '어떤 대상이나 상황에 기여하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 contribute + towards + goal처럼 잡으면 이해하기 쉽습니다.",
+      'contribute towards A는 ‘~에 기여하다’라는 뜻이에요. 일, 팀, 프로젝트에 보탬이 되는 행동을 말할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘This will contribute towards our goal.’라고 말하면 ‘이것은 우리의 목표에 기여할 거예요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0424-convert-to',
     sourceId: 424,
-    phrase: 'convert to',
+    phrase: 'convert to A',
     meaningKo: '~로 전환하다',
     category: 'Work',
     level: 'B2',
     example: 'We converted the file to JSON.',
     exampleKo: '파일을 JSON으로 변환했어요.',
     usageNuance:
-      "'convert to'는 '어떤 곳이나 방법으로 전환하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 convert + thing + to + format처럼 잡으면 이해하기 쉽습니다.",
+      'convert to A는 ‘~로 전환하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘We converted the file to JSON.’라고 말하면 ‘파일을 JSON으로 변환했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0425-correlate-with',
     sourceId: 425,
-    phrase: 'correlate with',
+    phrase: 'correlate with A',
     meaningKo: '~와 상관관계가 있다',
     category: 'Work',
     level: 'B2',
     example: 'Sleep quality correlates with energy levels.',
     exampleKo: '수면의 질은 에너지 수준과 관련이 있어요.',
     usageNuance:
-      "'correlate with'는 '누군가와 상관관계가 있다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 correlate + with + factor처럼 잡으면 이해하기 쉽습니다.",
+      'correlate with A는 ‘~와 상관관계가 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Sleep quality correlates with energy levels.’라고 말하면 ‘수면의 질은 에너지 수준과 관련이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0426-credit-to',
     sourceId: 426,
-    phrase: 'credit to',
+    phrase: 'credit to A',
     meaningKo: '~에게 공을 돌리다',
     category: 'Work',
     level: 'B2',
     example: 'I credit my progress to daily practice.',
     exampleKo: '제 발전은 매일 연습한 덕분이라고 생각해요.',
     usageNuance:
-      "'credit to'는 '어떤 대상이나 상황에 게 공을 돌리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 credit + thing + to + cause/person처럼 잡으면 이해하기 쉽습니다.",
+      'credit to A는 ‘~에게 공을 돌리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I credit my progress to daily practice.’라고 말하면 ‘제 발전은 매일 연습한 덕분이라고 생각해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0427-credit-with',
     sourceId: 427,
-    phrase: 'credit with',
-    meaningKo: '~에게 ...의 공을 돌리다',
+    phrase: 'credit someone with A',
+    meaningKo: 'A에게 B의 공을 인정하다',
     category: 'Work',
     level: 'B2',
     example: 'She was credited with improving the process.',
     exampleKo: '그녀는 과정을 개선한 공로를 인정받았어요.',
     usageNuance:
-      "'credit with'는 '어떤 대상이나 상황에 게 ...의 공을 돌리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 credit + person + with + achievement처럼 잡으면 이해하기 쉽습니다.",
+      'credit someone with A는 ‘A에게 B의 공을 인정하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘She was credited with improving the process.’라고 말하면 ‘그녀는 과정을 개선한 공로를 인정받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0428-deal-in',
     sourceId: 428,
-    phrase: 'deal in',
+    phrase: 'deal in A',
     meaningKo: '~을 취급하다',
     category: 'Work',
     level: 'B2',
     example: 'The company deals in farm equipment.',
     exampleKo: '그 회사는 농장 장비를 취급해요.',
     usageNuance:
-      "'deal in'는 '무언가를 취급하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'deal in A는 ‘~을 취급하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘The company deals in farm equipment.’라고 말하면 ‘그 회사는 농장 장비를 취급해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0429-dedicate-oneself-to',
     sourceId: 429,
-    phrase: 'dedicate oneself to',
+    phrase: 'dedicate oneself to A',
     meaningKo: '~에 전념하다',
     category: 'Work',
     level: 'B2',
     example: 'I dedicated myself to learning English.',
     exampleKo: '영어 공부에 전념했어요.',
     usageNuance:
-      "'dedicate oneself to'는 '어떤 대상이나 상황에 전념하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dedicate oneself + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'dedicate oneself to A는 ‘~에 전념하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I dedicated myself to learning English.’라고 말하면 ‘영어 공부에 전념했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0430-dedicate-to',
     sourceId: 430,
-    phrase: 'dedicate to',
+    phrase: 'dedicate to A',
     meaningKo: '~에 바치다 / 전념하다',
     category: 'Work',
     level: 'B2',
     example: 'She dedicated herself to the project.',
     exampleKo: '그녀는 프로젝트에 전념했어요.',
     usageNuance:
-      "'dedicate to'는 '어떤 대상이나 상황에 바치다 / 전념하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'dedicate to A는 ‘~에 바치다 / 전념하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘She dedicated herself to the project.’라고 말하면 ‘그녀는 프로젝트에 전념했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0431-deduct-from',
     sourceId: 431,
-    phrase: 'deduct from',
+    phrase: 'deduct A from B',
     meaningKo: '~에서 공제하다',
     category: 'Work',
     level: 'B2',
     example: 'Tax is deducted from your pay.',
     exampleKo: '세금은 급여에서 공제돼요.',
     usageNuance:
-      "'deduct from'는 '어떤 대상이나 상황에 서 공제하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 deduct + from + amount처럼 잡으면 이해하기 쉽습니다.",
+      'deduct A from B는 ‘~에서 공제하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘Tax is deducted from your pay.’라고 말하면 ‘세금은 급여에서 공제돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0432-default-to',
     sourceId: 432,
-    phrase: 'default to',
+    phrase: 'default to A',
     meaningKo: '~로 기본 설정되다, 습관적으로 하다',
     category: 'Work',
     level: 'B2',
     example: 'The app defaults to dark mode.',
     exampleKo: '앱은 기본적으로 다크 모드로 설정돼요.',
     usageNuance:
-      "'default to'는 '어떤 곳이나 방법으로 기본 설정되다, 습관적으로 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 default + to + option처럼 잡으면 이해하기 쉽습니다.",
+      'default to A는 ‘~로 기본 설정되다, 습관적으로 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The app defaults to dark mode.’라고 말하면 ‘앱은 기본적으로 다크 모드로 설정돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0433-defend-from',
     sourceId: 433,
-    phrase: 'defend from',
+    phrase: 'defend from A',
     meaningKo: '~로부터 방어하다',
     category: 'Work',
     level: 'B2',
     example: 'The policy defends workers from unfair treatment.',
     exampleKo: '그 정책은 노동자를 부당한 대우로부터 보호해요.',
     usageNuance:
-      "'defend from'는 '어떤 곳이나 방법으로 부터 방어하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 defend + person + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'defend from A는 ‘~로부터 방어하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The policy defends workers from unfair treatment.’라고 말하면 ‘그 정책은 노동자를 부당한 대우로부터 보호해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0434-delegate-to',
     sourceId: 434,
-    phrase: 'delegate to',
+    phrase: 'delegate to A',
     meaningKo: '~에게 위임하다',
     category: 'Work',
     level: 'B2',
     example: 'I delegated the task to my teammate.',
     exampleKo: '그 일을 팀원에게 위임했어요.',
     usageNuance:
-      "'delegate to'는 '어떤 대상이나 상황에 게 위임하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 delegate + task + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'delegate to A는 ‘~에게 위임하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I delegated the task to my teammate.’라고 말하면 ‘그 일을 팀원에게 위임했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0435-detach-from',
     sourceId: 435,
-    phrase: 'detach from',
+    phrase: 'detach from A',
     meaningKo: '~에서 떼어내다',
     category: 'Work',
     level: 'B2',
     example: 'Detach the label from the box.',
     exampleKo: '상자에서 라벨을 떼어내세요.',
     usageNuance:
-      "'detach from'는 '어떤 대상이나 상황에 서 떼어내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 detach + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'detach from A는 ‘~에서 떼어내다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Detach the label from the box.’라고 말하면 ‘상자에서 라벨을 떼어내세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0436-deter-from',
     sourceId: 436,
-    phrase: 'deter from',
+    phrase: 'deter from A',
     meaningKo: '~하지 못하게 막다',
     category: 'Work',
     level: 'B2',
     example: 'The cost deterred me from applying.',
     exampleKo: '비용 때문에 지원을 망설였어요.',
     usageNuance:
-      "'deter from'는 '무언가하지 못하게 막다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 deter + person + from + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'deter from A는 ‘~하지 못하게 막다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The cost deterred me from applying.’라고 말하면 ‘비용 때문에 지원을 망설였어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0437-deviate-from',
     sourceId: 437,
-    phrase: 'deviate from',
+    phrase: 'deviate from A',
     meaningKo: '~에서 벗어나다',
     category: 'Work',
     level: 'B2',
     example: 'Don’t deviate from the plan.',
     exampleKo: '계획에서 벗어나지 마세요.',
     usageNuance:
-      "'deviate from'는 '어떤 대상이나 상황에 서 벗어나다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 deviate + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'deviate from A는 ‘~에서 벗어나다’라는 뜻이에요. 스트레스, 위험, 문제에서 벗어나는 상황을 말할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Don’t deviate from the plan.’라고 말하면 ‘계획에서 벗어나지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0438-devote-to',
     sourceId: 438,
-    phrase: 'devote to',
+    phrase: 'devote to A',
     meaningKo: '~에 바치다 / 할애하다',
     category: 'Work',
     level: 'B2',
     example: 'I devote one hour to English every day.',
     exampleKo: '매일 한 시간을 영어에 할애해요.',
     usageNuance:
-      "'devote to'는 '어떤 대상이나 상황에 바치다 / 할애하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'devote to A는 ‘~에 바치다 / 할애하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I devote one hour to English every day.’라고 말하면 ‘매일 한 시간을 영어에 할애해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0439-differ-over',
     sourceId: 439,
-    phrase: 'differ over',
+    phrase: 'differ over A',
     meaningKo: '~을 두고 의견이 다르다',
     category: 'Work',
     level: 'B2',
     example: 'We differ over the best approach.',
     exampleKo: '우리는 최선의 접근법을 두고 의견이 달라요.',
     usageNuance:
-      "'differ over'는 '무언가를 두고 의견이 다르다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 differ + over + issue처럼 잡으면 이해하기 쉽습니다.",
+      'differ over A는 ‘~을 두고 의견이 다르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘We differ over the best approach.’라고 말하면 ‘우리는 최선의 접근법을 두고 의견이 달라요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0440-dig-into',
     sourceId: 440,
-    phrase: 'dig into',
+    phrase: 'dig into A',
     meaningKo: '~을 파고들다, 조사하다',
     category: 'Work',
     level: 'B2',
     example: 'Let’s dig into the data.',
     exampleKo: '데이터를 자세히 살펴봅시다.',
     usageNuance:
-      "'dig into'는 '무언가를 파고들다, 조사하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 dig + into + topic처럼 잡으면 이해하기 쉽습니다.",
+      'dig into A는 ‘~을 파고들다, 조사하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Let’s dig into the data.’라고 말하면 ‘데이터를 자세히 살펴봅시다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0441-discourage-from',
     sourceId: 441,
-    phrase: 'discourage from',
-    meaningKo: '~하지 못하게 말리다',
+    phrase: 'discourage someone from doing A',
+    meaningKo: '~하지 않도록 말리다',
     category: 'Work',
     level: 'B2',
     example: 'My friend discouraged me from quitting.',
     exampleKo: '친구가 제가 그만두지 못하게 말렸어요.',
     usageNuance:
-      "'discourage from'는 '무언가하지 못하게 말리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 discourage + person + from + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'discourage someone from doing A는 ‘~하지 않도록 말리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람, doing A 자리에는 말리거나 막으려는 행동을 동명사로 넣으면 돼요. 예문처럼 ‘My friend discouraged me from quitting.’라고 말하면 ‘친구가 제가 그만두지 못하게 말렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
-    id: 'wg4-0442-discourage-someone-from',
+    id: 'wg4-0442-talk-someone-out-of',
     sourceId: 442,
-    phrase: 'discourage someone from',
-    meaningKo: '누구가 ~하지 못하게 말리다',
+    phrase: 'talk someone out of doing A',
+    meaningKo: '누군가가 ~하지 않도록 설득하다 / 말리다',
     category: 'Work',
     level: 'B2',
-    example: 'My manager discouraged me from quitting too soon.',
-    exampleKo: '매니저가 너무 빨리 그만두지 말라고 말렸어요.',
+    example: 'My manager talked me out of quitting too soon.',
+    exampleKo: '관리자가 너무 빨리 그만두지 말라고 저를 설득했어요.',
     usageNuance:
-      "'discourage someone from'는 '누구가 ~하지 못하게 말리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 discourage + person + from + verb-ing처럼 잡으면 이해하기 쉽습니다.",
+      'talk someone out of doing A는 ‘누군가가 ~하지 않도록 설득하다 / 말리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람, doing A 자리에는 말리거나 막으려는 행동을 동명사로 넣으면 돼요. 예문처럼 ‘My manager talked me out of quitting too soon.’라고 말하면 ‘관리자가 너무 빨리 그만두지 말라고 저를 설득했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0443-discriminate-against',
     sourceId: 443,
-    phrase: 'discriminate against',
+    phrase: 'discriminate against A',
     meaningKo: '~을 차별하다',
     category: 'Work',
     level: 'B2',
     example: 'It’s illegal to discriminate against workers.',
     exampleKo: '근로자를 차별하는 것은 불법이에요.',
     usageNuance:
-      "'discriminate against'는 '무언가를 차별하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 discriminate + against + group처럼 잡으면 이해하기 쉽습니다.",
+      'discriminate against A는 ‘~을 차별하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘It’s illegal to discriminate against workers.’라고 말하면 ‘근로자를 차별하는 것은 불법이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0444-divert-from',
     sourceId: 444,
-    phrase: 'divert from',
+    phrase: 'divert from A',
     meaningKo: '~에서 돌리다',
     category: 'Work',
     level: 'B2',
     example: 'The issue diverted attention from the main goal.',
     exampleKo: '그 문제는 주의를 주요 목표에서 돌렸어요.',
     usageNuance:
-      "'divert from'는 '어떤 대상이나 상황에 서 돌리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 divert + attention + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'divert from A는 ‘~에서 돌리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The issue diverted attention from the main goal.’라고 말하면 ‘그 문제는 주의를 주요 목표에서 돌렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0445-eliminate-from',
     sourceId: 445,
-    phrase: 'eliminate from',
+    phrase: 'eliminate from A',
     meaningKo: '~에서 제거하다',
     category: 'Work',
     level: 'B2',
     example: 'We eliminated errors from the file.',
     exampleKo: '파일에서 오류를 제거했어요.',
     usageNuance:
-      "'eliminate from'는 '어떤 대상이나 상황에 서 제거하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 eliminate + thing + from + place처럼 잡으면 이해하기 쉽습니다.",
+      'eliminate from A는 ‘~에서 제거하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘We eliminated errors from the file.’라고 말하면 ‘파일에서 오류를 제거했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0446-embark-on',
     sourceId: 446,
-    phrase: 'embark on',
+    phrase: 'embark on A',
     meaningKo: '~을 시작하다',
     category: 'Work',
     level: 'B2',
     example: 'I embarked on a new project.',
     exampleKo: '새 프로젝트를 시작했어요.',
     usageNuance:
-      "'embark on'는 '무언가를 시작하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 embark + on + journey/project처럼 잡으면 이해하기 쉽습니다.",
+      'embark on A는 ‘~을 시작하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I embarked on a new project.’라고 말하면 ‘새 프로젝트를 시작했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0447-emerge-from',
     sourceId: 447,
-    phrase: 'emerge from',
+    phrase: 'emerge from A',
     meaningKo: '~에서 나오다, 드러나다',
     category: 'Work',
     level: 'B2',
     example: 'A new idea emerged from the discussion.',
     exampleKo: '토론에서 새로운 아이디어가 나왔어요.',
     usageNuance:
-      "'emerge from'는 '어떤 대상이나 상황에 서 나오다, 드러나다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 emerge + from + situation처럼 잡으면 이해하기 쉽습니다.",
+      'emerge from A는 ‘~에서 나오다, 드러나다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘A new idea emerged from the discussion.’라고 말하면 ‘토론에서 새로운 아이디어가 나왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0448-engage-in',
     sourceId: 448,
-    phrase: 'engage in',
+    phrase: 'engage in A',
     meaningKo: '~에 참여하다 / 관여하다',
     category: 'Work',
     level: 'B2',
     example: 'Employees should engage in safety training.',
     exampleKo: '직원들은 안전 교육에 참여해야 해요.',
     usageNuance:
-      "'engage in'는 '어떤 대상이나 상황에 참여하다 / 관여하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 engage in + activity처럼 잡으면 이해하기 쉽습니다.",
+      'engage in A는 ‘~에 참여하다 / 관여하다’라는 뜻이에요. 수업, 회의, 프로젝트, 활동에 참여할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘Employees should engage in safety training.’라고 말하면 ‘직원들은 안전 교육에 참여해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0449-entrust-with',
     sourceId: 449,
-    phrase: 'entrust with',
-    meaningKo: '~에게 ...을 맡기다',
+    phrase: 'entrust someone with A',
+    meaningKo: 'A에게 B를 맡기다',
     category: 'Work',
     level: 'B2',
     example: 'They entrusted me with the key.',
     exampleKo: '그들은 저에게 열쇠를 맡겼어요.',
     usageNuance:
-      "'entrust with'는 '어떤 대상이나 상황에 게 ...을 맡기다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 entrust + person + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'entrust someone with A는 ‘A에게 B를 맡기다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They entrusted me with the key.’라고 말하면 ‘그들은 저에게 열쇠를 맡겼어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0450-equip-with',
     sourceId: 450,
-    phrase: 'equip with',
-    meaningKo: '~을 갖추게 하다',
+    phrase: 'equip A with B',
+    meaningKo: 'A에 B를 갖추게 하다',
     category: 'Work',
     level: 'B2',
     example: 'The room is equipped with cameras.',
     exampleKo: '그 방에는 카메라가 설치되어 있어요.',
     usageNuance:
-      "'equip with'는 '무언가를 갖추게 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'equip A with B는 ‘A에 B를 갖추게 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·대상, B 자리에는 함께 쓰는 정보·도구·내용을 넣으면 돼요. 예문처럼 ‘The room is equipped with cameras.’라고 말하면 ‘그 방에는 카메라가 설치되어 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0451-excel-at',
     sourceId: 451,
-    phrase: 'excel at',
+    phrase: 'excel at A',
     meaningKo: '~을 잘하다',
     category: 'Work',
     level: 'B2',
     example: 'She excels at customer service.',
     exampleKo: '그녀는 고객 응대를 잘해요.',
     usageNuance:
-      "'excel at'는 '무언가를 잘하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 excel + at + skill처럼 잡으면 이해하기 쉽습니다.",
+      'excel at A는 ‘~을 잘하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘She excels at customer service.’라고 말하면 ‘그녀는 고객 응대를 잘해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0452-excel-in',
     sourceId: 452,
-    phrase: 'excel in',
+    phrase: 'excel in A',
     meaningKo: '~에서 뛰어나다',
     category: 'Work',
     level: 'B2',
     example: 'She excels in communication.',
     exampleKo: '그녀는 소통에서 뛰어나요.',
     usageNuance:
-      "'excel in'는 '어떤 대상이나 상황에 서 뛰어나다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 excel + in + field처럼 잡으면 이해하기 쉽습니다.",
+      'excel in A는 ‘~에서 뛰어나다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘She excels in communication.’라고 말하면 ‘그녀는 소통에서 뛰어나요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0453-exclude-from',
     sourceId: 453,
-    phrase: 'exclude from',
+    phrase: 'exclude from A',
     meaningKo: '~에서 제외하다',
     category: 'Work',
     level: 'B2',
     example: 'He was excluded from the meeting.',
     exampleKo: '그는 회의에서 제외됐어요.',
     usageNuance:
-      "'exclude from'는 '어떤 대상이나 상황에 서 제외하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 exclude + from + group/event처럼 잡으면 이해하기 쉽습니다.",
+      'exclude from A는 ‘~에서 제외하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘He was excluded from the meeting.’라고 말하면 ‘그는 회의에서 제외됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0454-export-to',
     sourceId: 454,
-    phrase: 'export to',
+    phrase: 'export to A',
     meaningKo: '~로 내보내다',
     category: 'Work',
     level: 'B2',
     example: 'Export the data to Excel.',
     exampleKo: '데이터를 엑셀로 내보내세요.',
     usageNuance:
-      "'export to'는 '어떤 곳이나 방법으로 내보내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 export + data + to + format처럼 잡으면 이해하기 쉽습니다.",
+      'export to A는 ‘~로 내보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Export the data to Excel.’라고 말하면 ‘데이터를 엑셀로 내보내세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0455-factor-into',
     sourceId: 455,
-    phrase: 'factor into',
-    meaningKo: '~에 반영하다',
+    phrase: 'factor A into B',
+    meaningKo: 'A를 B에 반영하다',
     category: 'Work',
     level: 'B2',
     example: 'Factor travel time into your plan.',
     exampleKo: '이동 시간을 계획에 반영하세요.',
     usageNuance:
-      "'factor into'는 '어떤 대상이나 상황에 반영하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 factor + into + plan처럼 잡으면 이해하기 쉽습니다.",
+      'factor A into B는 ‘A를 B에 반영하다’라는 뜻이에요. 시간, 비용, 조건을 계산이나 계획에 넣을 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Factor travel time into your plan.’라고 말하면 ‘이동 시간을 계획에 반영하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0456-fail-in',
     sourceId: 456,
-    phrase: 'fail in',
+    phrase: 'fail in A',
     meaningKo: '~에 실패하다',
     category: 'Work',
     level: 'B2',
     example: 'The system failed in several tests.',
     exampleKo: '그 시스템은 여러 테스트에서 실패했어요.',
     usageNuance:
-      "'fail in'는 '어떤 대상이나 상황에 실패하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'fail in A는 ‘~에 실패하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘The system failed in several tests.’라고 말하면 ‘그 시스템은 여러 테스트에서 실패했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -5940,527 +5940,527 @@ export const wordBank = [
     example: 'This task falls under your role.',
     exampleKo: '이 업무는 당신 역할에 해당해요.',
     usageNuance:
-      "'fall under'는 '어떤 대상이나 상황에 해당하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 fall + under + category처럼 잡으면 이해하기 쉽습니다.",
+      'fall under는 ‘~에 해당하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘This task falls under your role.’라고 말하면 ‘이 업무는 당신 역할에 해당해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0458-familiarize-with',
     sourceId: 458,
-    phrase: 'familiarize with',
+    phrase: 'familiarize with A',
     meaningKo: '~에 익숙해지게 하다',
     category: 'Work',
     level: 'B2',
     example: 'I familiarized myself with the system.',
     exampleKo: '시스템에 익숙해졌어요.',
     usageNuance:
-      "'familiarize with'는 '어떤 대상이나 상황에 익숙해지게 하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 familiarize oneself + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'familiarize with A는 ‘~에 익숙해지게 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I familiarized myself with the system.’라고 말하면 ‘시스템에 익숙해졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0459-file-for',
     sourceId: 459,
-    phrase: 'file for',
+    phrase: 'file for A',
     meaningKo: '~을 신청하다, 제기하다',
     category: 'Work',
     level: 'B2',
     example: 'She filed for a visa extension.',
     exampleKo: '그녀는 비자 연장을 신청했어요.',
     usageNuance:
-      "'file for'는 '무언가를 신청하다, 제기하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 file + for + application처럼 잡으면 이해하기 쉽습니다.",
+      'file for A는 ‘~을 신청하다, 제기하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘She filed for a visa extension.’라고 말하면 ‘그녀는 비자 연장을 신청했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0460-filter-through',
     sourceId: 460,
-    phrase: 'filter through',
+    phrase: 'filter through A',
     meaningKo: '~을 통해 걸러지다',
     category: 'Work',
     level: 'B2',
     example: 'The news filtered through the team slowly.',
     exampleKo: '그 소식은 팀에 천천히 퍼졌어요.',
     usageNuance:
-      "'filter through'는 '무언가를 통해 걸러지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 filter + through + group처럼 잡으면 이해하기 쉽습니다.",
+      'filter through A는 ‘~을 통해 걸러지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘The news filtered through the team slowly.’라고 말하면 ‘그 소식은 팀에 천천히 퍼졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0461-gear-toward',
     sourceId: 461,
-    phrase: 'gear toward',
+    phrase: 'gear toward A',
     meaningKo: '~을 대상으로 맞추다',
     category: 'Work',
     level: 'B2',
     example: 'The course is geared toward beginners.',
     exampleKo: '그 과정은 초보자를 대상으로 맞춰져 있어요.',
     usageNuance:
-      "'gear toward'는 '무언가를 대상으로 맞추다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 gear + toward + group처럼 잡으면 이해하기 쉽습니다.",
+      'gear toward A는 ‘~을 대상으로 맞추다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘The course is geared toward beginners.’라고 말하면 ‘그 과정은 초보자를 대상으로 맞춰져 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0462-grind-through',
     sourceId: 462,
-    phrase: 'grind through',
+    phrase: 'grind through A',
     meaningKo: '~을 힘들게 해내다',
     category: 'Work',
     level: 'B2',
     example: 'I ground through the paperwork.',
     exampleKo: '서류 작업을 힘들게 해냈어요.',
     usageNuance:
-      "'grind through'는 '무언가를 힘들게 해내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 grind + through + task처럼 잡으면 이해하기 쉽습니다.",
+      'grind through A는 ‘~을 힘들게 해내다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I ground through the paperwork.’라고 말하면 ‘서류 작업을 힘들게 해냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0463-guard-against',
     sourceId: 463,
-    phrase: 'guard against',
+    phrase: 'guard against A',
     meaningKo: '~을 조심하다, 방지하다',
     category: 'Work',
     level: 'B2',
     example: 'We need to guard against errors.',
     exampleKo: '오류를 방지해야 해요.',
     usageNuance:
-      "'guard against'는 '무언가를 조심하다, 방지하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 guard + against + risk처럼 잡으면 이해하기 쉽습니다.",
+      'guard against A는 ‘~을 조심하다, 방지하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘We need to guard against errors.’라고 말하면 ‘오류를 방지해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0464-home-in-on',
     sourceId: 464,
-    phrase: 'home in on',
+    phrase: 'home in on A',
     meaningKo: '~에 초점을 맞추다',
     category: 'Work',
     level: 'B2',
     example: 'Let’s home in on the main issue.',
     exampleKo: '핵심 문제에 초점을 맞춥시다.',
     usageNuance:
-      "'home in on'는 '어떤 대상이나 상황에 초점을 맞추다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 home in + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'home in on A는 ‘~에 초점을 맞추다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘Let’s home in on the main issue.’라고 말하면 ‘핵심 문제에 초점을 맞춥시다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0465-zero-in-on',
     sourceId: 465,
-    phrase: 'zero in on',
+    phrase: 'zero in on A',
     meaningKo: '~에 초점을 맞추다',
     category: 'Work',
     level: 'B2',
     example: 'We need to zero in on user needs.',
     exampleKo: '사용자 니즈에 초점을 맞춰야 해요.',
     usageNuance:
-      "'zero in on'는 '어떤 대상이나 상황에 초점을 맞추다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hone in + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'zero in on A는 ‘~에 초점을 맞추다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We need to zero in on user needs.’라고 말하면 ‘사용자 니즈에 초점을 맞춰야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0466-import-from',
     sourceId: 466,
-    phrase: 'import from',
+    phrase: 'import from A',
     meaningKo: '~에서 가져오다',
     category: 'Work',
     level: 'B2',
     example: 'We imported the data from a CSV file.',
     exampleKo: 'CSV 파일에서 데이터를 가져왔어요.',
     usageNuance:
-      "'import from'는 '어떤 대상이나 상황에 서 가져오다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 import + data + from + source처럼 잡으면 이해하기 쉽습니다.",
+      'import from A는 ‘~에서 가져오다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘We imported the data from a CSV file.’라고 말하면 ‘CSV 파일에서 데이터를 가져왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0467-impose-on',
     sourceId: 467,
-    phrase: 'impose on',
+    phrase: 'impose on A',
     meaningKo: '~에게 부담을 주다, 강요하다',
     category: 'Work',
     level: 'B2',
     example: 'I don’t want to impose on you.',
     exampleKo: '당신에게 부담을 주고 싶지 않아요.',
     usageNuance:
-      "'impose on'는 '어떤 대상이나 상황에 게 부담을 주다, 강요하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 impose + on + person처럼 잡으면 이해하기 쉽습니다.",
+      'impose on A는 ‘~에게 부담을 주다, 강요하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I don’t want to impose on you.’라고 말하면 ‘당신에게 부담을 주고 싶지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0468-incorporate-into',
     sourceId: 468,
-    phrase: 'incorporate into',
-    meaningKo: '~에 포함시키다',
+    phrase: 'incorporate A into B',
+    meaningKo: 'A를 B에 포함하다',
     category: 'Work',
     level: 'B2',
     example: 'We incorporated feedback into the design.',
     exampleKo: '피드백을 디자인에 반영했어요.',
     usageNuance:
-      "'incorporate into'는 '어떤 대상이나 상황에 포함시키다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 incorporate + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'incorporate A into B는 ‘A를 B에 포함하다’라는 뜻이에요. 의견, 정보, 항목을 계획이나 문서 안에 넣을 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘We incorporated feedback into the design.’라고 말하면 ‘피드백을 디자인에 반영했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0469-inform-someone-of',
     sourceId: 469,
-    phrase: 'inform someone of',
+    phrase: 'inform someone of A',
     meaningKo: '누구에게 ~을 알리다',
     category: 'Work',
     level: 'B2',
     example: 'They informed us of the changes.',
     exampleKo: '그들은 우리에게 변경 사항을 알렸어요.',
     usageNuance:
-      "'inform someone of'는 '누구에게 ~을 알리다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'inform someone of A는 ‘누구에게 ~을 알리다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They informed us of the changes.’라고 말하면 ‘그들은 우리에게 변경 사항을 알렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0470-insist-on',
     sourceId: 470,
-    phrase: 'insist on',
+    phrase: 'insist on A',
     meaningKo: '~을 고집하다',
     category: 'Work',
     level: 'B2',
     example: 'He insisted on paying for dinner.',
     exampleKo: '그는 저녁값을 내겠다고 고집했어요.',
     usageNuance:
-      "'insist on'는 '무언가를 고집하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 insist + on + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'insist on A는 ‘~을 고집하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘He insisted on paying for dinner.’라고 말하면 ‘그는 저녁값을 내겠다고 고집했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0471-integrate-with',
     sourceId: 471,
-    phrase: 'integrate with',
+    phrase: 'integrate with A',
     meaningKo: '~와 통합되다',
     category: 'Work',
     level: 'B2',
     example: 'This app integrates with your calendar.',
     exampleKo: '이 앱은 캘린더와 연동돼요.',
     usageNuance:
-      "'integrate with'는 '누군가와 통합되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 integrate + with + system처럼 잡으면 이해하기 쉽습니다.",
+      'integrate with A는 ‘~와 통합되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘This app integrates with your calendar.’라고 말하면 ‘이 앱은 캘린더와 연동돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0472-interface-with',
     sourceId: 472,
-    phrase: 'interface with',
+    phrase: 'interface with A',
     meaningKo: '~와 접속하다, 소통하다',
     category: 'Work',
     level: 'B2',
     example: 'This tool interfaces with the database.',
     exampleKo: '이 도구는 데이터베이스와 연동돼요.',
     usageNuance:
-      "'interface with'는 '누군가와 접속하다, 소통하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 interface + with + system처럼 잡으면 이해하기 쉽습니다.",
+      'interface with A는 ‘~와 접속하다, 소통하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘This tool interfaces with the database.’라고 말하면 ‘이 도구는 데이터베이스와 연동돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0473-interfere-with',
     sourceId: 473,
-    phrase: 'interfere with',
+    phrase: 'interfere with A',
     meaningKo: '~을 방해하다',
     category: 'Work',
     level: 'B2',
     example: 'Noise interferes with concentration.',
     exampleKo: '소음은 집중을 방해해요.',
     usageNuance:
-      "'interfere with'는 '무언가를 방해하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'interfere with A는 ‘~을 방해하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Noise interferes with concentration.’라고 말하면 ‘소음은 집중을 방해해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0474-intervene-in',
     sourceId: 474,
-    phrase: 'intervene in',
+    phrase: 'intervene in A',
     meaningKo: '~에 개입하다',
     category: 'Work',
     level: 'B2',
     example: 'The manager intervened in the dispute.',
     exampleKo: '매니저가 그 분쟁에 개입했어요.',
     usageNuance:
-      "'intervene in'는 '어떤 대상이나 상황에 개입하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 intervene + in + situation처럼 잡으면 이해하기 쉽습니다.",
+      'intervene in A는 ‘~에 개입하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘The manager intervened in the dispute.’라고 말하면 ‘매니저가 그 분쟁에 개입했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0475-invoice-for',
     sourceId: 475,
-    phrase: 'invoice for',
+    phrase: 'invoice for A',
     meaningKo: '~에 대해 청구서를 보내다',
     category: 'Work',
     level: 'B2',
     example: 'They invoiced us for the service.',
     exampleKo: '그들은 서비스에 대해 청구서를 보냈어요.',
     usageNuance:
-      "'invoice for'는 '어떤 것에 대해 청구서를 보내다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'invoice for A는 ‘~에 대해 청구서를 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘They invoiced us for the service.’라고 말하면 ‘그들은 서비스에 대해 청구서를 보냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0476-jump-at',
     sourceId: 476,
-    phrase: 'jump at',
+    phrase: 'jump at A',
     meaningKo: '~을 덥석 받아들이다',
     category: 'Work',
     level: 'B2',
     example: 'I’d jump at that opportunity.',
     exampleKo: '그 기회라면 바로 잡을 거예요.',
     usageNuance:
-      "'jump at'는 '무언가를 덥석 받아들이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 jump + at + opportunity처럼 잡으면 이해하기 쉽습니다.",
+      'jump at A는 ‘~을 덥석 받아들이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I’d jump at that opportunity.’라고 말하면 ‘그 기회라면 바로 잡을 거예요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0477-lean-into',
     sourceId: 477,
-    phrase: 'lean into',
+    phrase: 'lean into A',
     meaningKo: '~에 적극적으로 임하다',
     category: 'Work',
     level: 'B2',
     example: 'Lean into the challenge.',
     exampleKo: '그 도전에 적극적으로 임하세요.',
     usageNuance:
-      "'lean into'는 '어떤 대상이나 상황에 적극적으로 임하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 lean + into + challenge처럼 잡으면 이해하기 쉽습니다.",
+      'lean into A는 ‘~에 적극적으로 임하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Lean into the challenge.’라고 말하면 ‘그 도전에 적극적으로 임하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0478-map-onto',
     sourceId: 478,
-    phrase: 'map onto',
-    meaningKo: '~에 대응되다',
+    phrase: 'map A onto B',
+    meaningKo: 'A를 B에 대응시키다',
     category: 'Work',
     level: 'B2',
     example: 'These labels map onto user actions.',
     exampleKo: '이 라벨들은 사용자 행동에 대응돼요.',
     usageNuance:
-      "'map onto'는 '어떤 대상이나 상황에 대응되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 map + onto + thing처럼 잡으면 이해하기 쉽습니다.",
+      'map A onto B는 ‘A를 B에 대응시키다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 올리거나 싣는 대상, B 자리에는 트럭·표면·플랫폼 같은 놓이는 곳을 넣으면 돼요. 예문처럼 ‘These labels map onto user actions.’라고 말하면 ‘이 라벨들은 사용자 행동에 대응돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0479-measure-against',
     sourceId: 479,
-    phrase: 'measure against',
+    phrase: 'measure against A',
     meaningKo: '~와 비교해 측정하다',
     category: 'Work',
     level: 'B2',
     example: 'Measure progress against your goals.',
     exampleKo: '목표와 비교해 진전을 측정하세요.',
     usageNuance:
-      "'measure against'는 '누군가와 비교해 측정하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 measure + against + standard처럼 잡으면 이해하기 쉽습니다.",
+      'measure against A는 ‘~와 비교해 측정하다’라는 뜻이에요. 두 대상의 차이점이나 비슷한 점을 말할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘Measure progress against your goals.’라고 말하면 ‘목표와 비교해 진전을 측정하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0480-mediate-between',
     sourceId: 480,
-    phrase: 'mediate between',
+    phrase: 'mediate between A',
     meaningKo: '~사이를 중재하다',
     category: 'Work',
     level: 'B2',
     example: 'She mediated between the two teams.',
     exampleKo: '그녀는 두 팀 사이를 중재했어요.',
     usageNuance:
-      "'mediate between'는 '무언가사이를 중재하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 mediate + between + groups처럼 잡으면 이해하기 쉽습니다.",
+      'mediate between A는 ‘~사이를 중재하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘She mediated between the two teams.’라고 말하면 ‘그녀는 두 팀 사이를 중재했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0481-merge-with',
     sourceId: 481,
-    phrase: 'merge with',
+    phrase: 'merge with A',
     meaningKo: '~와 합병하다, 합쳐지다',
     category: 'Work',
     level: 'B2',
     example: 'The two teams merged with each other.',
     exampleKo: '두 팀이 서로 합쳐졌어요.',
     usageNuance:
-      "'merge with'는 '누군가와 합병하다, 합쳐지다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 merge + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'merge with A는 ‘~와 합병하다, 합쳐지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘The two teams merged with each other.’라고 말하면 ‘두 팀이 서로 합쳐졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0482-migrate-to',
     sourceId: 482,
-    phrase: 'migrate to',
+    phrase: 'migrate to A',
     meaningKo: '~로 이주하다, 이전하다',
     category: 'Work',
     level: 'B2',
     example: 'The data migrated to a new system.',
     exampleKo: '데이터가 새 시스템으로 이전됐어요.',
     usageNuance:
-      "'migrate to'는 '어떤 곳이나 방법으로 이주하다, 이전하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 migrate + to + place/system처럼 잡으면 이해하기 쉽습니다.",
+      'migrate to A는 ‘~로 이주하다, 이전하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The data migrated to a new system.’라고 말하면 ‘데이터가 새 시스템으로 이전됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0483-model-on',
     sourceId: 483,
-    phrase: 'model on',
+    phrase: 'model on A',
     meaningKo: '~을 본떠 만들다',
     category: 'Work',
     level: 'B2',
     example: 'The app is modeled on flashcards.',
     exampleKo: '그 앱은 플래시카드를 본떠 만들었어요.',
     usageNuance:
-      "'model on'는 '무언가를 본떠 만들다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 model + on + thing처럼 잡으면 이해하기 쉽습니다.",
+      'model on A는 ‘~을 본떠 만들다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘The app is modeled on flashcards.’라고 말하면 ‘그 앱은 플래시카드를 본떠 만들었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0484-negotiate-with',
     sourceId: 484,
-    phrase: 'negotiate with',
+    phrase: 'negotiate with A',
     meaningKo: '~와 협상하다',
     category: 'Work',
     level: 'B2',
     example: 'We negotiated with the supplier.',
     exampleKo: '공급업체와 협상했어요.',
     usageNuance:
-      "'negotiate with'는 '누군가와 협상하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'negotiate with A는 ‘~와 협상하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘We negotiated with the supplier.’라고 말하면 ‘공급업체와 협상했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0485-notify-someone-of',
     sourceId: 485,
-    phrase: 'notify someone of',
+    phrase: 'notify someone of A',
     meaningKo: '누구에게 ~을 통지하다',
     category: 'Work',
     level: 'B2',
     example: 'HR notified me of the result.',
     exampleKo: 'HR이 결과를 통지했어요.',
     usageNuance:
-      "'notify someone of'는 '누구에게 ~을 통지하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'notify someone of A는 ‘누구에게 ~을 통지하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘HR notified me of the result.’라고 말하면 ‘HR이 결과를 통지했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0486-object-to',
     sourceId: 486,
-    phrase: 'object to',
+    phrase: 'object to A',
     meaningKo: '~에 반대하다',
     category: 'Work',
     level: 'B2',
     example: 'I object to that decision.',
     exampleKo: '저는 그 결정에 반대해요.',
     usageNuance:
-      "'object to'는 '어떤 대상이나 상황에 반대하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 object + to + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'object to A는 ‘~에 반대하다’라는 뜻이에요. 의견, 결정, 규칙에 반대하거나 맞설 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I object to that decision.’라고 말하면 ‘저는 그 결정에 반대해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0487-opt-into',
     sourceId: 487,
-    phrase: 'opt into',
+    phrase: 'opt into A',
     meaningKo: '~에 참여하기로 선택하다',
     category: 'Work',
     level: 'B2',
     example: 'Users can opt into notifications.',
     exampleKo: '사용자는 알림을 받기로 선택할 수 있어요.',
     usageNuance:
-      "'opt into'는 '어떤 대상이나 상황에 참여하기로 선택하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 opt + into + thing처럼 잡으면 이해하기 쉽습니다.",
+      'opt into A는 ‘~에 참여하기로 선택하다’라는 뜻이에요. 여러 선택지 중 하나를 고를 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Users can opt into notifications.’라고 말하면 ‘사용자는 알림을 받기로 선택할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0488-opt-out-of',
     sourceId: 488,
-    phrase: 'opt out of',
+    phrase: 'opt out of A',
     meaningKo: '~에서 빠지기로 선택하다',
     category: 'Work',
     level: 'B2',
     example: 'You can opt out of marketing emails.',
     exampleKo: '마케팅 이메일 수신을 거부할 수 있어요.',
     usageNuance:
-      "'opt out of'는 '어떤 대상이나 상황에 서 빠지기로 선택하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 opt out + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'opt out of A는 ‘~에서 빠지기로 선택하다’라는 뜻이에요. 여러 선택지 중 하나를 고를 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘You can opt out of marketing emails.’라고 말하면 ‘마케팅 이메일 수신을 거부할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0489-orient-toward',
     sourceId: 489,
-    phrase: 'orient toward',
+    phrase: 'orient toward A',
     meaningKo: '~쪽으로 맞추다',
     category: 'Work',
     level: 'B2',
     example: 'The program is oriented toward beginners.',
     exampleKo: '그 프로그램은 초보자에게 맞춰져 있어요.',
     usageNuance:
-      "'orient toward'는 '무언가쪽으로 맞추다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 orient + toward + group처럼 잡으면 이해하기 쉽습니다.",
+      'orient toward A는 ‘~쪽으로 맞추다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘The program is oriented toward beginners.’라고 말하면 ‘그 프로그램은 초보자에게 맞춰져 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0490-overlap-with',
     sourceId: 490,
-    phrase: 'overlap with',
+    phrase: 'overlap with A',
     meaningKo: '~와 겹치다',
     category: 'Work',
     level: 'B2',
     example: 'My shift overlaps with your class.',
     exampleKo: '내 근무 시간이 네 수업과 겹쳐요.',
     usageNuance:
-      "'overlap with'는 '누군가와 겹치다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 overlap + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'overlap with A는 ‘~와 겹치다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘My shift overlaps with your class.’라고 말하면 ‘내 근무 시간이 네 수업과 겹쳐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0491-pare-down-to',
     sourceId: 491,
-    phrase: 'pare down to',
+    phrase: 'pare down to A',
     meaningKo: '~로 줄이다',
     category: 'Work',
     level: 'B2',
     example: 'Pare the list down to ten items.',
     exampleKo: '목록을 10개 항목으로 줄이세요.',
     usageNuance:
-      "'pare down to'는 '어떤 곳이나 방법으로 줄이다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 pare down + to + amount처럼 잡으면 이해하기 쉽습니다.",
+      'pare down to A는 ‘~로 줄이다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Pare the list down to ten items.’라고 말하면 ‘목록을 10개 항목으로 줄이세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0492-persist-in',
     sourceId: 492,
-    phrase: 'persist in',
+    phrase: 'persist in A',
     meaningKo: '~을 계속 고집하다',
     category: 'Work',
     level: 'B2',
     example: 'He persisted in asking questions.',
     exampleKo: '그는 계속 질문하는 것을 고집했어요.',
     usageNuance:
-      "'persist in'는 '무언가를 계속 고집하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 persist + in + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'persist in A는 ‘~을 계속 고집하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘He persisted in asking questions.’라고 말하면 ‘그는 계속 질문하는 것을 고집했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0493-press-for',
     sourceId: 493,
-    phrase: 'press for',
+    phrase: 'press for A',
     meaningKo: '~을 강하게 요구하다',
     category: 'Work',
     level: 'B2',
     example: 'Workers pressed for better conditions.',
     exampleKo: '근로자들은 더 나은 조건을 강하게 요구했어요.',
     usageNuance:
-      "'press for'는 '무언가를 강하게 요구하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 press + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'press for A는 ‘~을 강하게 요구하다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Workers pressed for better conditions.’라고 말하면 ‘근로자들은 더 나은 조건을 강하게 요구했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0494-profit-from',
     sourceId: 494,
-    phrase: 'profit from',
+    phrase: 'profit from A',
     meaningKo: '~에서 이익을 얻다',
     category: 'Work',
     level: 'B2',
     example: 'The company profited from the new product.',
     exampleKo: '회사는 새 제품에서 이익을 얻었어요.',
     usageNuance:
-      "'profit from'는 '어떤 대상이나 상황에 서 이익을 얻다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 profit + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'profit from A는 ‘~에서 이익을 얻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The company profited from the new product.’라고 말하면 ‘회사는 새 제품에서 이익을 얻었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0495-prohibit-from',
     sourceId: 495,
-    phrase: 'prohibit from',
+    phrase: 'prohibit from A',
     meaningKo: '~을 금지하다',
     category: 'Work',
     level: 'B2',
     example: 'The rule prohibits staff from smoking.',
     exampleKo: '그 규칙은 직원의 흡연을 금지해요.',
     usageNuance:
-      "'prohibit from'는 '무언가를 금지하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 prohibit + person + from + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'prohibit from A는 ‘~을 금지하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The rule prohibits staff from smoking.’라고 말하면 ‘그 규칙은 직원의 흡연을 금지해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0496-protect-against',
     sourceId: 496,
-    phrase: 'protect against',
+    phrase: 'protect against A',
     meaningKo: '~로부터 보호하다',
     category: 'Work',
     level: 'B2',
     example: 'This gear protects against heat.',
     exampleKo: '이 장비는 열로부터 보호해요.',
     usageNuance:
-      "'protect against'는 '어떤 곳이나 방법으로 부터 보호하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'protect against A는 ‘~로부터 보호하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘This gear protects against heat.’라고 말하면 ‘이 장비는 열로부터 보호해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0497-provide-for',
     sourceId: 497,
-    phrase: 'provide for',
+    phrase: 'provide for A',
     meaningKo: '~을 위해 제공하다 / 부양하다',
     category: 'Work',
     level: 'B2',
     example: 'The company provides training for new staff.',
     exampleKo: '회사는 신입 직원에게 교육을 제공해요.',
     usageNuance:
-      "'provide for'는 '무언가를 위해 제공하다 / 부양하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'provide for A는 ‘~을 위해 제공하다 / 부양하다’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘The company provides training for new staff.’라고 말하면 ‘회사는 신입 직원에게 교육을 제공해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6473,20 +6473,20 @@ export const wordBank = [
     example: 'It ranks among the best apps.',
     exampleKo: '그것은 최고의 앱 중 하나로 꼽혀요.',
     usageNuance:
-      "'rank among'는 '무언가중 하나로 꼽히다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rank + among + group처럼 잡으면 이해하기 쉽습니다.",
+      'rank among는 ‘~중 하나로 꼽히다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘It ranks among the best apps.’라고 말하면 ‘그것은 최고의 앱 중 하나로 꼽혀요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0499-refer-back-to',
     sourceId: 499,
-    phrase: 'refer back to',
+    phrase: 'refer back to A',
     meaningKo: '~을 다시 언급하다',
     category: 'Work',
     level: 'B2',
     example: 'Let’s refer back to the original plan.',
     exampleKo: '원래 계획을 다시 참고합시다.',
     usageNuance:
-      "'refer back to'는 '무언가를 다시 언급하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 refer back + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'refer back to A는 ‘~을 다시 언급하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Let’s refer back to the original plan.’라고 말하면 ‘원래 계획을 다시 참고합시다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6499,59 +6499,59 @@ export const wordBank = [
     example: 'The receptionist referred me to HR.',
     exampleKo: '접수 직원이 저를 HR로 안내했어요.',
     usageNuance:
-      "'refer someone to'는 '누구를 ~에게 안내하다 / 소개하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 refer + person + to + person/place처럼 잡으면 이해하기 쉽습니다.",
+      'refer someone to는 ‘누구를 ~에게 안내하다 / 소개하다’라는 뜻이에요. 사람이나 대상을 다른 사람에게 처음 알려줄 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘The receptionist referred me to HR.’라고 말하면 ‘접수 직원이 저를 HR로 안내했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0501-refrain-from',
     sourceId: 501,
-    phrase: 'refrain from',
+    phrase: 'refrain from A',
     meaningKo: '~을 삼가다',
     category: 'Work',
     level: 'B2',
     example: 'Please refrain from using your phone.',
     exampleKo: '휴대폰 사용을 삼가 주세요.',
     usageNuance:
-      "'refrain from'는 '무언가를 삼가다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 refrain + from + gerund처럼 잡으면 이해하기 쉽습니다.",
+      'refrain from A는 ‘~을 삼가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Please refrain from using your phone.’라고 말하면 ‘휴대폰 사용을 삼가 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0502-report-on',
     sourceId: 502,
-    phrase: 'report on',
+    phrase: 'report on A',
     meaningKo: '~에 대해 보고하다',
     category: 'Work',
     level: 'B2',
     example: 'We reported on the issue.',
     exampleKo: '우리는 그 문제에 대해 보고했어요.',
     usageNuance:
-      "'report on'는 '어떤 것에 대해 보고하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'report on A는 ‘~에 대해 보고하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘We reported on the issue.’라고 말하면 ‘우리는 그 문제에 대해 보고했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0503-resign-from',
     sourceId: 503,
-    phrase: 'resign from',
+    phrase: 'resign from A',
     meaningKo: '~에서 사임하다, 그만두다',
     category: 'Work',
     level: 'B2',
     example: 'He resigned from his position.',
     exampleKo: '그는 자신의 직책에서 사임했어요.',
     usageNuance:
-      "'resign from'는 '어떤 대상이나 상황에 서 사임하다, 그만두다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 resign + from + position처럼 잡으면 이해하기 쉽습니다.",
+      'resign from A는 ‘~에서 사임하다, 그만두다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘He resigned from his position.’라고 말하면 ‘그는 자신의 직책에서 사임했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0504-result-from',
     sourceId: 504,
-    phrase: 'result from',
+    phrase: 'result from A',
     meaningKo: '~에서 비롯되다',
     category: 'Work',
     level: 'B2',
     example: 'The issue resulted from poor communication.',
     exampleKo: '그 문제는 소통 부족에서 비롯됐어요.',
     usageNuance:
-      "'result from'는 '어떤 대상이나 상황에 서 비롯되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'result from A는 ‘~에서 비롯되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The issue resulted from poor communication.’라고 말하면 ‘그 문제는 소통 부족에서 비롯됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6564,176 +6564,176 @@ export const wordBank = [
     example: 'The company rewarded the team with a bonus.',
     exampleKo: '회사가 팀에게 보너스로 보상했어요.',
     usageNuance:
-      "'reward someone with'는 '누구에게 ~으로 보상하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reward + person + with + thing처럼 잡으면 이해하기 쉽습니다.",
+      'reward someone with는 ‘누구에게 ~으로 보상하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘The company rewarded the team with a bonus.’라고 말하면 ‘회사가 팀에게 보너스로 보상했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0506-shift-from',
     sourceId: 506,
-    phrase: 'shift from',
+    phrase: 'shift from A',
     meaningKo: '~에서 전환하다',
     category: 'Work',
     level: 'B2',
     example: 'The focus shifted from speed to quality.',
     exampleKo: '초점이 속도에서 품질로 바뀌었어요.',
     usageNuance:
-      "'shift from'는 '어떤 대상이나 상황에 서 전환하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shift + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'shift from A는 ‘~에서 전환하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The focus shifted from speed to quality.’라고 말하면 ‘초점이 속도에서 품질로 바뀌었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0507-shift-to',
     sourceId: 507,
-    phrase: 'shift to',
+    phrase: 'shift to A',
     meaningKo: '~로 전환하다',
     category: 'Work',
     level: 'B2',
     example: 'We shifted to a simpler design.',
     exampleKo: '더 간단한 디자인으로 전환했어요.',
     usageNuance:
-      "'shift to'는 '어떤 곳이나 방법으로 전환하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 shift + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'shift to A는 ‘~로 전환하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘We shifted to a simpler design.’라고 말하면 ‘더 간단한 디자인으로 전환했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0508-speculate-about',
     sourceId: 508,
-    phrase: 'speculate about',
+    phrase: 'speculate about A',
     meaningKo: '~에 대해 추측하다',
     category: 'Work',
     level: 'B2',
     example: 'People speculated about the reason.',
     exampleKo: '사람들은 그 이유에 대해 추측했어요.',
     usageNuance:
-      "'speculate about'는 '어떤 것에 대해 추측하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 speculate + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'speculate about A는 ‘~에 대해 추측하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘People speculated about the reason.’라고 말하면 ‘사람들은 그 이유에 대해 추측했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0509-sponsor-someone-for',
     sourceId: 509,
-    phrase: 'sponsor someone for',
+    phrase: 'sponsor someone for A',
     meaningKo: '누구를 ~에 대해 후원하다 / 스폰서하다',
     category: 'Work',
     level: 'B2',
     example: 'The company sponsored him for the visa.',
     exampleKo: '회사가 그의 비자 신청을 스폰서했어요.',
     usageNuance:
-      "'sponsor someone for'는 '누구를 ~에 대해 후원하다 / 스폰서하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sponsor + person + for + purpose처럼 잡으면 이해하기 쉽습니다.",
+      'sponsor someone for A는 ‘누구를 ~에 대해 후원하다 / 스폰서하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘The company sponsored him for the visa.’라고 말하면 ‘회사가 그의 비자 신청을 스폰서했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0510-stem-from',
     sourceId: 510,
-    phrase: 'stem from',
+    phrase: 'stem from A',
     meaningKo: '~에서 비롯되다',
     category: 'Work',
     level: 'B2',
     example: 'The issue stems from poor planning.',
     exampleKo: '그 문제는 부족한 계획에서 비롯돼요.',
     usageNuance:
-      "'stem from'는 '어떤 대상이나 상황에 서 비롯되다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 stem + from + cause처럼 잡으면 이해하기 쉽습니다.",
+      'stem from A는 ‘~에서 비롯되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The issue stems from poor planning.’라고 말하면 ‘그 문제는 부족한 계획에서 비롯돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0511-strive-for',
     sourceId: 511,
-    phrase: 'strive for',
+    phrase: 'strive for A',
     meaningKo: '~을 위해 노력하다',
     category: 'Work',
     level: 'B2',
     example: 'We strive for better service.',
     exampleKo: '우리는 더 나은 서비스를 위해 노력해요.',
     usageNuance:
-      "'strive for'는 '무언가를 위해 노력하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 strive + for + goal처럼 잡으면 이해하기 쉽습니다.",
+      'strive for A는 ‘~을 위해 노력하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘We strive for better service.’라고 말하면 ‘우리는 더 나은 서비스를 위해 노력해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0512-substitute-for',
     sourceId: 512,
-    phrase: 'substitute for',
+    phrase: 'substitute for A',
     meaningKo: '~을 대신하다',
     category: 'Work',
     level: 'B2',
     example: 'This word can substitute for that one.',
     exampleKo: '이 단어는 저 단어를 대신할 수 있어요.',
     usageNuance:
-      "'substitute for'는 '무언가를 대신하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 substitute + for + thing처럼 잡으면 이해하기 쉽습니다.",
+      'substitute for A는 ‘~을 대신하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘This word can substitute for that one.’라고 말하면 ‘이 단어는 저 단어를 대신할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0513-supply-with',
     sourceId: 513,
-    phrase: 'supply with',
+    phrase: 'supply with A',
     meaningKo: '~에게 ~을 공급하다',
     category: 'Work',
     level: 'B2',
     example: 'They supplied us with equipment.',
     exampleKo: '그들은 우리에게 장비를 제공했어요.',
     usageNuance:
-      "'supply with'는 '어떤 대상이나 상황에 게 ~을 공급하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'supply with A는 ‘~에게 ~을 공급하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘They supplied us with equipment.’라고 말하면 ‘그들은 우리에게 장비를 제공했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0514-suspect-someone-of',
     sourceId: 514,
-    phrase: 'suspect someone of',
+    phrase: 'suspect someone of A',
     meaningKo: '누구를 ~로 의심하다',
     category: 'Work',
     level: 'B2',
     example: 'They suspected him of lying.',
     exampleKo: '그들은 그가 거짓말한다고 의심했어요.',
     usageNuance:
-      "'suspect someone of'는 '누구를 ~로 의심하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'suspect someone of A는 ‘누구를 ~로 의심하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘They suspected him of lying.’라고 말하면 ‘그들은 그가 거짓말한다고 의심했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0515-tap-into',
     sourceId: 515,
-    phrase: 'tap into',
+    phrase: 'tap into A',
     meaningKo: '~을 활용하다',
     category: 'Work',
     level: 'B2',
     example: 'We can tap into local knowledge.',
     exampleKo: '현지 지식을 활용할 수 있어요.',
     usageNuance:
-      "'tap into'는 '무언가를 활용하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 tap + into + resource처럼 잡으면 이해하기 쉽습니다.",
+      'tap into A는 ‘~을 활용하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘We can tap into local knowledge.’라고 말하면 ‘현지 지식을 활용할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0516-treat-as',
     sourceId: 516,
-    phrase: 'treat as',
+    phrase: 'treat as A',
     meaningKo: '~로 대하다',
     category: 'Work',
     level: 'B2',
     example: 'Treat this as a practice test.',
     exampleKo: '이걸 연습 시험으로 생각하세요.',
     usageNuance:
-      "'treat as'는 '어떤 곳이나 방법으로 대하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 treat + thing + as + thing처럼 잡으면 이해하기 쉽습니다.",
+      'treat as A는 ‘~로 대하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘Treat this as a practice test.’라고 말하면 ‘이걸 연습 시험으로 생각하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0517-vouch-for',
     sourceId: 517,
-    phrase: 'vouch for',
+    phrase: 'vouch for A',
     meaningKo: '~을 보증하다',
     category: 'Work',
     level: 'B2',
     example: 'I can vouch for his skills.',
     exampleKo: '그의 실력을 보증할 수 있어요.',
     usageNuance:
-      "'vouch for'는 '무언가를 보증하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 vouch + for + person/thing처럼 잡으면 이해하기 쉽습니다.",
+      'vouch for A는 ‘~을 보증하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I can vouch for his skills.’라고 말하면 ‘그의 실력을 보증할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0518-wade-through',
     sourceId: 518,
-    phrase: 'wade through',
+    phrase: 'wade through A',
     meaningKo: '~을 힘들게 읽다/처리하다',
     category: 'Work',
     level: 'B2',
     example: 'I had to wade through a long document.',
     exampleKo: '긴 문서를 힘들게 읽어야 했어요.',
     usageNuance:
-      "'wade through'는 '무언가를 힘들게 읽다/처리하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 wade + through + thing처럼 잡으면 이해하기 쉽습니다.",
+      'wade through A는 ‘~을 힘들게 읽다/처리하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I had to wade through a long document.’라고 말하면 ‘긴 문서를 힘들게 읽어야 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6746,20 +6746,20 @@ export const wordBank = [
     example: 'He warned me against rushing the task.',
     exampleKo: '그는 일을 서두르지 말라고 경고했어요.',
     usageNuance:
-      "'warn someone against'는 '누구에게 ~하지 말라고 경고하다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'warn someone against는 ‘누구에게 ~하지 말라고 경고하다’라는 뜻이에요. 위험이나 문제를 미리 알려줄 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘He warned me against rushing the task.’라고 말하면 ‘그는 일을 서두르지 말라고 경고했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0520-zoom-out-from',
     sourceId: 520,
-    phrase: 'zoom out from',
+    phrase: 'zoom out from A',
     meaningKo: '~에서 시야를 넓히다',
     category: 'Work',
     level: 'B2',
     example: 'Zoom out from the details and see the whole plan.',
     exampleKo: '세부사항에서 벗어나 전체 계획을 보세요.',
     usageNuance:
-      "'zoom out from'는 '어떤 대상이나 상황에 서 시야를 넓히다'라는 뜻으로, 직장이나 알바에서 요청, 확인, 보고, 일정 조율을 할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 zoom out + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'zoom out from A는 ‘~에서 시야를 넓히다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Zoom out from the details and see the whole plan.’라고 말하면 ‘세부사항에서 벗어나 전체 계획을 보세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6772,7 +6772,7 @@ export const wordBank = [
     example: 'Can I ask a question?',
     exampleKo: '질문해도 될까요?',
     usageNuance:
-      "'Can I ask a question?'는 '질문해도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I ask a question?는 ‘질문해도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I ask a question?’라고 말하면 ‘질문해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6785,7 +6785,7 @@ export const wordBank = [
     example: 'Can I close the door?',
     exampleKo: '문을 닫아도 될까요?',
     usageNuance:
-      "'Can I close the door?'는 '문을 닫아도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I close the door?는 ‘문을 닫아도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I close the door?’라고 말하면 ‘문을 닫아도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6798,7 +6798,7 @@ export const wordBank = [
     example: 'Can I get a receipt?',
     exampleKo: '영수증 받을 수 있을까요?',
     usageNuance:
-      "'Can I get a receipt?'는 '영수증 받을 수 있을까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I get a receipt?는 ‘영수증 받을 수 있을까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I get a receipt?’라고 말하면 ‘영수증 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6811,7 +6811,7 @@ export const wordBank = [
     example: 'Can I have a menu?',
     exampleKo: '메뉴를 받을 수 있을까요?',
     usageNuance:
-      "'Can I have a menu?'는 '메뉴를 받을 수 있을까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I have a menu?는 ‘메뉴를 받을 수 있을까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I have a menu?’라고 말하면 ‘메뉴를 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6824,7 +6824,7 @@ export const wordBank = [
     example: 'Can I have some water?',
     exampleKo: '물 좀 받을 수 있을까요?',
     usageNuance:
-      "'Can I have some water?'는 '물 좀 받을 수 있을까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I have some water?는 ‘물 좀 받을 수 있을까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I have some water?’라고 말하면 ‘물 좀 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6837,7 +6837,7 @@ export const wordBank = [
     example: 'Can I open the window?',
     exampleKo: '창문을 열어도 될까요?',
     usageNuance:
-      "'Can I open the window?'는 '창문을 열어도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I open the window?는 ‘창문을 열어도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I open the window?’라고 말하면 ‘창문을 열어도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6850,7 +6850,7 @@ export const wordBank = [
     example: 'Can I return this?',
     exampleKo: '이거 반품할 수 있나요?',
     usageNuance:
-      "'Can I return this?'는 '이거 반품할 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I return this?는 ‘이거 반품할 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I return this?’라고 말하면 ‘이거 반품할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6863,7 +6863,7 @@ export const wordBank = [
     example: 'Can I try this on?',
     exampleKo: '이거 입어봐도 될까요?',
     usageNuance:
-      "'Can I try this on?'는 '이거 입어봐도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I try this on?는 ‘이거 입어봐도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I try this on?’라고 말하면 ‘이거 입어봐도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6876,7 +6876,7 @@ export const wordBank = [
     example: 'Do you have a large size?',
     exampleKo: '큰 사이즈 있나요?',
     usageNuance:
-      "'Do you have a large size?'는 '큰 사이즈 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you have a large size?는 ‘큰 사이즈 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Do you have a large size?’라고 말하면 ‘큰 사이즈 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6889,7 +6889,7 @@ export const wordBank = [
     example: 'Do you have a small size?',
     exampleKo: '작은 사이즈 있나요?',
     usageNuance:
-      "'Do you have a small size?'는 '작은 사이즈 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you have a small size?는 ‘작은 사이즈 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Do you have a small size?’라고 말하면 ‘작은 사이즈 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6902,7 +6902,7 @@ export const wordBank = [
     example: 'How do I get there?',
     exampleKo: '거기 어떻게 가나요?',
     usageNuance:
-      "'How do I get there?'는 '거기 어떻게 가나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How do I get there?는 ‘거기 어떻게 가나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘How do I get there?’라고 말하면 ‘거기 어떻게 가나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6915,7 +6915,7 @@ export const wordBank = [
     example: 'I need a phone charger.',
     exampleKo: '휴대폰 충전기가 필요해요.',
     usageNuance:
-      "'I need a phone charger.'는 '휴대폰 충전기가 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a phone charger.는 ‘휴대폰 충전기가 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a phone charger.’라고 말하면 ‘휴대폰 충전기가 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6928,7 +6928,7 @@ export const wordBank = [
     example: 'I’ll be there soon.',
     exampleKo: '곧 갈게요.',
     usageNuance:
-      "'I’ll be there soon.'는 '곧 갈게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll be there soon.는 ‘곧 갈게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’ll be there soon.’라고 말하면 ‘곧 갈게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6941,7 +6941,7 @@ export const wordBank = [
     example: 'I’ll take the bus.',
     exampleKo: '버스를 탈게요.',
     usageNuance:
-      "'I’ll take the bus.'는 '버스를 탈게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll take the bus.는 ‘버스를 탈게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’ll take the bus.’라고 말하면 ‘버스를 탈게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6954,7 +6954,7 @@ export const wordBank = [
     example: 'I’m going to the airport.',
     exampleKo: '공항에 가요.',
     usageNuance:
-      "'I’m going to the airport.'는 '공항에 가요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m going to the airport.는 ‘공항에 가요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m going to the airport.’라고 말하면 ‘공항에 가요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6967,7 +6967,7 @@ export const wordBank = [
     example: 'I’m here to travel.',
     exampleKo: '저는 여행하러 왔어요.',
     usageNuance:
-      "'I’m here to travel.'는 '저는 여행하러 왔어요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m here to travel.는 ‘저는 여행하러 왔어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m here to travel.’라고 말하면 ‘저는 여행하러 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6980,7 +6980,7 @@ export const wordBank = [
     example: 'I’m here for work.',
     exampleKo: '저는 일 때문에 왔어요.',
     usageNuance:
-      "'I’m here for work.'는 '저는 일 때문에 왔어요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m here for work.는 ‘저는 일 때문에 왔어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m here for work.’라고 말하면 ‘저는 일 때문에 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -6993,7 +6993,7 @@ export const wordBank = [
     example: 'I’m learning English.',
     exampleKo: '저는 영어를 배우고 있어요.',
     usageNuance:
-      "'I’m learning English.'는 '저는 영어를 배우고 있어요.'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m learning English.는 ‘저는 영어를 배우고 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m learning English.’라고 말하면 ‘저는 영어를 배우고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7006,7 +7006,7 @@ export const wordBank = [
     example: 'I’m leaving today.',
     exampleKo: '저는 오늘 떠나요.',
     usageNuance:
-      "'I’m leaving today.'는 '저는 오늘 떠나요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m leaving today.는 ‘저는 오늘 떠나요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m leaving today.’라고 말하면 ‘저는 오늘 떠나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7019,7 +7019,7 @@ export const wordBank = [
     example: 'I’m ready to start.',
     exampleKo: '시작할 준비가 됐어요.',
     usageNuance:
-      "'I’m ready to start.'는 '시작할 준비가 됐어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m ready to start.는 ‘시작할 준비가 됐어요.’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘I’m ready to start.’라고 말하면 ‘시작할 준비가 됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7032,7 +7032,7 @@ export const wordBank = [
     example: 'I’m sorry about that.',
     exampleKo: '그 점은 죄송해요.',
     usageNuance:
-      "'I’m sorry about that.'는 '그 점은 죄송해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m sorry about that.는 ‘그 점은 죄송해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m sorry about that.’라고 말하면 ‘그 점은 죄송해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7045,7 +7045,7 @@ export const wordBank = [
     example: 'I’m twenty years old.',
     exampleKo: '저는 스무 살이에요.',
     usageNuance:
-      "'I’m twenty years old.'는 '저는 스무 살이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m twenty years old.는 ‘저는 스무 살이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m twenty years old.’라고 말하면 ‘저는 스무 살이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7058,7 +7058,7 @@ export const wordBank = [
     example: 'I’m working today.',
     exampleKo: '저는 오늘 일해요.',
     usageNuance:
-      "'I’m working today.'는 '저는 오늘 일해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m working today.는 ‘저는 오늘 일해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m working today.’라고 말하면 ‘저는 오늘 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7071,7 +7071,7 @@ export const wordBank = [
     example: 'Where is the bathroom?',
     exampleKo: '화장실이 어디예요?',
     usageNuance:
-      "'Where is the bathroom?'는 '화장실이 어디예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where is the bathroom?는 ‘화장실이 어디예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where is the bathroom?’라고 말하면 ‘화장실이 어디예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7084,7 +7084,7 @@ export const wordBank = [
     example: 'Where is the bus stop?',
     exampleKo: '버스 정류장이 어디예요?',
     usageNuance:
-      "'Where is the bus stop?'는 '버스 정류장이 어디예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where is the bus stop?는 ‘버스 정류장이 어디예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where is the bus stop?’라고 말하면 ‘버스 정류장이 어디예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7097,7 +7097,7 @@ export const wordBank = [
     example: 'Where is the checkout?',
     exampleKo: '계산대가 어디예요?',
     usageNuance:
-      "'Where is the checkout?'는 '계산대가 어디예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where is the checkout?는 ‘계산대가 어디예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where is the checkout?’라고 말하면 ‘계산대가 어디예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7110,7 +7110,7 @@ export const wordBank = [
     example: 'Where is the station?',
     exampleKo: '역이 어디예요?',
     usageNuance:
-      "'Where is the station?'는 '역이 어디예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where is the station?는 ‘역이 어디예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where is the station?’라고 말하면 ‘역이 어디예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7123,7 +7123,7 @@ export const wordBank = [
     example: 'Where should I go?',
     exampleKo: '어디로 가면 되나요?',
     usageNuance:
-      "'Where should I go?'는 '어디로 가면 되나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where should I go?는 ‘어디로 가면 되나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where should I go?’라고 말하면 ‘어디로 가면 되나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7136,7 +7136,7 @@ export const wordBank = [
     example: 'Can we meet tomorrow?',
     exampleKo: '내일 만날 수 있을까요?',
     usageNuance:
-      "'Can we meet tomorrow?'는 '내일 만날 수 있을까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Can we meet tomorrow?는 ‘내일 만날 수 있을까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can we meet tomorrow?’라고 말하면 ‘내일 만날 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7149,7 +7149,7 @@ export const wordBank = [
     example: 'Can you repeat that?',
     exampleKo: '다시 말해줄 수 있나요?',
     usageNuance:
-      "'Can you repeat that?'는 '다시 말해줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you repeat that?는 ‘다시 말해줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you repeat that?’라고 말하면 ‘다시 말해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7162,7 +7162,7 @@ export const wordBank = [
     example: 'Can you speak slowly?',
     exampleKo: '천천히 말해줄 수 있나요?',
     usageNuance:
-      "'Can you speak slowly?'는 '천천히 말해줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you speak slowly?는 ‘천천히 말해줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you speak slowly?’라고 말하면 ‘천천히 말해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7175,7 +7175,7 @@ export const wordBank = [
     example: 'Can you write it down?',
     exampleKo: '그걸 적어줄 수 있나요?',
     usageNuance:
-      "'Can you write it down?'는 '그걸 적어줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you write it down?는 ‘그걸 적어줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you write it down?’라고 말하면 ‘그걸 적어줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7188,7 +7188,7 @@ export const wordBank = [
     example: 'I don’t have a booking.',
     exampleKo: '예약이 없어요.',
     usageNuance:
-      "'I don’t have a booking.'는 '예약이 없어요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t have a booking.는 ‘예약이 없어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t have a booking.’라고 말하면 ‘예약이 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7201,7 +7201,7 @@ export const wordBank = [
     example: 'I don’t have a car.',
     exampleKo: '저는 차가 없어요.',
     usageNuance:
-      "'I don’t have a car.'는 '저는 차가 없어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t have a car.는 ‘저는 차가 없어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t have a car.’라고 말하면 ‘저는 차가 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7214,7 +7214,7 @@ export const wordBank = [
     example: 'I don’t have time.',
     exampleKo: '시간이 없어요.',
     usageNuance:
-      "'I don’t have time.'는 '시간이 없어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t have time.는 ‘시간이 없어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t have time.’라고 말하면 ‘시간이 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7227,7 +7227,7 @@ export const wordBank = [
     example: 'I don’t need a bag.',
     exampleKo: '봉투는 필요 없어요.',
     usageNuance:
-      "'I don’t need a bag.'는 '봉투는 필요 없어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t need a bag.는 ‘봉투는 필요 없어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t need a bag.’라고 말하면 ‘봉투는 필요 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7240,7 +7240,7 @@ export const wordBank = [
     example: 'I don’t understand.',
     exampleKo: '이해하지 못했어요.',
     usageNuance:
-      "'I don’t understand.'는 '이해하지 못했어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t understand.는 ‘이해하지 못했어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t understand.’라고 말하면 ‘이해하지 못했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7253,7 +7253,7 @@ export const wordBank = [
     example: 'I don’t work today.',
     exampleKo: '오늘 일 안 해요.',
     usageNuance:
-      "'I don’t work today.'는 '오늘 일 안 해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t work today.는 ‘오늘 일 안 해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t work today.’라고 말하면 ‘오늘 일 안 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7266,7 +7266,7 @@ export const wordBank = [
     example: 'I have a headache.',
     exampleKo: '머리가 아파요.',
     usageNuance:
-      "'I have a headache.'는 '머리가 아파요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a headache.는 ‘머리가 아파요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have a headache.’라고 말하면 ‘머리가 아파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7279,7 +7279,7 @@ export const wordBank = [
     example: 'I have a stomachache.',
     exampleKo: '배가 아파요.',
     usageNuance:
-      "'I have a stomachache.'는 '배가 아파요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a stomachache.는 ‘배가 아파요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have a stomachache.’라고 말하면 ‘배가 아파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7292,7 +7292,7 @@ export const wordBank = [
     example: 'I listen to music.',
     exampleKo: '저는 음악을 들어요.',
     usageNuance:
-      "'I listen to music.'는 '저는 음악을 들어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I listen to music.는 ‘저는 음악을 들어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I listen to music.’라고 말하면 ‘저는 음악을 들어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7305,7 +7305,7 @@ export const wordBank = [
     example: 'I speak a little English.',
     exampleKo: '저는 영어를 조금 해요.',
     usageNuance:
-      "'I speak a little English.'는 '저는 영어를 조금 해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I speak a little English.는 ‘저는 영어를 조금 해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I speak a little English.’라고 말하면 ‘저는 영어를 조금 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7318,7 +7318,7 @@ export const wordBank = [
     example: 'Is breakfast included?',
     exampleKo: '아침 식사가 포함되어 있나요?',
     usageNuance:
-      "'Is breakfast included?'는 '아침 식사가 포함되어 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is breakfast included?는 ‘아침 식사가 포함되어 있나요?’라는 뜻이에요. 의견, 정보, 항목을 계획이나 문서 안에 넣을 때 써요. 예문처럼 ‘Is breakfast included?’라고 말하면 ‘아침 식사가 포함되어 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7331,7 +7331,7 @@ export const wordBank = [
     example: 'It’s far from here.',
     exampleKo: '여기서 멀어요.',
     usageNuance:
-      "'It’s far from here.'는 '여기서 멀어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s far from here.는 ‘여기서 멀어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s far from here.’라고 말하면 ‘여기서 멀어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7344,7 +7344,7 @@ export const wordBank = [
     example: 'It’s half past two.',
     exampleKo: '두 시 반이에요.',
     usageNuance:
-      "'It’s half past two.'는 '두 시 반이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s half past two.는 ‘두 시 반이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s half past two.’라고 말하면 ‘두 시 반이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7357,7 +7357,7 @@ export const wordBank = [
     example: 'It’s on the right.',
     exampleKo: '오른쪽에 있어요.',
     usageNuance:
-      "'It’s on the right.'는 '오른쪽에 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s on the right.는 ‘오른쪽에 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s on the right.’라고 말하면 ‘오른쪽에 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7370,7 +7370,7 @@ export const wordBank = [
     example: 'It’s too expensive.',
     exampleKo: '너무 비싸요.',
     usageNuance:
-      "'It’s too expensive.'는 '너무 비싸요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s too expensive.는 ‘너무 비싸요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s too expensive.’라고 말하면 ‘너무 비싸요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7383,7 +7383,7 @@ export const wordBank = [
     example: 'This is delicious.',
     exampleKo: '이거 맛있어요.',
     usageNuance:
-      "'This is delicious.'는 '이거 맛있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is delicious.는 ‘이거 맛있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is delicious.’라고 말하면 ‘이거 맛있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7396,7 +7396,7 @@ export const wordBank = [
     example: 'This is my friend.',
     exampleKo: '이 사람은 제 친구예요.',
     usageNuance:
-      "'This is my friend.'는 '이 사람은 제 친구예요.'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is my friend.는 ‘이 사람은 제 친구예요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is my friend.’라고 말하면 ‘이 사람은 제 친구예요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7409,7 +7409,7 @@ export const wordBank = [
     example: 'This is my passport.',
     exampleKo: '이건 제 여권이에요.',
     usageNuance:
-      "'This is my passport.'는 '이건 제 여권이에요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is my passport.는 ‘이건 제 여권이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is my passport.’라고 말하면 ‘이건 제 여권이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7422,7 +7422,7 @@ export const wordBank = [
     example: 'This is my ticket.',
     exampleKo: '이건 제 티켓이에요.',
     usageNuance:
-      "'This is my ticket.'는 '이건 제 티켓이에요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is my ticket.는 ‘이건 제 티켓이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is my ticket.’라고 말하면 ‘이건 제 티켓이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7435,7 +7435,7 @@ export const wordBank = [
     example: 'This is not my size.',
     exampleKo: '이건 제 사이즈가 아니에요.',
     usageNuance:
-      "'This is not my size.'는 '이건 제 사이즈가 아니에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is not my size.는 ‘이건 제 사이즈가 아니에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is not my size.’라고 말하면 ‘이건 제 사이즈가 아니에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7448,7 +7448,7 @@ export const wordBank = [
     example: 'Can I call you?',
     exampleKo: '전화해도 될까요?',
     usageNuance:
-      "'Can I call you?'는 '전화해도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I call you?는 ‘전화해도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I call you?’라고 말하면 ‘전화해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7461,7 +7461,7 @@ export const wordBank = [
     example: 'Can I have this?',
     exampleKo: '이걸 받을 수 있을까요?',
     usageNuance:
-      "'Can I have this?'는 '이걸 받을 수 있을까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I have this?는 ‘이걸 받을 수 있을까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I have this?’라고 말하면 ‘이걸 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7474,7 +7474,7 @@ export const wordBank = [
     example: 'Can I sit here?',
     exampleKo: '여기 앉아도 될까요?',
     usageNuance:
-      "'Can I sit here?'는 '여기 앉아도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I sit here?는 ‘여기 앉아도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I sit here?’라고 말하면 ‘여기 앉아도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7487,7 +7487,7 @@ export const wordBank = [
     example: 'Can I use this?',
     exampleKo: '이거 사용해도 될까요?',
     usageNuance:
-      "'Can I use this?'는 '이거 사용해도 될까요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I use this?는 ‘이거 사용해도 될까요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can I use this?’라고 말하면 ‘이거 사용해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7500,7 +7500,7 @@ export const wordBank = [
     example: 'Do you have this?',
     exampleKo: '이거 있나요?',
     usageNuance:
-      "'Do you have this?'는 '이거 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you have this?는 ‘이거 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Do you have this?’라고 말하면 ‘이거 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7513,7 +7513,7 @@ export const wordBank = [
     example: 'How are you?',
     exampleKo: '어떻게 지내세요?',
     usageNuance:
-      "'How are you?'는 '어떻게 지내세요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How are you?는 ‘어떻게 지내세요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘How are you?’라고 말하면 ‘어떻게 지내세요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7526,7 +7526,7 @@ export const wordBank = [
     example: 'How much is this?',
     exampleKo: '이거 얼마예요?',
     usageNuance:
-      "'How much is this?'는 '이거 얼마예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How much is this?는 ‘이거 얼마예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘How much is this?’라고 말하면 ‘이거 얼마예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7539,7 +7539,7 @@ export const wordBank = [
     example: 'I need a bag.',
     exampleKo: '봉투가 필요해요.',
     usageNuance:
-      "'I need a bag.'는 '봉투가 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a bag.는 ‘봉투가 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a bag.’라고 말하면 ‘봉투가 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7552,7 +7552,7 @@ export const wordBank = [
     example: 'I need a break.',
     exampleKo: '쉬는 시간이 필요해요.',
     usageNuance:
-      "'I need a break.'는 '쉬는 시간이 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a break.는 ‘쉬는 시간이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a break.’라고 말하면 ‘쉬는 시간이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7565,7 +7565,7 @@ export const wordBank = [
     example: 'I need a doctor.',
     exampleKo: '의사가 필요해요.',
     usageNuance:
-      "'I need a doctor.'는 '의사가 필요해요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a doctor.는 ‘의사가 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a doctor.’라고 말하면 ‘의사가 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7578,7 +7578,7 @@ export const wordBank = [
     example: 'I need a room.',
     exampleKo: '방이 필요해요.',
     usageNuance:
-      "'I need a room.'는 '방이 필요해요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a room.는 ‘방이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a room.’라고 말하면 ‘방이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7591,7 +7591,7 @@ export const wordBank = [
     example: 'I need a taxi.',
     exampleKo: '택시가 필요해요.',
     usageNuance:
-      "'I need a taxi.'는 '택시가 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a taxi.는 ‘택시가 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a taxi.’라고 말하면 ‘택시가 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7604,7 +7604,7 @@ export const wordBank = [
     example: 'I need help.',
     exampleKo: '도움이 필요해요.',
     usageNuance:
-      "'I need help.'는 '도움이 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need help.는 ‘도움이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need help.’라고 말하면 ‘도움이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7617,7 +7617,7 @@ export const wordBank = [
     example: 'I need medicine.',
     exampleKo: '약이 필요해요.',
     usageNuance:
-      "'I need medicine.'는 '약이 필요해요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need medicine.는 ‘약이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need medicine.’라고 말하면 ‘약이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7630,7 +7630,7 @@ export const wordBank = [
     example: 'I need more time.',
     exampleKo: '시간이 더 필요해요.',
     usageNuance:
-      "'I need more time.'는 '시간이 더 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need more time.는 ‘시간이 더 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need more time.’라고 말하면 ‘시간이 더 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7643,7 +7643,7 @@ export const wordBank = [
     example: 'I need a room for one night.',
     exampleKo: '하룻밤 묵을 방이 필요해요.',
     usageNuance:
-      "'I need a room for one night.'는 '하룻밤 묵을 방이 필요해요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need a room for one night.는 ‘하룻밤 묵을 방이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need a room for one night.’라고 말하면 ‘하룻밤 묵을 방이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7656,7 +7656,7 @@ export const wordBank = [
     example: 'I need water.',
     exampleKo: '물이 필요해요.',
     usageNuance:
-      "'I need water.'는 '물이 필요해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need water.는 ‘물이 필요해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I need water.’라고 말하면 ‘물이 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7669,7 +7669,7 @@ export const wordBank = [
     example: 'I want coffee.',
     exampleKo: '커피를 원해요.',
     usageNuance:
-      "'I want coffee.'는 '커피를 원해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want coffee.는 ‘커피를 원해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I want coffee.’라고 말하면 ‘커피를 원해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7682,7 +7682,7 @@ export const wordBank = [
     example: 'I want tea.',
     exampleKo: '차를 원해요.',
     usageNuance:
-      "'I want tea.'는 '차를 원해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want tea.는 ‘차를 원해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I want tea.’라고 말하면 ‘차를 원해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7695,7 +7695,7 @@ export const wordBank = [
     example: 'I want that.',
     exampleKo: '저거 원해요.',
     usageNuance:
-      "'I want that.'는 '저거 원해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want that.는 ‘저거 원해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I want that.’라고 말하면 ‘저거 원해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7708,7 +7708,7 @@ export const wordBank = [
     example: 'I want this.',
     exampleKo: '이거 원해요.',
     usageNuance:
-      "'I want this.'는 '이거 원해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want this.는 ‘이거 원해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I want this.’라고 말하면 ‘이거 원해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7721,7 +7721,7 @@ export const wordBank = [
     example: 'I want water.',
     exampleKo: '물을 원해요.',
     usageNuance:
-      "'I want water.'는 '물을 원해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want water.는 ‘물을 원해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I want water.’라고 말하면 ‘물을 원해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7734,7 +7734,7 @@ export const wordBank = [
     example: 'I’ll ask someone.',
     exampleKo: '누군가에게 물어볼게요.',
     usageNuance:
-      "'I’ll ask someone.'는 '누군가에게 물어볼게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll ask someone.는 ‘누군가에게 물어볼게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I’ll ask someone.’라고 말하면 ‘누군가에게 물어볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7747,7 +7747,7 @@ export const wordBank = [
     example: 'I’ll pay by card.',
     exampleKo: '카드로 결제할게요.',
     usageNuance:
-      "'I’ll pay by card.'는 '카드로 결제할게요.'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll pay by card.는 ‘카드로 결제할게요.’라는 뜻이에요. 카드, 현금, 계좌이체처럼 결제수단을 말할 때 써요. 예문처럼 ‘I’ll pay by card.’라고 말하면 ‘카드로 결제할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7760,7 +7760,7 @@ export const wordBank = [
     example: 'I’ll take it.',
     exampleKo: '이걸로 할게요.',
     usageNuance:
-      "'I’ll take it.'는 '이걸로 할게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll take it.는 ‘이걸로 할게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’ll take it.’라고 말하면 ‘이걸로 할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7773,7 +7773,7 @@ export const wordBank = [
     example: 'I’ll walk.',
     exampleKo: '걸어갈게요.',
     usageNuance:
-      "'I’ll walk.'는 '걸어갈게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll walk.는 ‘걸어갈게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’ll walk.’라고 말하면 ‘걸어갈게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7786,7 +7786,7 @@ export const wordBank = [
     example: 'I’m a student.',
     exampleKo: '저는 학생이에요.',
     usageNuance:
-      "'I’m a student.'는 '저는 학생이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m a student.는 ‘저는 학생이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m a student.’라고 말하면 ‘저는 학생이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7799,7 +7799,7 @@ export const wordBank = [
     example: 'I’m busy today.',
     exampleKo: '오늘 바빠요.',
     usageNuance:
-      "'I’m busy today.'는 '오늘 바빠요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m busy today.는 ‘오늘 바빠요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m busy today.’라고 말하면 ‘오늘 바빠요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7812,7 +7812,7 @@ export const wordBank = [
     example: 'I’m checking in.',
     exampleKo: '체크인하려고 해요.',
     usageNuance:
-      "'I’m checking in.'는 '체크인하려고 해요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m checking in.는 ‘체크인하려고 해요.’라는 뜻이에요. 숙소나 공항에서 도착 절차를 할 때 써요. 예문처럼 ‘I’m checking in.’라고 말하면 ‘체크인하려고 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7825,7 +7825,7 @@ export const wordBank = [
     example: 'I’m checking out.',
     exampleKo: '체크아웃하려고 해요.',
     usageNuance:
-      "'I’m checking out.'는 '체크아웃하려고 해요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m checking out.는 ‘체크아웃하려고 해요.’라는 뜻이에요. 사람, 농담, 상황을 보고 웃을 때 써요. 예문처럼 ‘I’m checking out.’라고 말하면 ‘체크아웃하려고 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7838,7 +7838,7 @@ export const wordBank = [
     example: 'I’m cold.',
     exampleKo: '추워요.',
     usageNuance:
-      "'I’m cold.'는 '추워요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m cold.는 ‘추워요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m cold.’라고 말하면 ‘추워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7851,7 +7851,7 @@ export const wordBank = [
     example: 'I’m early.',
     exampleKo: '일찍 왔어요.',
     usageNuance:
-      "'I’m early.'는 '일찍 왔어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m early.는 ‘일찍 왔어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m early.’라고 말하면 ‘일찍 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7864,7 +7864,7 @@ export const wordBank = [
     example: 'I’m fine.',
     exampleKo: '저는 괜찮아요.',
     usageNuance:
-      "'I’m fine.'는 '저는 괜찮아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m fine.는 ‘저는 괜찮아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m fine.’라고 말하면 ‘저는 괜찮아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7877,7 +7877,7 @@ export const wordBank = [
     example: 'I’m free today.',
     exampleKo: '오늘 시간이 있어요.',
     usageNuance:
-      "'I’m free today.'는 '오늘 시간이 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m free today.는 ‘오늘 시간이 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m free today.’라고 말하면 ‘오늘 시간이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7890,7 +7890,7 @@ export const wordBank = [
     example: 'I’m from Korea.',
     exampleKo: '저는 한국에서 왔어요.',
     usageNuance:
-      "'I’m from Korea.'는 '저는 한국에서 왔어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m from Korea.는 ‘저는 한국에서 왔어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m from Korea.’라고 말하면 ‘저는 한국에서 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7903,7 +7903,7 @@ export const wordBank = [
     example: 'I’m happy.',
     exampleKo: '기뻐요.',
     usageNuance:
-      "'I’m happy.'는 '기뻐요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m happy.는 ‘기뻐요.’라는 뜻이에요. 결과나 소식에 만족하거나 기쁘다고 말할 때 써요. 예문처럼 ‘I’m happy.’라고 말하면 ‘기뻐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7916,7 +7916,7 @@ export const wordBank = [
     example: 'I’m hot.',
     exampleKo: '더워요.',
     usageNuance:
-      "'I’m hot.'는 '더워요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m hot.는 ‘더워요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m hot.’라고 말하면 ‘더워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7929,7 +7929,7 @@ export const wordBank = [
     example: 'I’m hungry.',
     exampleKo: '배고파요.',
     usageNuance:
-      "'I’m hungry.'는 '배고파요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m hungry.는 ‘배고파요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m hungry.’라고 말하면 ‘배고파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7942,7 +7942,7 @@ export const wordBank = [
     example: 'I’m just looking.',
     exampleKo: '그냥 둘러보고 있어요.',
     usageNuance:
-      "'I’m just looking.'는 '그냥 둘러보고 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m just looking.는 ‘그냥 둘러보고 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m just looking.’라고 말하면 ‘그냥 둘러보고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7955,7 +7955,7 @@ export const wordBank = [
     example: 'I’m Korean.',
     exampleKo: '저는 한국 사람이에요.',
     usageNuance:
-      "'I’m Korean.'는 '저는 한국 사람이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m Korean.는 ‘저는 한국 사람이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m Korean.’라고 말하면 ‘저는 한국 사람이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7968,7 +7968,7 @@ export const wordBank = [
     example: 'I’m late.',
     exampleKo: '늦었어요.',
     usageNuance:
-      "'I’m late.'는 '늦었어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m late.는 ‘늦었어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m late.’라고 말하면 ‘늦었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7981,7 +7981,7 @@ export const wordBank = [
     example: 'I’m lost.',
     exampleKo: '길을 잃었어요.',
     usageNuance:
-      "'I’m lost.'는 '길을 잃었어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m lost.는 ‘길을 잃었어요.’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. 예문처럼 ‘I’m lost.’라고 말하면 ‘길을 잃었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -7994,7 +7994,7 @@ export const wordBank = [
     example: 'I’m new here.',
     exampleKo: '저는 여기가 처음이에요.',
     usageNuance:
-      "'I’m new here.'는 '저는 여기가 처음이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m new here.는 ‘저는 여기가 처음이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m new here.’라고 말하면 ‘저는 여기가 처음이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8007,7 +8007,7 @@ export const wordBank = [
     example: 'I’m not sure.',
     exampleKo: '잘 모르겠어요.',
     usageNuance:
-      "'I’m not sure.'는 '잘 모르겠어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not sure.는 ‘잘 모르겠어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m not sure.’라고 말하면 ‘잘 모르겠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8020,7 +8020,7 @@ export const wordBank = [
     example: 'I’m okay.',
     exampleKo: '괜찮아요.',
     usageNuance:
-      "'I’m okay.'는 '괜찮아요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m okay.는 ‘괜찮아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m okay.’라고 말하면 ‘괜찮아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8033,7 +8033,7 @@ export const wordBank = [
     example: 'I’m on break.',
     exampleKo: '저는 쉬는 시간이에요.',
     usageNuance:
-      "'I’m on break.'는 '저는 쉬는 시간이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m on break.는 ‘저는 쉬는 시간이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m on break.’라고 말하면 ‘저는 쉬는 시간이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8046,7 +8046,7 @@ export const wordBank = [
     example: 'I’m on time.',
     exampleKo: '제시간에 왔어요.',
     usageNuance:
-      "'I’m on time.'는 '제시간에 왔어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m on time.는 ‘제시간에 왔어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m on time.’라고 말하면 ‘제시간에 왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8059,7 +8059,7 @@ export const wordBank = [
     example: 'I’m ready.',
     exampleKo: '준비됐어요.',
     usageNuance:
-      "'I’m ready.'는 '준비됐어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m ready.는 ‘준비됐어요.’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘I’m ready.’라고 말하면 ‘준비됐어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8072,7 +8072,7 @@ export const wordBank = [
     example: 'I’m sad.',
     exampleKo: '슬퍼요.',
     usageNuance:
-      "'I’m sad.'는 '슬퍼요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m sad.는 ‘슬퍼요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m sad.’라고 말하면 ‘슬퍼요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8085,7 +8085,7 @@ export const wordBank = [
     example: 'I’m sick.',
     exampleKo: '아파요.',
     usageNuance:
-      "'I’m sick.'는 '아파요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m sick.는 ‘아파요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m sick.’라고 말하면 ‘아파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8098,7 +8098,7 @@ export const wordBank = [
     example: 'I’m staying here.',
     exampleKo: '저는 여기에 머물고 있어요.',
     usageNuance:
-      "'I’m staying here.'는 '저는 여기에 머물고 있어요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m staying here.는 ‘저는 여기에 머물고 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m staying here.’라고 말하면 ‘저는 여기에 머물고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8111,7 +8111,7 @@ export const wordBank = [
     example: 'I’m thirsty.',
     exampleKo: '목말라요.',
     usageNuance:
-      "'I’m thirsty.'는 '목말라요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m thirsty.는 ‘목말라요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m thirsty.’라고 말하면 ‘목말라요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8124,7 +8124,7 @@ export const wordBank = [
     example: 'I’m tired.',
     exampleKo: '피곤해요.',
     usageNuance:
-      "'I’m tired.'는 '피곤해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m tired.는 ‘피곤해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I’m tired.’라고 말하면 ‘피곤해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8137,7 +8137,7 @@ export const wordBank = [
     example: 'What should I do?',
     exampleKo: '무엇을 하면 되나요?',
     usageNuance:
-      "'What should I do?'는 '무엇을 하면 되나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What should I do?는 ‘무엇을 하면 되나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘What should I do?’라고 말하면 ‘무엇을 하면 되나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8150,7 +8150,7 @@ export const wordBank = [
     example: 'What time is it?',
     exampleKo: '지금 몇 시예요?',
     usageNuance:
-      "'What time is it?'는 '지금 몇 시예요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What time is it?는 ‘지금 몇 시예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘What time is it?’라고 말하면 ‘지금 몇 시예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8163,7 +8163,7 @@ export const wordBank = [
     example: 'Where is my room?',
     exampleKo: '제 방이 어디예요?',
     usageNuance:
-      "'Where is my room?'는 '제 방이 어디예요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where is my room?는 ‘제 방이 어디예요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Where is my room?’라고 말하면 ‘제 방이 어디예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8176,7 +8176,7 @@ export const wordBank = [
     example: 'Are you okay?',
     exampleKo: '괜찮으세요?',
     usageNuance:
-      "'Are you okay?'는 '괜찮으세요?'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Are you okay?는 ‘괜찮으세요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Are you okay?’라고 말하면 ‘괜찮으세요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8189,7 +8189,7 @@ export const wordBank = [
     example: 'Can you call me?',
     exampleKo: '저에게 전화해줄 수 있나요?',
     usageNuance:
-      "'Can you call me?'는 '저에게 전화해줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you call me?는 ‘저에게 전화해줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you call me?’라고 말하면 ‘저에게 전화해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8202,7 +8202,7 @@ export const wordBank = [
     example: 'Can you help me?',
     exampleKo: '저 좀 도와줄 수 있나요?',
     usageNuance:
-      "'Can you help me?'는 '저 좀 도와줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you help me?는 ‘저 좀 도와줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you help me?’라고 말하면 ‘저 좀 도와줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8215,7 +8215,7 @@ export const wordBank = [
     example: 'Can you show me?',
     exampleKo: '보여주실 수 있나요?',
     usageNuance:
-      "'Can you show me?'는 '보여주실 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you show me?는 ‘보여주실 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you show me?’라고 말하면 ‘보여주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8228,7 +8228,7 @@ export const wordBank = [
     example: 'Can you text me?',
     exampleKo: '문자해줄 수 있나요?',
     usageNuance:
-      "'Can you text me?'는 '문자해줄 수 있나요?'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you text me?는 ‘문자해줄 수 있나요?’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Can you text me?’라고 말하면 ‘문자해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8241,7 +8241,7 @@ export const wordBank = [
     example: 'For here, please.',
     exampleKo: '매장에서 먹을게요.',
     usageNuance:
-      "'For here, please.'는 '매장에서 먹을게요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'For here, please.는 ‘매장에서 먹을게요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘For here, please.’라고 말하면 ‘매장에서 먹을게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8254,7 +8254,7 @@ export const wordBank = [
     example: 'Go straight.',
     exampleKo: '쭉 가세요.',
     usageNuance:
-      "'Go straight.'는 '쭉 가세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Go straight.는 ‘쭉 가세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Go straight.’라고 말하면 ‘쭉 가세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8267,7 +8267,7 @@ export const wordBank = [
     example: 'Good afternoon.',
     exampleKo: '좋은 오후예요.',
     usageNuance:
-      "'Good afternoon.'는 '좋은 오후예요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Good afternoon.는 ‘좋은 오후예요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Good afternoon.’라고 말하면 ‘좋은 오후예요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8280,7 +8280,7 @@ export const wordBank = [
     example: 'Good evening.',
     exampleKo: '좋은 저녁이에요.',
     usageNuance:
-      "'Good evening.'는 '좋은 저녁이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Good evening.는 ‘좋은 저녁이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Good evening.’라고 말하면 ‘좋은 저녁이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8293,7 +8293,7 @@ export const wordBank = [
     example: 'Good morning.',
     exampleKo: '좋은 아침이에요.',
     usageNuance:
-      "'Good morning.'는 '좋은 아침이에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Good morning.는 ‘좋은 아침이에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Good morning.’라고 말하면 ‘좋은 아침이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8306,7 +8306,7 @@ export const wordBank = [
     example: 'Good night.',
     exampleKo: '잘 자요.',
     usageNuance:
-      "'Good night.'는 '잘 자요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Good night.는 ‘잘 자요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Good night.’라고 말하면 ‘잘 자요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8319,7 +8319,7 @@ export const wordBank = [
     example: 'Have a nice day.',
     exampleKo: '좋은 하루 보내세요.',
     usageNuance:
-      "'Have a nice day.'는 '좋은 하루 보내세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Have a nice day.는 ‘좋은 하루 보내세요.’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘Have a nice day.’라고 말하면 ‘좋은 하루 보내세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8332,7 +8332,7 @@ export const wordBank = [
     example: 'I can help.',
     exampleKo: '제가 도와드릴 수 있어요.',
     usageNuance:
-      "'I can help.'는 '제가 도와드릴 수 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can help.는 ‘제가 도와드릴 수 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I can help.’라고 말하면 ‘제가 도와드릴 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8345,7 +8345,7 @@ export const wordBank = [
     example: 'I clean my room.',
     exampleKo: '저는 방을 청소해요.',
     usageNuance:
-      "'I clean my room.'는 '저는 방을 청소해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I clean my room.는 ‘저는 방을 청소해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I clean my room.’라고 말하면 ‘저는 방을 청소해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8358,7 +8358,7 @@ export const wordBank = [
     example: 'I cook dinner.',
     exampleKo: '저는 저녁을 요리해요.',
     usageNuance:
-      "'I cook dinner.'는 '저는 저녁을 요리해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I cook dinner.는 ‘저는 저녁을 요리해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I cook dinner.’라고 말하면 ‘저는 저녁을 요리해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8371,7 +8371,7 @@ export const wordBank = [
     example: 'I do my laundry.',
     exampleKo: '저는 빨래를 해요.',
     usageNuance:
-      "'I do my laundry.'는 '저는 빨래를 해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I do my laundry.는 ‘저는 빨래를 해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I do my laundry.’라고 말하면 ‘저는 빨래를 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8384,7 +8384,7 @@ export const wordBank = [
     example: 'I don’t know.',
     exampleKo: '몰라요.',
     usageNuance:
-      "'I don’t know.'는 '몰라요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t know.는 ‘몰라요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t know.’라고 말하면 ‘몰라요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8397,7 +8397,7 @@ export const wordBank = [
     example: 'I don’t like it.',
     exampleKo: '그거 별로 안 좋아해요.',
     usageNuance:
-      "'I don’t like it.'는 '그거 별로 안 좋아해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t like it.는 ‘그거 별로 안 좋아해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t like it.’라고 말하면 ‘그거 별로 안 좋아해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8410,7 +8410,7 @@ export const wordBank = [
     example: 'I don’t want it.',
     exampleKo: '그건 원하지 않아요.',
     usageNuance:
-      "'I don’t want it.'는 '그건 원하지 않아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t want it.는 ‘그건 원하지 않아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I don’t want it.’라고 말하면 ‘그건 원하지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8423,7 +8423,7 @@ export const wordBank = [
     example: 'I drink coffee.',
     exampleKo: '저는 커피를 마셔요.',
     usageNuance:
-      "'I drink coffee.'는 '저는 커피를 마셔요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I drink coffee.는 ‘저는 커피를 마셔요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I drink coffee.’라고 말하면 ‘저는 커피를 마셔요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8436,7 +8436,7 @@ export const wordBank = [
     example: 'I eat breakfast.',
     exampleKo: '저는 아침을 먹어요.',
     usageNuance:
-      "'I eat breakfast.'는 '저는 아침을 먹어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I eat breakfast.는 ‘저는 아침을 먹어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I eat breakfast.’라고 말하면 ‘저는 아침을 먹어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8449,7 +8449,7 @@ export const wordBank = [
     example: 'I feel bad.',
     exampleKo: '몸이 안 좋아요.',
     usageNuance:
-      "'I feel bad.'는 '몸이 안 좋아요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I feel bad.는 ‘몸이 안 좋아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I feel bad.’라고 말하면 ‘몸이 안 좋아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8462,7 +8462,7 @@ export const wordBank = [
     example: 'I feel better.',
     exampleKo: '좀 나아졌어요.',
     usageNuance:
-      "'I feel better.'는 '좀 나아졌어요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I feel better.는 ‘좀 나아졌어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I feel better.’라고 말하면 ‘좀 나아졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8475,7 +8475,7 @@ export const wordBank = [
     example: 'I finish at five.',
     exampleKo: '저는 다섯 시에 끝나요.',
     usageNuance:
-      "'I finish at five.'는 '저는 다섯 시에 끝나요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I finish at five.는 ‘저는 다섯 시에 끝나요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I finish at five.’라고 말하면 ‘저는 다섯 시에 끝나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8488,7 +8488,7 @@ export const wordBank = [
     example: 'I finished it.',
     exampleKo: '끝냈어요.',
     usageNuance:
-      "'I finished it.'는 '끝냈어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I finished it.는 ‘끝냈어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I finished it.’라고 말하면 ‘끝냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8501,7 +8501,7 @@ export const wordBank = [
     example: 'I forgot.',
     exampleKo: '잊어버렸어요.',
     usageNuance:
-      "'I forgot.'는 '잊어버렸어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I forgot.는 ‘잊어버렸어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I forgot.’라고 말하면 ‘잊어버렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8514,7 +8514,7 @@ export const wordBank = [
     example: 'I go home.',
     exampleKo: '저는 집에 가요.',
     usageNuance:
-      "'I go home.'는 '저는 집에 가요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I go home.는 ‘저는 집에 가요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I go home.’라고 말하면 ‘저는 집에 가요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8527,7 +8527,7 @@ export const wordBank = [
     example: 'I go to bed late.',
     exampleKo: '저는 늦게 자요.',
     usageNuance:
-      "'I go to bed late.'는 '저는 늦게 자요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I go to bed late.는 ‘저는 늦게 자요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I go to bed late.’라고 말하면 ‘저는 늦게 자요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8540,7 +8540,7 @@ export const wordBank = [
     example: 'I go to work.',
     exampleKo: '저는 일하러 가요.',
     usageNuance:
-      "'I go to work.'는 '저는 일하러 가요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I go to work.는 ‘저는 일하러 가요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I go to work.’라고 말하면 ‘저는 일하러 가요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8553,7 +8553,7 @@ export const wordBank = [
     example: 'I have a booking.',
     exampleKo: '예약이 있어요.',
     usageNuance:
-      "'I have a booking.'는 '예약이 있어요.'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a booking.는 ‘예약이 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have a booking.’라고 말하면 ‘예약이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8566,7 +8566,7 @@ export const wordBank = [
     example: 'I have a brother.',
     exampleKo: '저는 남자 형제가 있어요.',
     usageNuance:
-      "'I have a brother.'는 '저는 남자 형제가 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a brother.는 ‘저는 남자 형제가 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have a brother.’라고 말하면 ‘저는 남자 형제가 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8579,7 +8579,7 @@ export const wordBank = [
     example: 'I have a sister.',
     exampleKo: '저는 여자 형제가 있어요.',
     usageNuance:
-      "'I have a sister.'는 '저는 여자 형제가 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a sister.는 ‘저는 여자 형제가 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have a sister.’라고 말하면 ‘저는 여자 형제가 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8592,7 +8592,7 @@ export const wordBank = [
     example: 'I have time now.',
     exampleKo: '지금 시간이 있어요.',
     usageNuance:
-      "'I have time now.'는 '지금 시간이 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have time now.는 ‘지금 시간이 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I have time now.’라고 말하면 ‘지금 시간이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8605,7 +8605,7 @@ export const wordBank = [
     example: 'I like it.',
     exampleKo: '그거 좋아요.',
     usageNuance:
-      "'I like it.'는 '그거 좋아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I like it.는 ‘그거 좋아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I like it.’라고 말하면 ‘그거 좋아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8618,7 +8618,7 @@ export const wordBank = [
     example: 'I live here.',
     exampleKo: '저는 여기에 살아요.',
     usageNuance:
-      "'I live here.'는 '저는 여기에 살아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I live here.는 ‘저는 여기에 살아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I live here.’라고 말하면 ‘저는 여기에 살아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8631,7 +8631,7 @@ export const wordBank = [
     example: 'I live in Seoul.',
     exampleKo: '저는 서울에 살아요.',
     usageNuance:
-      "'I live in Seoul.'는 '저는 서울에 살아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I live in Seoul.는 ‘저는 서울에 살아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I live in Seoul.’라고 말하면 ‘저는 서울에 살아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8644,7 +8644,7 @@ export const wordBank = [
     example: 'I made a mistake.',
     exampleKo: '실수했어요.',
     usageNuance:
-      "'I made a mistake.'는 '실수했어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I made a mistake.는 ‘실수했어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I made a mistake.’라고 말하면 ‘실수했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8657,7 +8657,7 @@ export const wordBank = [
     example: 'I read a book.',
     exampleKo: '저는 책을 읽어요.',
     usageNuance:
-      "'I read a book.'는 '저는 책을 읽어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I read a book.는 ‘저는 책을 읽어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I read a book.’라고 말하면 ‘저는 책을 읽어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8670,7 +8670,7 @@ export const wordBank = [
     example: 'I speak Korean.',
     exampleKo: '저는 한국어를 해요.',
     usageNuance:
-      "'I speak Korean.'는 '저는 한국어를 해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I speak Korean.는 ‘저는 한국어를 해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I speak Korean.’라고 말하면 ‘저는 한국어를 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8683,7 +8683,7 @@ export const wordBank = [
     example: 'I start at nine.',
     exampleKo: '저는 아홉 시에 시작해요.',
     usageNuance:
-      "'I start at nine.'는 '저는 아홉 시에 시작해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I start at nine.는 ‘저는 아홉 시에 시작해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I start at nine.’라고 말하면 ‘저는 아홉 시에 시작해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8696,7 +8696,7 @@ export const wordBank = [
     example: 'I study English.',
     exampleKo: '저는 영어를 공부해요.',
     usageNuance:
-      "'I study English.'는 '저는 영어를 공부해요.'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I study English.는 ‘저는 영어를 공부해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I study English.’라고 말하면 ‘저는 영어를 공부해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8709,7 +8709,7 @@ export const wordBank = [
     example: 'I take a shower.',
     exampleKo: '저는 샤워해요.',
     usageNuance:
-      "'I take a shower.'는 '저는 샤워해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I take a shower.는 ‘저는 샤워해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I take a shower.’라고 말하면 ‘저는 샤워해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8722,7 +8722,7 @@ export const wordBank = [
     example: 'I understand.',
     exampleKo: '이해했어요.',
     usageNuance:
-      "'I understand.'는 '이해했어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I understand.는 ‘이해했어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I understand.’라고 말하면 ‘이해했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8735,7 +8735,7 @@ export const wordBank = [
     example: 'I wake up early.',
     exampleKo: '저는 일찍 일어나요.',
     usageNuance:
-      "'I wake up early.'는 '저는 일찍 일어나요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I wake up early.는 ‘저는 일찍 일어나요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I wake up early.’라고 말하면 ‘저는 일찍 일어나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8748,7 +8748,7 @@ export const wordBank = [
     example: 'I wash my hands.',
     exampleKo: '저는 손을 씻어요.',
     usageNuance:
-      "'I wash my hands.'는 '저는 손을 씻어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I wash my hands.는 ‘저는 손을 씻어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I wash my hands.’라고 말하면 ‘저는 손을 씻어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8761,7 +8761,7 @@ export const wordBank = [
     example: 'I watch TV.',
     exampleKo: '저는 TV를 봐요.',
     usageNuance:
-      "'I watch TV.'는 '저는 TV를 봐요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I watch TV.는 ‘저는 TV를 봐요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I watch TV.’라고 말하면 ‘저는 TV를 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8774,7 +8774,7 @@ export const wordBank = [
     example: 'I work today.',
     exampleKo: '오늘 일해요.',
     usageNuance:
-      "'I work today.'는 '오늘 일해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I work today.는 ‘오늘 일해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I work today.’라고 말하면 ‘오늘 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8787,7 +8787,7 @@ export const wordBank = [
     example: 'It’s near here.',
     exampleKo: '여기 근처예요.',
     usageNuance:
-      "'It’s near here.'는 '여기 근처예요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s near here.는 ‘여기 근처예요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s near here.’라고 말하면 ‘여기 근처예요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8800,7 +8800,7 @@ export const wordBank = [
     example: 'It’s on the left.',
     exampleKo: '왼쪽에 있어요.',
     usageNuance:
-      "'It’s on the left.'는 '왼쪽에 있어요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s on the left.는 ‘왼쪽에 있어요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s on the left.’라고 말하면 ‘왼쪽에 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8813,7 +8813,7 @@ export const wordBank = [
     example: 'It’s one o’clock.',
     exampleKo: '한 시예요.',
     usageNuance:
-      "'It’s one o’clock.'는 '한 시예요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It’s one o’clock.는 ‘한 시예요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘It’s one o’clock.’라고 말하면 ‘한 시예요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8826,7 +8826,7 @@ export const wordBank = [
     example: 'My name is Mina.',
     exampleKo: '제 이름은 미나예요.',
     usageNuance:
-      "'My name is Mina.'는 '제 이름은 미나예요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'My name is Mina.는 ‘제 이름은 미나예요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘My name is Mina.’라고 말하면 ‘제 이름은 미나예요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8839,7 +8839,7 @@ export const wordBank = [
     example: 'Nice to meet you.',
     exampleKo: '만나서 반가워요.',
     usageNuance:
-      "'Nice to meet you.'는 '만나서 반가워요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Nice to meet you.는 ‘만나서 반가워요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Nice to meet you.’라고 말하면 ‘만나서 반가워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8852,7 +8852,7 @@ export const wordBank = [
     example: 'No ice, please.',
     exampleKo: '얼음은 빼주세요.',
     usageNuance:
-      "'No ice, please.'는 '얼음은 빼주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'No ice, please.는 ‘얼음은 빼주세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘No ice, please.’라고 말하면 ‘얼음은 빼주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8865,7 +8865,7 @@ export const wordBank = [
     example: 'No sugar, please.',
     exampleKo: '설탕은 빼주세요.',
     usageNuance:
-      "'No sugar, please.'는 '설탕은 빼주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'No sugar, please.는 ‘설탕은 빼주세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘No sugar, please.’라고 말하면 ‘설탕은 빼주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8878,7 +8878,7 @@ export const wordBank = [
     example: 'Please be quiet.',
     exampleKo: '조용히 해 주세요.',
     usageNuance:
-      "'Please be quiet.'는 '조용히 해 주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Please be quiet.는 ‘조용히 해 주세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Please be quiet.’라고 말하면 ‘조용히 해 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8891,7 +8891,7 @@ export const wordBank = [
     example: 'Please come here.',
     exampleKo: '여기로 와 주세요.',
     usageNuance:
-      "'Please come here.'는 '여기로 와 주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Please come here.는 ‘여기로 와 주세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Please come here.’라고 말하면 ‘여기로 와 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8904,7 +8904,7 @@ export const wordBank = [
     example: 'Please wait.',
     exampleKo: '기다려 주세요.',
     usageNuance:
-      "'Please wait.'는 '기다려 주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Please wait.는 ‘기다려 주세요.’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. 예문처럼 ‘Please wait.’라고 말하면 ‘기다려 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8917,7 +8917,7 @@ export const wordBank = [
     example: 'See you at five.',
     exampleKo: '다섯 시에 봐요.',
     usageNuance:
-      "'See you at five.'는 '다섯 시에 봐요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'See you at five.는 ‘다섯 시에 봐요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘See you at five.’라고 말하면 ‘다섯 시에 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8930,7 +8930,7 @@ export const wordBank = [
     example: 'See you later.',
     exampleKo: '나중에 봐요.',
     usageNuance:
-      "'See you later.'는 '나중에 봐요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'See you later.는 ‘나중에 봐요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘See you later.’라고 말하면 ‘나중에 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8943,7 +8943,7 @@ export const wordBank = [
     example: 'See you tomorrow.',
     exampleKo: '내일 봐요.',
     usageNuance:
-      "'See you tomorrow.'는 '내일 봐요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'See you tomorrow.는 ‘내일 봐요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘See you tomorrow.’라고 말하면 ‘내일 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8956,7 +8956,7 @@ export const wordBank = [
     example: 'Take care.',
     exampleKo: '몸 조심하세요.',
     usageNuance:
-      "'Take care.'는 '몸 조심하세요.'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Take care.는 ‘몸 조심하세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Take care.’라고 말하면 ‘몸 조심하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8969,7 +8969,7 @@ export const wordBank = [
     example: 'Thank you.',
     exampleKo: '감사합니다.',
     usageNuance:
-      "'Thank you.'는 '감사합니다.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thank you.는 ‘감사합니다.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Thank you.’라고 말하면 ‘감사합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8982,7 +8982,7 @@ export const wordBank = [
     example: 'This is too cold.',
     exampleKo: '이거 너무 차가워요.',
     usageNuance:
-      "'This is too cold.'는 '이거 너무 차가워요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is too cold.는 ‘이거 너무 차가워요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is too cold.’라고 말하면 ‘이거 너무 차가워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -8995,7 +8995,7 @@ export const wordBank = [
     example: 'This is too hot.',
     exampleKo: '이거 너무 뜨거워요.',
     usageNuance:
-      "'This is too hot.'는 '이거 너무 뜨거워요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is too hot.는 ‘이거 너무 뜨거워요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘This is too hot.’라고 말하면 ‘이거 너무 뜨거워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9008,7 +9008,7 @@ export const wordBank = [
     example: 'To go, please.',
     exampleKo: '포장해 주세요.',
     usageNuance:
-      "'To go, please.'는 '포장해 주세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'To go, please.는 ‘포장해 주세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘To go, please.’라고 말하면 ‘포장해 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9021,7 +9021,7 @@ export const wordBank = [
     example: 'Turn left.',
     exampleKo: '왼쪽으로 도세요.',
     usageNuance:
-      "'Turn left.'는 '왼쪽으로 도세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Turn left.는 ‘왼쪽으로 도세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Turn left.’라고 말하면 ‘왼쪽으로 도세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9034,7 +9034,7 @@ export const wordBank = [
     example: 'Turn right.',
     exampleKo: '오른쪽으로 도세요.',
     usageNuance:
-      "'Turn right.'는 '오른쪽으로 도세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Turn right.는 ‘오른쪽으로 도세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Turn right.’라고 말하면 ‘오른쪽으로 도세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9047,7 +9047,7 @@ export const wordBank = [
     example: 'You’re welcome.',
     exampleKo: '천만에요.',
     usageNuance:
-      "'You’re welcome.'는 '천만에요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'You’re welcome.는 ‘천만에요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘You’re welcome.’라고 말하면 ‘천만에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9060,7 +9060,7 @@ export const wordBank = [
     example: 'Hello.',
     exampleKo: '안녕하세요.',
     usageNuance:
-      "'Hello.'는 '안녕하세요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Hello.는 ‘안녕하세요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Hello.’라고 말하면 ‘안녕하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9073,7 +9073,7 @@ export const wordBank = [
     example: 'Hi.',
     exampleKo: '안녕.',
     usageNuance:
-      "'Hi.'는 '안녕.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Hi.는 ‘안녕.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Hi.’라고 말하면 ‘안녕.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9086,7 +9086,7 @@ export const wordBank = [
     example: 'I know.',
     exampleKo: '알아요.',
     usageNuance:
-      "'I know.'는 '알아요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I know.는 ‘알아요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘I know.’라고 말하면 ‘알아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9099,7 +9099,7 @@ export const wordBank = [
     example: 'Sorry.',
     exampleKo: '미안해요.',
     usageNuance:
-      "'Sorry.'는 '미안해요.'라는 의미로, 기본적인 의사표현을 짧고 쉽게 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Sorry.는 ‘미안해요.’라는 뜻이에요. 짧은 기초 회화에서 바로 말할 수 있는 문장입니다. 예문처럼 ‘Sorry.’라고 말하면 ‘미안해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9112,7 +9112,7 @@ export const wordBank = [
     example: 'Can I ask one more question?',
     exampleKo: '질문 하나 더 해도 될까요?',
     usageNuance:
-      "'Can I ask one more question?'는 '질문 하나 더 해도 될까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I ask one more question?는 ‘질문 하나 더 해도 될까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I ask one more question?’라고 말하면 ‘질문 하나 더 해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9125,7 +9125,7 @@ export const wordBank = [
     example: 'Can I call you later today?',
     exampleKo: '오늘 나중에 전화해도 될까요?',
     usageNuance:
-      "'Can I call you later?'는 '나중에 전화해도 될까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I call you later?는 ‘나중에 전화해도 될까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I call you later today?’라고 말하면 ‘오늘 나중에 전화해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9138,7 +9138,7 @@ export const wordBank = [
     example: 'Can I confirm the time and location?',
     exampleKo: '시간과 장소를 확인해도 될까요?',
     usageNuance:
-      "'Can I confirm the time?'는 '시간을 확인해도 될까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I confirm the time?는 ‘시간을 확인해도 될까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I confirm the time and location?’라고 말하면 ‘시간과 장소를 확인해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9151,7 +9151,7 @@ export const wordBank = [
     example: 'Can I get your phone number?',
     exampleKo: '전화번호를 받을 수 있을까요?',
     usageNuance:
-      "'Can I get your number?'는 '번호를 받을 수 있을까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I get your number?는 ‘번호를 받을 수 있을까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I get your phone number?’라고 말하면 ‘전화번호를 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9164,7 +9164,7 @@ export const wordBank = [
     example: 'Can I leave a message for her?',
     exampleKo: '그분께 메시지를 남길 수 있을까요?',
     usageNuance:
-      "'Can I leave a message?'는 '메시지를 남길 수 있을까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I leave a message?는 ‘메시지를 남길 수 있을까요?’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. 예문처럼 ‘Can I leave a message for her?’라고 말하면 ‘그분께 메시지를 남길 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9177,7 +9177,7 @@ export const wordBank = [
     example: 'Can we talk by text instead?',
     exampleKo: '대신 문자로 이야기할 수 있을까요?',
     usageNuance:
-      "'Can we talk by text?'는 '문자로 이야기할 수 있을까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Can we talk by text?는 ‘문자로 이야기할 수 있을까요?’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘Can we talk by text instead?’라고 말하면 ‘대신 문자로 이야기할 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9190,7 +9190,7 @@ export const wordBank = [
     example: 'Can you confirm it by text?',
     exampleKo: '그 내용을 문자로 확인해주실 수 있나요?',
     usageNuance:
-      "'Can you confirm by text?'는 '문자로 확인해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you confirm by text?는 ‘문자로 확인해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can you confirm it by text?’라고 말하면 ‘그 내용을 문자로 확인해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9203,7 +9203,7 @@ export const wordBank = [
     example: 'Can you email it to me?',
     exampleKo: '이메일로 보내주실 수 있나요?',
     usageNuance:
-      "'Can you email it to me?'는 '이메일로 보내주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you email it to me?는 ‘이메일로 보내주실 수 있나요?’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘Can you email it to me?’라고 말하면 ‘이메일로 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9216,7 +9216,7 @@ export const wordBank = [
     example: 'Can you hear me clearly?',
     exampleKo: '제 목소리 잘 들리세요?',
     usageNuance:
-      "'Can you hear me?'는 '제 목소리 들리세요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you hear me?는 ‘제 목소리 들리세요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can you hear me clearly?’라고 말하면 ‘제 목소리 잘 들리세요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9229,7 +9229,7 @@ export const wordBank = [
     example: 'Can you send me the address by text?',
     exampleKo: '주소를 문자로 보내주실 수 있나요?',
     usageNuance:
-      "'Can you send me the address?'는 '주소를 보내주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you send me the address?는 ‘주소를 보내주실 수 있나요?’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘Can you send me the address by text?’라고 말하면 ‘주소를 문자로 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9242,7 +9242,7 @@ export const wordBank = [
     example: 'Can you speak a little louder?',
     exampleKo: '조금 크게 말씀해주실 수 있나요?',
     usageNuance:
-      "'Can you speak louder?'는 '조금 크게 말씀해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you speak louder?는 ‘조금 크게 말씀해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can you speak a little louder?’라고 말하면 ‘조금 크게 말씀해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9255,7 +9255,7 @@ export const wordBank = [
     example: 'Could I speak to the manager?',
     exampleKo: '매니저와 통화할 수 있을까요?',
     usageNuance:
-      "'Could I speak to...?'는 '누군가와 통화할 수 있을까요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could I speak to...?는 ‘~와 통화할 수 있을까요?’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘Could I speak to the manager?’라고 말하면 ‘매니저와 통화할 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9268,7 +9268,7 @@ export const wordBank = [
     example: 'Could you call me after work?',
     exampleKo: '퇴근 후 전화해주실 수 있나요?',
     usageNuance:
-      "'Could you call me after work?'는 '퇴근 후 전화해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you call me after work?는 ‘퇴근 후 전화해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you call me after work?’라고 말하면 ‘퇴근 후 전화해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9281,7 +9281,7 @@ export const wordBank = [
     example: 'Could you hold on a second?',
     exampleKo: '잠시만 기다려주실 수 있나요?',
     usageNuance:
-      "'Could you hold on a second?'는 '잠시만 기다려주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you hold on a second?는 ‘잠시만 기다려주실 수 있나요?’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. 예문처럼 ‘Could you hold on a second?’라고 말하면 ‘잠시만 기다려주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9294,7 +9294,7 @@ export const wordBank = [
     example: 'Could you repeat that slowly?',
     exampleKo: '천천히 다시 말씀해주실 수 있나요?',
     usageNuance:
-      "'Could you repeat that?'는 '다시 말씀해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you repeat that?는 ‘다시 말씀해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you repeat that slowly?’라고 말하면 ‘천천히 다시 말씀해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9307,7 +9307,7 @@ export const wordBank = [
     example: 'Could you say your name again?',
     exampleKo: '성함을 다시 말씀해주실 수 있나요?',
     usageNuance:
-      "'Could you say your name again?'는 '성함을 다시 말씀해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you say your name again?는 ‘성함을 다시 말씀해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you say your name again?’라고 말하면 ‘성함을 다시 말씀해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9320,7 +9320,7 @@ export const wordBank = [
     example: 'Could you send me a link?',
     exampleKo: '링크를 보내주실 수 있나요?',
     usageNuance:
-      "'Could you send me a link?'는 '링크를 보내주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you send me a link?는 ‘링크를 보내주실 수 있나요?’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘Could you send me a link?’라고 말하면 ‘링크를 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9333,7 +9333,7 @@ export const wordBank = [
     example: 'Could you speak more slowly, please?',
     exampleKo: '조금 천천히 말씀해주실 수 있나요?',
     usageNuance:
-      "'Could you speak more slowly?'는 '조금 천천히 말씀해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you speak more slowly?는 ‘조금 천천히 말씀해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you speak more slowly, please?’라고 말하면 ‘조금 천천히 말씀해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9346,7 +9346,7 @@ export const wordBank = [
     example: 'Could you spell your name?',
     exampleKo: '이름 철자를 말해주실 수 있나요?',
     usageNuance:
-      "'Could you spell that?'는 '철자를 말해주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you spell that?는 ‘철자를 말해주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you spell your name?’라고 말하면 ‘이름 철자를 말해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9359,7 +9359,7 @@ export const wordBank = [
     example: 'Could you tell me the address?',
     exampleKo: '주소를 알려주실 수 있나요?',
     usageNuance:
-      "'Could you tell me the address?'는 '주소를 알려주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you tell me the address?는 ‘주소를 알려주실 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Could you tell me the address?’라고 말하면 ‘주소를 알려주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9372,7 +9372,7 @@ export const wordBank = [
     example: 'Could you text me the details?',
     exampleKo: '자세한 내용을 문자로 보내주실 수 있나요?',
     usageNuance:
-      "'Could you text me the details?'는 '자세한 내용을 문자로 보내주실 수 있나요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you text me the details?는 ‘자세한 내용을 문자로 보내주실 수 있나요?’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘Could you text me the details?’라고 말하면 ‘자세한 내용을 문자로 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9385,7 +9385,7 @@ export const wordBank = [
     example: 'Sorry, I can’t hear you clearly.',
     exampleKo: '죄송한데 잘 안 들려요.',
     usageNuance:
-      "'I can’t hear you clearly.'는 '잘 안 들려요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can’t hear you clearly.는 ‘잘 안 들려요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I can’t hear you clearly.’라고 말하면 ‘죄송한데 잘 안 들려요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9398,7 +9398,7 @@ export const wordBank = [
     example: 'Sorry, I didn’t catch that.',
     exampleKo: '죄송한데 잘 못 들었어요.',
     usageNuance:
-      "'I didn’t catch that.'는 '잘 못 들었어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I didn’t catch that.는 ‘잘 못 들었어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I didn’t catch that.’라고 말하면 ‘죄송한데 잘 못 들었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9411,7 +9411,7 @@ export const wordBank = [
     example: 'Sorry, I missed your call.',
     exampleKo: '죄송해요, 전화를 못 받았어요.',
     usageNuance:
-      "'I missed your call.'는 '전화를 못 받았어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I missed your call.는 ‘전화를 못 받았어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I missed your call.’라고 말하면 ‘죄송해요, 전화를 못 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9424,7 +9424,7 @@ export const wordBank = [
     example: 'I need to reschedule my appointment.',
     exampleKo: '예약 일정을 변경해야 해요.',
     usageNuance:
-      "'I need to reschedule.'는 '일정을 변경해야 해요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to reschedule.는 ‘일정을 변경해야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to reschedule my appointment.’라고 말하면 ‘예약 일정을 변경해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9437,7 +9437,7 @@ export const wordBank = [
     example: 'Sorry, I think I called the wrong number.',
     exampleKo: '죄송해요, 전화를 잘못 건 것 같아요.',
     usageNuance:
-      "'I think I called the wrong number.'는 '전화를 잘못 건 것 같아요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I think I called the wrong number.는 ‘전화를 잘못 건 것 같아요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I think I called the wrong number.’라고 말하면 ‘죄송해요, 전화를 잘못 건 것 같아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9450,7 +9450,7 @@ export const wordBank = [
     example: 'Is now a good time to talk?',
     exampleKo: '지금 통화하기 괜찮으세요?',
     usageNuance:
-      "'Is now a good time?'는 '지금 통화 괜찮으세요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is now a good time?는 ‘지금 통화 괜찮으세요?’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘Is now a good time to talk?’라고 말하면 ‘지금 통화하기 괜찮으세요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9463,7 +9463,7 @@ export const wordBank = [
     example: 'I’ll be available after 3 p.m.',
     exampleKo: '오후 3시 이후에 가능해요.',
     usageNuance:
-      "'I’ll be available after 3.'는 '3시 이후에 가능해요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll be available after 3.는 ‘3시 이후에 가능해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll be available after 3 p.m.’라고 말하면 ‘오후 3시 이후에 가능해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9476,7 +9476,7 @@ export const wordBank = [
     example: 'I’ll be there on time.',
     exampleKo: '제시간에 도착할게요.',
     usageNuance:
-      "'I’ll be there on time.'는 '제시간에 도착할게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll be there on time.는 ‘제시간에 도착할게요’라는 뜻이에요. 장소나 지역에 도착한 시간을 말할 때 써요. 예문처럼 ‘I’ll be there on time.’라고 말하면 ‘제시간에 도착할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9489,7 +9489,7 @@ export const wordBank = [
     example: 'I’ll call back later today.',
     exampleKo: '오늘 나중에 다시 전화할게요.',
     usageNuance:
-      "'I’ll call back later.'는 '나중에 다시 전화할게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll call back later.는 ‘나중에 다시 전화할게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll call back later today.’라고 말하면 ‘오늘 나중에 다시 전화할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9502,7 +9502,7 @@ export const wordBank = [
     example: 'I’ll check and call you back.',
     exampleKo: '확인하고 다시 전화드릴게요.',
     usageNuance:
-      "'I’ll check and call you back.'는 '확인하고 다시 전화드릴게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll check and call you back.는 ‘확인하고 다시 전화드릴게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll check and call you back.’라고 말하면 ‘확인하고 다시 전화드릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9515,7 +9515,7 @@ export const wordBank = [
     example: 'I’ll let you know by text.',
     exampleKo: '문자로 알려드릴게요.',
     usageNuance:
-      "'I’ll let you know by text.'는 '문자로 알려드릴게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll let you know by text.는 ‘문자로 알려드릴게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll let you know by text.’라고 말하면 ‘문자로 알려드릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9528,7 +9528,7 @@ export const wordBank = [
     example: 'I’ll send it now by text.',
     exampleKo: '지금 문자로 보내드릴게요.',
     usageNuance:
-      "'I’ll send it now.'는 '지금 보내드릴게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll send it now.는 ‘지금 보내드릴게요’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘I’ll send it now by text.’라고 말하면 ‘지금 문자로 보내드릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9541,7 +9541,7 @@ export const wordBank = [
     example: 'I’ll wait for your message.',
     exampleKo: '문자 기다릴게요.',
     usageNuance:
-      "'I’ll wait for your message.'는 '문자 기다릴게요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll wait for your message.는 ‘문자 기다릴게요’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. 예문처럼 ‘I’ll wait for your message.’라고 말하면 ‘문자 기다릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9554,7 +9554,7 @@ export const wordBank = [
     example: 'I’m available to talk now.',
     exampleKo: '지금 통화 가능해요.',
     usageNuance:
-      "'I’m available to talk now.'는 '지금 통화 가능해요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available to talk now.는 ‘지금 통화 가능해요’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I’m available to talk now.’라고 말하면 ‘지금 통화 가능해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9567,7 +9567,7 @@ export const wordBank = [
     example: 'I’m calling about my application.',
     exampleKo: '지원서 때문에 전화드렸어요.',
     usageNuance:
-      "'I’m calling about my application.'는 '지원서 때문에 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling about my application.는 ‘지원서 때문에 전화드렸어요’라는 뜻이에요. 일자리, 비자, 학교, 프로그램에 지원할 때 써요. 예문처럼 ‘I’m calling about my application.’라고 말하면 ‘지원서 때문에 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9580,7 +9580,7 @@ export const wordBank = [
     example: 'I’m calling about the job ad.',
     exampleKo: '구인 공고 때문에 전화드렸어요.',
     usageNuance:
-      "'I’m calling about...'는 '무언가 때문에 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling about...는 ‘~ 때문에 전화드렸어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m calling about the job ad.’라고 말하면 ‘구인 공고 때문에 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9593,7 +9593,7 @@ export const wordBank = [
     example: 'I’m calling because I have a question.',
     exampleKo: '질문이 있어서 전화드렸어요.',
     usageNuance:
-      "'I’m calling because...'는 '무언가해서 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling because...는 ‘~해서 전화드렸어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m calling because I have a question.’라고 말하면 ‘질문이 있어서 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9606,7 +9606,7 @@ export const wordBank = [
     example: 'I’m calling from Rockhampton.',
     exampleKo: '락햄프턴에서 전화드렸어요.',
     usageNuance:
-      "'I’m calling from...'는 '어떤 대상이나 상황에 서 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling from...는 ‘~에서 전화드렸어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m calling from Rockhampton.’라고 말하면 ‘락햄프턴에서 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9619,7 +9619,7 @@ export const wordBank = [
     example: 'I’m calling to ask about the position.',
     exampleKo: '그 포지션에 대해 문의하려고 전화드렸어요.',
     usageNuance:
-      "'I’m calling to ask about...'는 '어떤 것에 대해 문의하려고 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling to ask about...는 ‘~에 대해 문의하려고 전화드렸어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m calling to ask about the position.’라고 말하면 ‘그 포지션에 대해 문의하려고 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9632,7 +9632,7 @@ export const wordBank = [
     example: 'I’m calling to confirm my appointment.',
     exampleKo: '예약을 확인하려고 전화드렸어요.',
     usageNuance:
-      "'I’m calling to confirm...'는 '무언가를 확인하려고 전화드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m calling to confirm...는 ‘~을 확인하려고 전화드렸어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m calling to confirm my appointment.’라고 말하면 ‘예약을 확인하려고 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9645,7 +9645,7 @@ export const wordBank = [
     example: 'I’m having trouble understanding the accent.',
     exampleKo: '억양을 이해하는 데 어려움이 있어요.',
     usageNuance:
-      "'I’m having trouble understanding.'는 '이해하는 데 어려움이 있어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m having trouble understanding.는 ‘이해하는 데 어려움이 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m having trouble understanding the accent.’라고 말하면 ‘억양을 이해하는 데 어려움이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9658,7 +9658,7 @@ export const wordBank = [
     example: 'I’m returning your call from this morning.',
     exampleKo: '오늘 아침 전화 주셔서 다시 연락드렸어요.',
     usageNuance:
-      "'I’m returning your call.'는 '전화 주셔서 다시 연락드렸어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m returning your call.는 ‘전화 주셔서 다시 연락드렸어요’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I’m returning your call from this morning.’라고 말하면 ‘오늘 아침 전화 주셔서 다시 연락드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9671,7 +9671,7 @@ export const wordBank = [
     example: 'I’m running a bit late.',
     exampleKo: '조금 늦고 있어요.',
     usageNuance:
-      "'I’m running a bit late.'는 '조금 늦고 있어요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m running a bit late.는 ‘조금 늦고 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m running a bit late.’라고 말하면 ‘조금 늦고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9684,7 +9684,7 @@ export const wordBank = [
     example: 'I’m sorry, who am I speaking with?',
     exampleKo: '실례지만 누구와 통화 중인가요?',
     usageNuance:
-      "'I’m sorry, who am I speaking with?'는 '실례지만 누구와 통화 중인가요?'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m sorry, who am I speaking with?는 ‘실례지만 누구와 통화 중인가요?’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I’m sorry, who am I speaking with?’라고 말하면 ‘실례지만 누구와 통화 중인가요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9697,7 +9697,7 @@ export const wordBank = [
     example: 'Please call me back when you can.',
     exampleKo: '가능하실 때 다시 전화 주세요.',
     usageNuance:
-      "'Please call me back.'는 '다시 전화 주세요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Please call me back.는 ‘다시 전화 주세요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Please call me back when you can.’라고 말하면 ‘가능하실 때 다시 전화 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9710,7 +9710,7 @@ export const wordBank = [
     example: 'Please leave a voicemail after the tone.',
     exampleKo: '삐 소리 후 음성 메시지를 남겨주세요.',
     usageNuance:
-      "'Please leave a voicemail.'는 '음성 메시지를 남겨주세요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Please leave a voicemail.는 ‘음성 메시지를 남겨주세요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Please leave a voicemail after the tone.’라고 말하면 ‘삐 소리 후 음성 메시지를 남겨주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9723,7 +9723,7 @@ export const wordBank = [
     example: 'Sorry, I have to go now.',
     exampleKo: '죄송하지만 지금 가봐야 해요.',
     usageNuance:
-      "'Sorry, I have to go.'는 '죄송하지만 가봐야 해요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'Sorry, I have to go.는 ‘죄송하지만 가봐야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I have to go now.’라고 말하면 ‘죄송하지만 지금 가봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9736,7 +9736,7 @@ export const wordBank = [
     example: 'Thank you for your time.',
     exampleKo: '시간 내주셔서 감사합니다.',
     usageNuance:
-      "'Thank you for your time.'는 '시간 내주셔서 감사합니다'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thank you for your time.는 ‘시간 내주셔서 감사합니다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Thank you for your time.’라고 말하면 ‘시간 내주셔서 감사합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9749,7 +9749,7 @@ export const wordBank = [
     example: 'Thanks for calling me back.',
     exampleKo: '다시 전화해주셔서 감사합니다.',
     usageNuance:
-      "'Thanks for calling me back.'는 '다시 전화해주셔서 감사합니다'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thanks for calling me back.는 ‘다시 전화해주셔서 감사합니다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Thanks for calling me back.’라고 말하면 ‘다시 전화해주셔서 감사합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9762,163 +9762,163 @@ export const wordBank = [
     example: 'Sorry, the line is breaking up.',
     exampleKo: '죄송한데 통화가 끊겨요.',
     usageNuance:
-      "'The line is breaking up.'는 '통화가 끊겨요'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'The line is breaking up.는 ‘통화가 끊겨요’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘Sorry, the line is breaking up.’라고 말하면 ‘죄송한데 통화가 끊겨요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0752-change-to',
     sourceId: 752,
-    phrase: 'change to',
+    phrase: 'change to A',
     meaningKo: '~로 바꾸다',
     category: 'Daily',
     level: 'A2',
     example: 'Can I change my booking to Friday?',
     exampleKo: '예약을 금요일로 바꿀 수 있을까요?',
     usageNuance:
-      "'change to'는 '어떤 곳이나 방법으로 바꾸다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'change to A는 ‘~로 바꾸다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Can I change my booking to Friday?’라고 말하면 ‘예약을 금요일로 바꿀 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0753-check-with',
     sourceId: 753,
-    phrase: 'check with',
+    phrase: 'check with A',
     meaningKo: '~에게 확인하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’ll check with my manager.',
     exampleKo: '매니저에게 확인해볼게요.',
     usageNuance:
-      "'check with'는 '어떤 대상이나 상황에 게 확인하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'check with A는 ‘~에게 확인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’ll check with my manager.’라고 말하면 ‘매니저에게 확인해볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0754-get-back-to',
     sourceId: 754,
-    phrase: 'get back to',
+    phrase: 'get back to A',
     meaningKo: '~에게 다시 연락하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’ll get back to you later today.',
     exampleKo: '오늘 늦게 다시 연락드릴게요.',
     usageNuance:
-      "'get back to'는 '어떤 대상이나 상황에 게 다시 연락하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'get back to A는 ‘~에게 다시 연락하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’ll get back to you later today.’라고 말하면 ‘오늘 늦게 다시 연락드릴게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0755-cancel-for',
     sourceId: 755,
-    phrase: 'cancel for',
+    phrase: 'cancel for A',
     meaningKo: '~ 때문에 취소하다',
     category: 'Daily',
     level: 'B1',
     example: 'I need to cancel for personal reasons.',
     exampleKo: '개인 사정으로 취소해야 해요.',
     usageNuance:
-      "'cancel for'는 '무언가 때문에 취소하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'cancel for A는 ‘~ 때문에 취소하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I need to cancel for personal reasons.’라고 말하면 ‘개인 사정으로 취소해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0756-check-on',
     sourceId: 756,
-    phrase: 'check on',
+    phrase: 'check on A',
     meaningKo: '~의 상태를 확인하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m calling to check on my application.',
     exampleKo: '제 지원 상태를 확인하려고 전화드렸어요.',
     usageNuance:
-      "'check on'는 '무언가의 상태를 확인하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'check on A는 ‘~의 상태를 확인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I’m calling to check on my application.’라고 말하면 ‘제 지원 상태를 확인하려고 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0757-confirm-for',
     sourceId: 757,
-    phrase: 'confirm for',
+    phrase: 'confirm for A',
     meaningKo: '~에 대해 확정하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m calling to confirm my appointment for Monday.',
     exampleKo: '월요일 예약을 확인하려고 전화드렸어요.',
     usageNuance:
-      "'confirm for'는 '어떤 것에 대해 확정하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'confirm for A는 ‘~에 대해 확정하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m calling to confirm my appointment for Monday.’라고 말하면 ‘월요일 예약을 확인하려고 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0758-follow-up-on',
     sourceId: 758,
-    phrase: 'follow up on',
+    phrase: 'follow up on A',
     meaningKo: '~에 대해 후속 확인하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m following up on my interview.',
     exampleKo: '제 면접 건에 대해 후속 확인하려고요.',
     usageNuance:
-      "'follow up on'는 '어떤 것에 대해 후속 확인하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'follow up on A는 ‘~에 대해 후속 확인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I’m following up on my interview.’라고 말하면 ‘제 면접 건에 대해 후속 확인하려고요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0759-leave-with',
     sourceId: 759,
-    phrase: 'leave with',
+    phrase: 'leave with A',
     meaningKo: '~에게 남기다',
     category: 'Daily',
     level: 'B1',
     example: 'Can I leave a message with you?',
     exampleKo: '메시지를 남겨도 될까요?',
     usageNuance:
-      "'leave with'는 '어떤 대상이나 상황에 게 남기다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'leave with A는 ‘~에게 남기다’라는 뜻이에요. 사람, 답장, 버스, 결과처럼 기다리는 대상을 말할 때 써요. A 자리에는 the bus, your reply처럼 기다리는 대상을 넣으면 돼요. 예문처럼 ‘Can I leave a message with you?’라고 말하면 ‘메시지를 남겨도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0760-phone-about',
     sourceId: 760,
-    phrase: 'phone about',
+    phrase: 'phone about A',
     meaningKo: '~에 대해 전화하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m phoning about the job ad.',
     exampleKo: '구인 광고에 대해 전화드렸어요.',
     usageNuance:
-      "'phone about'는 '어떤 것에 대해 전화하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 phone + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'phone about A는 ‘~에 대해 전화하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m phoning about the job ad.’라고 말하면 ‘구인 광고에 대해 전화드렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0761-reach-out-to',
     sourceId: 761,
-    phrase: 'reach out to',
+    phrase: 'reach out to A',
     meaningKo: '~에게 연락하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’ll reach out to the recruiter.',
     exampleKo: '채용 담당자에게 연락해볼게요.',
     usageNuance:
-      "'reach out to'는 '어떤 대상이나 상황에 게 연락하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'reach out to A는 ‘~에게 연락하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’ll reach out to the recruiter.’라고 말하면 ‘채용 담당자에게 연락해볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0762-send-through',
     sourceId: 762,
-    phrase: 'send through',
+    phrase: 'send through A',
     meaningKo: '~을 보내다',
     category: 'Daily',
     level: 'B1',
     example: 'Could you send through the details?',
     exampleKo: '상세 정보를 보내주실 수 있나요?',
     usageNuance:
-      "'send through'는 '무언가를 보내다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'send through A는 ‘~을 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘Could you send through the details?’라고 말하면 ‘상세 정보를 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0763-book-for',
     sourceId: 763,
-    phrase: 'book for',
+    phrase: 'book for A',
     meaningKo: '~를 위해 예약하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’d like to book a table for two.',
     exampleKo: '두 명 자리 예약하고 싶어요.',
     usageNuance:
-      "'book for'는 '무언가를 위해 예약하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'book for A는 ‘~를 위해 예약하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’d like to book a table for two.’라고 말하면 ‘두 명 자리 예약하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9931,7 +9931,7 @@ export const wordBank = [
     example: 'I need to call my friend at work.',
     exampleKo: '친구에게 전화해야 해요 직장에서.',
     usageNuance:
-      "'call my friend at work'는 '친구에게 전화하다 (직장에서)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend at work는 ‘친구에게 전화하다 (직장에서)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend at work.’라고 말하면 ‘친구에게 전화해야 해요 직장에서.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9944,7 +9944,7 @@ export const wordBank = [
     example: 'I need to call my friend first.',
     exampleKo: '친구에게 전화해야 해요 먼저.',
     usageNuance:
-      "'call my friend first'는 '친구에게 전화하다 (먼저)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend first는 ‘친구에게 전화하다 (먼저)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend first.’라고 말하면 ‘친구에게 전화해야 해요 먼저.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9957,7 +9957,7 @@ export const wordBank = [
     example: 'I need to call my friend later.',
     exampleKo: '친구에게 전화해야 해요 나중에.',
     usageNuance:
-      "'call my friend later'는 '친구에게 전화하다 (나중에)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend later는 ‘친구에게 전화하다 (나중에)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend later.’라고 말하면 ‘친구에게 전화해야 해요 나중에.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9970,7 +9970,7 @@ export const wordBank = [
     example: 'I need to call my friend online.',
     exampleKo: '친구에게 전화해야 해요 온라인으로.',
     usageNuance:
-      "'call my friend online'는 '친구에게 전화하다 (온라인으로)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend online는 ‘친구에게 전화하다 (온라인으로)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend online.’라고 말하면 ‘친구에게 전화해야 해요 온라인으로.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9983,7 +9983,7 @@ export const wordBank = [
     example: 'I need to call my friend quickly.',
     exampleKo: '친구에게 전화해야 해요 빠르게.',
     usageNuance:
-      "'call my friend quickly'는 '친구에게 전화하다 (빠르게)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend quickly는 ‘친구에게 전화하다 (빠르게)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend quickly.’라고 말하면 ‘친구에게 전화해야 해요 빠르게.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -9996,7 +9996,7 @@ export const wordBank = [
     example: 'I need to call my friend this week.',
     exampleKo: '친구에게 전화해야 해요 이번 주에.',
     usageNuance:
-      "'call my friend this week'는 '친구에게 전화하다 (이번 주에)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend this week는 ‘친구에게 전화하다 (이번 주에)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend this week.’라고 말하면 ‘친구에게 전화해야 해요 이번 주에.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10009,7 +10009,7 @@ export const wordBank = [
     example: 'I need to call my friend today.',
     exampleKo: '친구에게 전화해야 해요 오늘.',
     usageNuance:
-      "'call my friend today'는 '친구에게 전화하다 (오늘)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend today는 ‘친구에게 전화하다 (오늘)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend today.’라고 말하면 ‘친구에게 전화해야 해요 오늘.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10022,7 +10022,7 @@ export const wordBank = [
     example: 'I need to call my friend tomorrow.',
     exampleKo: '친구에게 전화해야 해요 내일.',
     usageNuance:
-      "'call my friend tomorrow'는 '친구에게 전화하다 (내일)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my friend tomorrow는 ‘친구에게 전화하다 (내일)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my friend tomorrow.’라고 말하면 ‘친구에게 전화해야 해요 내일.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10035,7 +10035,7 @@ export const wordBank = [
     example: 'I need to call my manager first.',
     exampleKo: '매니저에게 전화해야 해요 먼저.',
     usageNuance:
-      "'call my manager first'는 '매니저에게 전화하다 (먼저)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my manager first는 ‘매니저에게 전화하다 (먼저)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my manager first.’라고 말하면 ‘매니저에게 전화해야 해요 먼저.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10048,7 +10048,7 @@ export const wordBank = [
     example: 'I need to call my manager later.',
     exampleKo: '매니저에게 전화해야 해요 나중에.',
     usageNuance:
-      "'call my manager later'는 '매니저에게 전화하다 (나중에)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my manager later는 ‘매니저에게 전화하다 (나중에)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my manager later.’라고 말하면 ‘매니저에게 전화해야 해요 나중에.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10061,7 +10061,7 @@ export const wordBank = [
     example: 'I need to call my manager quickly.',
     exampleKo: '매니저에게 전화해야 해요 빠르게.',
     usageNuance:
-      "'call my manager quickly'는 '매니저에게 전화하다 (빠르게)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my manager quickly는 ‘매니저에게 전화하다 (빠르게)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my manager quickly.’라고 말하면 ‘매니저에게 전화해야 해요 빠르게.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10074,202 +10074,202 @@ export const wordBank = [
     example: 'I need to call my manager today.',
     exampleKo: '매니저에게 전화해야 해요 오늘.',
     usageNuance:
-      "'call my manager today'는 '매니저에게 전화하다 (오늘)'라는 의미로, 전화나 메시지로 문의하거나 내용을 확인할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call my manager today는 ‘매니저에게 전화하다 (오늘)’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to call my manager today.’라고 말하면 ‘매니저에게 전화해야 해요 오늘.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0776-email-to',
     sourceId: 776,
-    phrase: 'email to',
+    phrase: 'email to A',
     meaningKo: '~에게 이메일을 보내다',
     category: 'Daily',
     level: 'A2',
     example: 'I emailed the form to HR.',
     exampleKo: '양식을 HR에 이메일로 보냈어요.',
     usageNuance:
-      "'email to'는 '어떤 대상이나 상황에 게 이메일을 보내다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'email to A는 ‘~에게 이메일을 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I emailed the form to HR.’라고 말하면 ‘양식을 HR에 이메일로 보냈어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0777-log-in-to',
     sourceId: 777,
-    phrase: 'log in to',
+    phrase: 'log in to A',
     meaningKo: '~에 로그인하다',
     category: 'Daily',
     level: 'A2',
     example: 'I can’t log in to my account.',
     exampleKo: '계정에 로그인할 수 없어요.',
     usageNuance:
-      "'log in to'는 '어떤 대상이나 상황에 로그인하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'log in to A는 ‘~에 로그인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I can’t log in to my account.’라고 말하면 ‘계정에 로그인할 수 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0778-message-about',
     sourceId: 778,
-    phrase: 'message about',
+    phrase: 'message about A',
     meaningKo: '~에 관해 메시지하다',
     category: 'Daily',
     level: 'A2',
     example: 'I messaged him about the roster.',
     exampleKo: '로스터에 관해 그에게 메시지했어요.',
     usageNuance:
-      "'message about'는 '어떤 대상이나 상황에 관해 메시지하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'message about A는 ‘~에 관해 메시지하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I messaged him about the roster.’라고 말하면 ‘로스터에 관해 그에게 메시지했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0779-sign-up-for',
     sourceId: 779,
-    phrase: 'sign up for',
+    phrase: 'sign up for A',
     meaningKo: '~에 등록하다',
     category: 'Daily',
     level: 'A2',
     example: 'I signed up for the induction.',
     exampleKo: '인덕션에 등록했어요.',
     usageNuance:
-      "'sign up for'는 '어떤 대상이나 상황에 등록하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'sign up for A는 ‘~에 등록하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I signed up for the induction.’라고 말하면 ‘인덕션에 등록했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0780-speak-with',
     sourceId: 780,
-    phrase: 'speak with',
+    phrase: 'speak with A',
     meaningKo: '~와 이야기하다',
     category: 'Daily',
     level: 'A2',
     example: 'Could I speak with Trish?',
     exampleKo: '트리시와 통화할 수 있을까요?',
     usageNuance:
-      "'speak with'는 '누군가와 이야기하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'speak with A는 ‘~와 이야기하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Could I speak with Trish?’라고 말하면 ‘트리시와 통화할 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0781-text-to',
     sourceId: 781,
-    phrase: 'text to',
+    phrase: 'text to A',
     meaningKo: '~에게 문자 보내다',
     category: 'Daily',
     level: 'A2',
     example: 'Can you text the address to me?',
     exampleKo: '주소를 문자로 보내주실 수 있나요?',
     usageNuance:
-      "'text to'는 '어떤 대상이나 상황에 게 문자 보내다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'text to A는 ‘~에게 문자 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Can you text the address to me?’라고 말하면 ‘주소를 문자로 보내주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0782-call-for',
     sourceId: 782,
-    phrase: 'call for',
+    phrase: 'call for A',
     meaningKo: '~을 요구하다 / 필요로 하다',
     category: 'Daily',
     level: 'B1',
     example: 'This situation calls for quick action.',
     exampleKo: '이 상황은 빠른 조치를 필요로 해요.',
     usageNuance:
-      "'call for'는 '무언가를 요구하다 / 필요로 하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'call for A는 ‘~을 요구하다 / 필요로 하다’라는 뜻이에요. 사람이나 대상을 위험한 상황에서 빼낼 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘This situation calls for quick action.’라고 말하면 ‘이 상황은 빠른 조치를 필요로 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0783-confirm-with',
     sourceId: 783,
-    phrase: 'confirm with',
+    phrase: 'confirm with A',
     meaningKo: '~에게 확인하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can you confirm with HR?',
     exampleKo: 'HR에 확인해줄 수 있나요?',
     usageNuance:
-      "'confirm with'는 '어떤 대상이나 상황에 게 확인하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'confirm with A는 ‘~에게 확인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Can you confirm with HR?’라고 말하면 ‘HR에 확인해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0784-register-for',
     sourceId: 784,
-    phrase: 'register for',
+    phrase: 'register for A',
     meaningKo: '~에 등록하다',
     category: 'Daily',
     level: 'B1',
     example: 'I registered for the course online.',
     exampleKo: '온라인으로 그 과정에 등록했어요.',
     usageNuance:
-      "'register for'는 '어떤 대상이나 상황에 등록하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'register for A는 ‘~에 등록하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I registered for the course online.’라고 말하면 ‘온라인으로 그 과정에 등록했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0785-reply-with',
     sourceId: 785,
-    phrase: 'reply with',
+    phrase: 'reply with A',
     meaningKo: '~로 답하다',
     category: 'Daily',
     level: 'B1',
     example: 'Please reply with your availability.',
     exampleKo: '가능한 시간을 답장으로 보내주세요.',
     usageNuance:
-      "'reply with'는 '어떤 곳이나 방법으로 답하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'reply with A는 ‘~로 답하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Please reply with your availability.’라고 말하면 ‘가능한 시간을 답장으로 보내주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0786-reschedule-for',
     sourceId: 786,
-    phrase: 'reschedule for',
+    phrase: 'reschedule for A',
     meaningKo: '~로 일정을 변경하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can we reschedule for tomorrow?',
     exampleKo: '내일로 일정을 바꿀 수 있을까요?',
     usageNuance:
-      "'reschedule for'는 '어떤 곳이나 방법으로 일정을 변경하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'reschedule for A는 ‘~로 일정을 변경하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Can we reschedule for tomorrow?’라고 말하면 ‘내일로 일정을 바꿀 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0787-reserve-for',
     sourceId: 787,
-    phrase: 'reserve for',
+    phrase: 'reserve for A',
     meaningKo: '~을 위해 예약하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can you reserve a room for me?',
     exampleKo: '방 하나 예약해주실 수 있나요?',
     usageNuance:
-      "'reserve for'는 '무언가를 위해 예약하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'reserve for A는 ‘~을 위해 예약하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Can you reserve a room for me?’라고 말하면 ‘방 하나 예약해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0788-subscribe-to',
     sourceId: 788,
-    phrase: 'subscribe to',
+    phrase: 'subscribe to A',
     meaningKo: '~을 구독하다',
     category: 'Daily',
     level: 'B1',
     example: 'I subscribed to the newsletter.',
     exampleKo: '뉴스레터를 구독했어요.',
     usageNuance:
-      "'subscribe to'는 '무언가를 구독하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'subscribe to A는 ‘~을 구독하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I subscribed to the newsletter.’라고 말하면 ‘뉴스레터를 구독했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0789-transfer-to',
     sourceId: 789,
-    phrase: 'transfer to',
+    phrase: 'transfer to A',
     meaningKo: '~에게/곳으로 연결하다',
     category: 'Daily',
     level: 'B1',
     example: 'Can you transfer me to HR?',
     exampleKo: 'HR로 연결해주실 수 있나요?',
     usageNuance:
-      "'transfer to'는 '어떤 대상이나 상황에 게/곳으로 연결하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'transfer to A는 ‘~에게/곳으로 연결하다’라는 뜻이에요. 기기, 사람, 정보, 시스템을 이어 붙일 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Can you transfer me to HR?’라고 말하면 ‘HR로 연결해주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0790-unsubscribe-from',
     sourceId: 790,
-    phrase: 'unsubscribe from',
+    phrase: 'unsubscribe from A',
     meaningKo: '~에서 구독 해지하다',
     category: 'Daily',
     level: 'B1',
     example: 'I unsubscribed from the emails.',
     exampleKo: '이메일 구독을 해지했어요.',
     usageNuance:
-      "'unsubscribe from'는 '어떤 대상이나 상황에 서 구독 해지하다'라는 뜻으로, 전화나 메시지로 문의하거나 내용을 확인할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'unsubscribe from A는 ‘~에서 구독 해지하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I unsubscribed from the emails.’라고 말하면 ‘이메일 구독을 해지했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10282,7 +10282,7 @@ export const wordBank = [
     example: 'Could you tell me more about the role?',
     exampleKo: '업무에 대해 더 알려주실 수 있나요?',
     usageNuance:
-      "'Could you tell me more about the role?'는 '업무에 대해 더 알려주실 수 있나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 직접적으로 요구하기보다 부드럽고 정중하게 들립니다.",
+      'Could you tell me more about the role?는 ‘업무에 대해 더 알려주실 수 있나요?’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Could you tell me more about the role?’라고 말하면 ‘업무에 대해 더 알려주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10295,7 +10295,7 @@ export const wordBank = [
     example: 'Do I need to bring anything?',
     exampleKo: '가져가야 할 것이 있나요?',
     usageNuance:
-      "'Do I need to bring anything?'는 '가져가야 할 것이 있나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'Do I need to bring anything?는 ‘가져가야 할 것이 있나요?’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Do I need to bring anything?’라고 말하면 ‘가져가야 할 것이 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10308,7 +10308,7 @@ export const wordBank = [
     example: 'How should I prepare?',
     exampleKo: '어떻게 준비하면 되나요?',
     usageNuance:
-      "'How should I prepare?'는 '어떻게 준비하면 되나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How should I prepare?는 ‘어떻게 준비하면 되나요?’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘How should I prepare?’라고 말하면 ‘어떻게 준비하면 되나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10321,7 +10321,7 @@ export const wordBank = [
     example: 'I can adapt quickly.',
     exampleKo: '빠르게 적응할 수 있습니다.',
     usageNuance:
-      "'I can adapt quickly.'는 '빠르게 적응할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can adapt quickly.는 ‘빠르게 적응할 수 있어요’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. 예문처럼 ‘I can adapt quickly.’라고 말하면 ‘빠르게 적응할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10334,7 +10334,7 @@ export const wordBank = [
     example: 'I can bring my documents.',
     exampleKo: '필요한 서류를 가져갈 수 있습니다.',
     usageNuance:
-      "'I can bring my documents.'는 '서류를 가져갈 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can bring my documents.는 ‘서류를 가져갈 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can bring my documents.’라고 말하면 ‘필요한 서류를 가져갈 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10347,7 +10347,7 @@ export const wordBank = [
     example: 'I can come in for a trial.',
     exampleKo: '트라이얼 근무를 하러 갈 수 있습니다.',
     usageNuance:
-      "'I can come in for a trial.'는 '트라이얼 근무를 하러 갈 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can come in for a trial.는 ‘트라이얼 근무를 하러 갈 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can come in for a trial.’라고 말하면 ‘트라이얼 근무를 하러 갈 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10360,7 +10360,7 @@ export const wordBank = [
     example: 'I can communicate in basic English.',
     exampleKo: '기본적인 영어 소통이 가능합니다.',
     usageNuance:
-      "'I can communicate in basic English.'는 '기본적인 영어 소통이 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can communicate in basic English.는 ‘기본적인 영어 소통이 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can communicate in basic English.’라고 말하면 ‘기본적인 영어 소통이 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10373,7 +10373,7 @@ export const wordBank = [
     example: 'I can commute by bus.',
     exampleKo: '버스로 출퇴근할 수 있습니다.',
     usageNuance:
-      "'I can commute by bus.'는 '버스로 출퇴근할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can commute by bus.는 ‘버스로 출퇴근할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can commute by bus.’라고 말하면 ‘버스로 출퇴근할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10386,7 +10386,7 @@ export const wordBank = [
     example: 'I can complete the induction.',
     exampleKo: '오리엔테이션을 완료할 수 있습니다.',
     usageNuance:
-      "'I can complete the induction.'는 '오리엔테이션을 완료할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can complete the induction.는 ‘오리엔테이션을 완료할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can complete the induction.’라고 말하면 ‘오리엔테이션을 완료할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10399,7 +10399,7 @@ export const wordBank = [
     example: 'I can follow instructions carefully.',
     exampleKo: '지시를 꼼꼼히 따를 수 있습니다.',
     usageNuance:
-      "'I can follow instructions carefully.'는 '지시를 꼼꼼히 따를 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can follow instructions carefully.는 ‘지시를 꼼꼼히 따를 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can follow instructions carefully.’라고 말하면 ‘지시를 꼼꼼히 따를 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10412,7 +10412,7 @@ export const wordBank = [
     example: 'I can follow safety rules.',
     exampleKo: '안전 규칙을 따를 수 있습니다.',
     usageNuance:
-      "'I can follow safety rules.'는 '안전 규칙을 따를 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can follow safety rules.는 ‘안전 규칙을 따를 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can follow safety rules.’라고 말하면 ‘안전 규칙을 따를 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10425,7 +10425,7 @@ export const wordBank = [
     example: 'I can handle basic tasks.',
     exampleKo: '기본 업무를 처리할 수 있습니다.',
     usageNuance:
-      "'I can handle basic tasks.'는 '기본 업무를 처리할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can handle basic tasks.는 ‘기본 업무를 처리할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can handle basic tasks.’라고 말하면 ‘기본 업무를 처리할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10438,7 +10438,7 @@ export const wordBank = [
     example: 'I can lift heavy items safely.',
     exampleKo: '무거운 물건을 안전하게 들 수 있습니다.',
     usageNuance:
-      "'I can lift heavy items safely.'는 '무거운 물건을 안전하게 들 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can lift heavy items safely.는 ‘무거운 물건을 안전하게 들 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can lift heavy items safely.’라고 말하면 ‘무거운 물건을 안전하게 들 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10451,7 +10451,7 @@ export const wordBank = [
     example: 'I can provide my bank details.',
     exampleKo: '은행 정보를 제공할 수 있습니다.',
     usageNuance:
-      "'I can provide my bank details.'는 '은행 정보를 제공할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can provide my bank details.는 ‘은행 정보를 제공할 수 있어요’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. 예문처럼 ‘I can provide my bank details.’라고 말하면 ‘은행 정보를 제공할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10464,7 +10464,7 @@ export const wordBank = [
     example: 'I can provide references.',
     exampleKo: '추천인을 제공할 수 있습니다.',
     usageNuance:
-      "'I can provide references.'는 '추천인을 제공할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can provide references.는 ‘추천인을 제공할 수 있어요’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. 예문처럼 ‘I can provide references.’라고 말하면 ‘추천인을 제공할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10477,7 +10477,7 @@ export const wordBank = [
     example: 'I can send my resume by email.',
     exampleKo: '이메일로 이력서를 보낼 수 있습니다.',
     usageNuance:
-      "'I can send my resume.'는 '이력서를 보낼 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can send my resume.는 ‘이력서를 보낼 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can send my resume by email.’라고 말하면 ‘이메일로 이력서를 보낼 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10490,7 +10490,7 @@ export const wordBank = [
     example: 'I can start with basic duties.',
     exampleKo: '기본 업무부터 시작할 수 있습니다.',
     usageNuance:
-      "'I can start with basic duties.'는 '기본 업무부터 시작할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can start with basic duties.는 ‘기본 업무부터 시작할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can start with basic duties.’라고 말하면 ‘기본 업무부터 시작할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10503,7 +10503,7 @@ export const wordBank = [
     example: 'I can work afternoon shifts.',
     exampleKo: '오후 근무가 가능합니다.',
     usageNuance:
-      "'I can work afternoon shifts.'는 '오후 근무가 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work afternoon shifts.는 ‘오후 근무가 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work afternoon shifts.’라고 말하면 ‘오후 근무가 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10516,7 +10516,7 @@ export const wordBank = [
     example: 'I can work full-time.',
     exampleKo: '풀타임으로 일할 수 있습니다.',
     usageNuance:
-      "'I can work full-time.'는 '풀타임으로 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work full-time.는 ‘풀타임으로 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work full-time.’라고 말하면 ‘풀타임으로 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10529,7 +10529,7 @@ export const wordBank = [
     example: 'I can work independently.',
     exampleKo: '혼자서도 일할 수 있습니다.',
     usageNuance:
-      "'I can work independently.'는 '혼자서도 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work independently.는 ‘혼자서도 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work independently.’라고 말하면 ‘혼자서도 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10542,7 +10542,7 @@ export const wordBank = [
     example: 'I can work legally in Australia.',
     exampleKo: '호주에서 합법적으로 일할 수 있습니다.',
     usageNuance:
-      "'I can work legally in Australia.'는 '호주에서 합법적으로 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work legally in Australia.는 ‘호주에서 합법적으로 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work legally in Australia.’라고 말하면 ‘호주에서 합법적으로 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10555,7 +10555,7 @@ export const wordBank = [
     example: 'I can work morning shifts.',
     exampleKo: '오전 근무가 가능합니다.',
     usageNuance:
-      "'I can work morning shifts.'는 '오전 근무가 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work morning shifts.는 ‘오전 근무가 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work morning shifts.’라고 말하면 ‘오전 근무가 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10568,7 +10568,7 @@ export const wordBank = [
     example: 'I can work night shifts.',
     exampleKo: '야간 근무가 가능합니다.',
     usageNuance:
-      "'I can work night shifts.'는 '야간 근무가 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work night shifts.는 ‘야간 근무가 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work night shifts.’라고 말하면 ‘야간 근무가 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10581,7 +10581,7 @@ export const wordBank = [
     example: 'I can work part-time.',
     exampleKo: '파트타임으로 일할 수 있습니다.',
     usageNuance:
-      "'I can work part-time.'는 '파트타임으로 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I can work part-time.는 ‘파트타임으로 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can work part-time.’라고 말하면 ‘파트타임으로 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10594,7 +10594,7 @@ export const wordBank = [
     example: 'I have a valid visa.',
     exampleKo: '유효한 비자가 있습니다.',
     usageNuance:
-      "'I have a valid visa.'는 '유효한 비자가 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have a valid visa.는 ‘유효한 비자가 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I have a valid visa.’라고 말하면 ‘유효한 비자가 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10607,7 +10607,7 @@ export const wordBank = [
     example: 'I have experience in customer service.',
     exampleKo: '고객 응대 경험이 있습니다.',
     usageNuance:
-      "'I have experience in customer service.'는 '고객 응대 경험이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have experience in customer service.는 ‘고객 응대 경험이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I have experience in customer service.’라고 말하면 ‘고객 응대 경험이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10620,7 +10620,7 @@ export const wordBank = [
     example: 'I have experience working in a team.',
     exampleKo: '팀으로 일한 경험이 있습니다.',
     usageNuance:
-      "'I have experience working in a team.'는 '팀으로 일한 경험이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have experience working in a team.는 ‘팀으로 일한 경험이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I have experience working in a team.’라고 말하면 ‘팀으로 일한 경험이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10633,7 +10633,7 @@ export const wordBank = [
     example: 'I have my own transport.',
     exampleKo: '자차가 있습니다.',
     usageNuance:
-      "'I have my own transport.'는 '자차가 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I have my own transport.는 ‘자차가 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I have my own transport.’라고 말하면 ‘자차가 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10646,7 +10646,7 @@ export const wordBank = [
     example: 'I look forward to hearing from you.',
     exampleKo: '연락 기다리겠습니다.',
     usageNuance:
-      "'I look forward to hearing from you.'는 '연락 기다리겠습니다'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I look forward to hearing from you.는 ‘연락 기다리겠습니다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I look forward to hearing from you.’라고 말하면 ‘연락 기다리겠습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10659,7 +10659,7 @@ export const wordBank = [
     example: 'I work well with others.',
     exampleKo: '다른 사람들과 잘 협업합니다.',
     usageNuance:
-      "'I work well with others.'는 '다른 사람들과 잘 일해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I work well with others.는 ‘다른 사람들과 잘 일해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I work well with others.’라고 말하면 ‘다른 사람들과 잘 협업합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10672,7 +10672,7 @@ export const wordBank = [
     example: 'Is training provided?',
     exampleKo: '교육이 제공되나요?',
     usageNuance:
-      "'Is training provided?'는 '교육이 제공되나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is training provided?는 ‘교육이 제공되나요?’라는 뜻이에요. 자료, 도움, 정보, 장비를 주는 상황에서 써요. 예문처럼 ‘Is training provided?’라고 말하면 ‘교육이 제공되나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10685,7 +10685,7 @@ export const wordBank = [
     example: 'I’d like to gain more experience.',
     exampleKo: '경험을 더 쌓고 싶습니다.',
     usageNuance:
-      "'I’d like to gain more experience.'는 '경험을 더 쌓고 싶어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’d like to gain more experience.는 ‘경험을 더 쌓고 싶어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’d like to gain more experience.’라고 말하면 ‘경험을 더 쌓고 싶습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10698,7 +10698,7 @@ export const wordBank = [
     example: 'I’m a quick learner.',
     exampleKo: '저는 빨리 배우는 편입니다.',
     usageNuance:
-      "'I’m a quick learner.'는 '빨리 배우는 편이에요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m a quick learner.는 ‘빨리 배우는 편이에요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m a quick learner.’라고 말하면 ‘저는 빨리 배우는 편입니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10711,7 +10711,7 @@ export const wordBank = [
     example: 'I’m available for a trial shift.',
     exampleKo: '트라이얼 근무가 가능합니다.',
     usageNuance:
-      "'I’m available for a trial shift.'는 '트라이얼 근무가 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available for a trial shift.는 ‘트라이얼 근무가 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m available for a trial shift.’라고 말하면 ‘트라이얼 근무가 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10724,7 +10724,7 @@ export const wordBank = [
     example: 'I’m available for an interview this week.',
     exampleKo: '이번 주 면접 가능합니다.',
     usageNuance:
-      "'I’m available for an interview this week.'는 '이번 주 면접 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available for an interview this week.는 ‘이번 주 면접 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m available for an interview this week.’라고 말하면 ‘이번 주 면접 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10737,7 +10737,7 @@ export const wordBank = [
     example: 'I’m available from next week.',
     exampleKo: '다음 주부터 가능합니다.',
     usageNuance:
-      "'I’m available from next week.'는 '다음 주부터 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available from next week.는 ‘다음 주부터 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m available from next week.’라고 말하면 ‘다음 주부터 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10750,7 +10750,7 @@ export const wordBank = [
     example: 'I’m available on weekends.',
     exampleKo: '주말에 가능합니다.',
     usageNuance:
-      "'I’m available on weekends.'는 '주말에 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available on weekends.는 ‘주말에 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m available on weekends.’라고 말하면 ‘주말에 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10763,7 +10763,7 @@ export const wordBank = [
     example: 'I’m available to start immediately.',
     exampleKo: '바로 시작할 수 있습니다.',
     usageNuance:
-      "'I’m available to start immediately.'는 '바로 시작할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m available to start immediately.는 ‘바로 시작할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m available to start immediately.’라고 말하면 ‘바로 시작할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10776,7 +10776,7 @@ export const wordBank = [
     example: 'I’m comfortable standing for long hours.',
     exampleKo: '오래 서서 일하는 것도 괜찮습니다.',
     usageNuance:
-      "'I’m comfortable standing for long hours.'는 '오래 서서 일하는 것도 괜찮아요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m comfortable standing for long hours.는 ‘오래 서서 일하는 것도 괜찮아요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m comfortable standing for long hours.’라고 말하면 ‘오래 서서 일하는 것도 괜찮습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10789,7 +10789,7 @@ export const wordBank = [
     example: 'I’m comfortable working under pressure.',
     exampleKo: '압박이 있어도 일할 수 있습니다.',
     usageNuance:
-      "'I’m comfortable working under pressure.'는 '압박 속에서도 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m comfortable working under pressure.는 ‘압박 속에서도 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m comfortable working under pressure.’라고 말하면 ‘압박이 있어도 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10802,7 +10802,7 @@ export const wordBank = [
     example: 'I’m currently on a working holiday visa.',
     exampleKo: '현재 워킹홀리데이 비자를 가지고 있습니다.',
     usageNuance:
-      "'I’m currently on a working holiday visa.'는 '워킹홀리데이 비자를 가지고 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m currently on a working holiday visa.는 ‘워킹홀리데이 비자를 가지고 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m currently on a working holiday visa.’라고 말하면 ‘현재 워킹홀리데이 비자를 가지고 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10815,7 +10815,7 @@ export const wordBank = [
     example: 'I’m detail-oriented.',
     exampleKo: '꼼꼼한 편입니다.',
     usageNuance:
-      "'I’m detail-oriented.'는 '꼼꼼한 편이에요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m detail-oriented.는 ‘꼼꼼한 편이에요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m detail-oriented.’라고 말하면 ‘꼼꼼한 편입니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10828,7 +10828,7 @@ export const wordBank = [
     example: 'I’m flexible with my schedule.',
     exampleKo: '일정 조정이 가능합니다.',
     usageNuance:
-      "'I’m flexible with my schedule.'는 '일정 조정이 가능해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m flexible with my schedule.는 ‘일정 조정이 가능해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m flexible with my schedule.’라고 말하면 ‘일정 조정이 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10841,7 +10841,7 @@ export const wordBank = [
     example: 'I’m good at communicating with people.',
     exampleKo: '사람들과 소통을 잘하는 편입니다.',
     usageNuance:
-      "'I’m good at communicating with people.'는 '사람들과 소통을 잘해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m good at communicating with people.는 ‘사람들과 소통을 잘해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m good at communicating with people.’라고 말하면 ‘사람들과 소통을 잘하는 편입니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10854,7 +10854,7 @@ export const wordBank = [
     example: 'I’m good at staying organized.',
     exampleKo: '정리 정돈을 잘하는 편입니다.',
     usageNuance:
-      "'I’m good at staying organized.'는 '정리 정돈을 잘해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m good at staying organized.는 ‘정리 정돈을 잘해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m good at staying organized.’라고 말하면 ‘정리 정돈을 잘하는 편입니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10867,7 +10867,7 @@ export const wordBank = [
     example: 'I’m happy to work flexible hours.',
     exampleKo: '유동적인 시간에 일할 수 있습니다.',
     usageNuance:
-      "'I’m happy to work flexible hours.'는 '유동적인 시간에 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m happy to work flexible hours.는 ‘유동적인 시간에 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m happy to work flexible hours.’라고 말하면 ‘유동적인 시간에 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10880,7 +10880,7 @@ export const wordBank = [
     example: 'I’m improving my English every day.',
     exampleKo: '매일 영어를 늘리고 있습니다.',
     usageNuance:
-      "'I’m improving my English every day.'는 '매일 영어를 늘리고 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m improving my English every day.는 ‘매일 영어를 늘리고 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m improving my English every day.’라고 말하면 ‘매일 영어를 늘리고 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10893,7 +10893,7 @@ export const wordBank = [
     example: 'I’m interested in joining your team.',
     exampleKo: '팀에 합류하는 데 관심이 있습니다.',
     usageNuance:
-      "'I’m interested in joining your team.'는 '팀에 합류하고 싶어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m interested in joining your team.는 ‘팀에 합류하고 싶어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m interested in joining your team.’라고 말하면 ‘팀에 합류하는 데 관심이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10906,7 +10906,7 @@ export const wordBank = [
     example: 'I’m interested in this role.',
     exampleKo: '이 포지션에 관심이 있습니다.',
     usageNuance:
-      "'I’m interested in this role.'는 '이 포지션에 관심이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m interested in this role.는 ‘이 포지션에 관심이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m interested in this role.’라고 말하면 ‘이 포지션에 관심이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10919,7 +10919,7 @@ export const wordBank = [
     example: 'I’m keen to learn.',
     exampleKo: '배우려는 의지가 있습니다.',
     usageNuance:
-      "'I’m keen to learn.'는 '배우려는 의지가 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m keen to learn.는 ‘배우려는 의지가 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m keen to learn.’라고 말하면 ‘배우려는 의지가 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10932,7 +10932,7 @@ export const wordBank = [
     example: 'I’m keen to work here.',
     exampleKo: '이곳에서 일하고 싶습니다.',
     usageNuance:
-      "'I’m keen to work here.'는 '여기서 일하고 싶어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m keen to work here.는 ‘여기서 일하고 싶어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m keen to work here.’라고 말하면 ‘이곳에서 일하고 싶습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10945,7 +10945,7 @@ export const wordBank = [
     example: 'I’m looking for a long-term position.',
     exampleKo: '장기 근무 자리를 찾고 있습니다.',
     usageNuance:
-      "'I’m looking for a long-term position.'는 '장기 근무 자리를 찾고 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m looking for a long-term position.는 ‘장기 근무 자리를 찾고 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m looking for a long-term position.’라고 말하면 ‘장기 근무 자리를 찾고 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10958,7 +10958,7 @@ export const wordBank = [
     example: 'I’m looking for stable work.',
     exampleKo: '안정적인 일을 찾고 있습니다.',
     usageNuance:
-      "'I’m looking for stable work.'는 '안정적인 일을 찾고 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m looking for stable work.는 ‘안정적인 일을 찾고 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m looking for stable work.’라고 말하면 ‘안정적인 일을 찾고 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10971,7 +10971,7 @@ export const wordBank = [
     example: 'I’m motivated to work.',
     exampleKo: '일할 의욕이 있습니다.',
     usageNuance:
-      "'I’m motivated to work.'는 '일할 의욕이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m motivated to work.는 ‘일할 의욕이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m motivated to work.’라고 말하면 ‘일할 의욕이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10984,7 +10984,7 @@ export const wordBank = [
     example: 'I’m not afraid of hard work.',
     exampleKo: '힘든 일을 피하지 않습니다.',
     usageNuance:
-      "'I’m not afraid of hard work.'는 '힘든 일을 피하지 않아요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not afraid of hard work.는 ‘힘든 일을 피하지 않아요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m not afraid of hard work.’라고 말하면 ‘힘든 일을 피하지 않습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -10997,7 +10997,7 @@ export const wordBank = [
     example: 'I’m okay with repetitive tasks.',
     exampleKo: '반복 업무도 괜찮습니다.',
     usageNuance:
-      "'I’m okay with repetitive tasks.'는 '반복 업무도 괜찮아요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m okay with repetitive tasks.는 ‘반복 업무도 괜찮아요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m okay with repetitive tasks.’라고 말하면 ‘반복 업무도 괜찮습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11010,7 +11010,7 @@ export const wordBank = [
     example: 'I’m open to training.',
     exampleKo: '교육을 받을 의향이 있습니다.',
     usageNuance:
-      "'I’m open to training.'는 '교육을 받을 의향이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m open to training.는 ‘교육을 받을 의향이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m open to training.’라고 말하면 ‘교육을 받을 의향이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11023,7 +11023,7 @@ export const wordBank = [
     example: 'I’m ready for an interview.',
     exampleKo: '면접 볼 준비가 되어 있습니다.',
     usageNuance:
-      "'I’m ready for an interview.'는 '면접 볼 준비가 되어 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m ready for an interview.는 ‘면접 볼 준비가 되어 있어요’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘I’m ready for an interview.’라고 말하면 ‘면접 볼 준비가 되어 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11036,7 +11036,7 @@ export const wordBank = [
     example: 'I’m ready to learn the job.',
     exampleKo: '업무를 배울 준비가 되어 있습니다.',
     usageNuance:
-      "'I’m ready to learn the job.'는 '업무를 배울 준비가 되어 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m ready to learn the job.는 ‘업무를 배울 준비가 되어 있어요’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘I’m ready to learn the job.’라고 말하면 ‘업무를 배울 준비가 되어 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11049,7 +11049,7 @@ export const wordBank = [
     example: 'I’m reliable and punctual.',
     exampleKo: '저는 믿을 수 있고 시간을 잘 지킵니다.',
     usageNuance:
-      "'I’m reliable and punctual.'는 '믿을 수 있고 시간을 잘 지켜요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m reliable and punctual.는 ‘믿을 수 있고 시간을 잘 지켜요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m reliable and punctual.’라고 말하면 ‘저는 믿을 수 있고 시간을 잘 지킵니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11062,7 +11062,7 @@ export const wordBank = [
     example: 'I’m safety-conscious.',
     exampleKo: '안전을 중요하게 생각합니다.',
     usageNuance:
-      "'I’m safety-conscious.'는 '안전을 중요하게 생각해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m safety-conscious.는 ‘안전을 중요하게 생각해요’라는 뜻이에요. 아이디어, 계획, 선택지에 대해 생각하거나 의견을 말할 때 써요. 예문처럼 ‘I’m safety-conscious.’라고 말하면 ‘안전을 중요하게 생각합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11075,7 +11075,7 @@ export const wordBank = [
     example: 'I’m used to physical work.',
     exampleKo: '몸을 쓰는 일에 익숙합니다.',
     usageNuance:
-      "'I’m used to physical work.'는 '몸을 쓰는 일에 익숙해요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m used to physical work.는 ‘몸을 쓰는 일에 익숙해요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m used to physical work.’라고 말하면 ‘몸을 쓰는 일에 익숙합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11088,7 +11088,7 @@ export const wordBank = [
     example: 'I’m willing to learn from others.',
     exampleKo: '다른 사람에게 배울 의향이 있습니다.',
     usageNuance:
-      "'I’m willing to learn from others.'는 '다른 사람에게 배울 의향이 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m willing to learn from others.는 ‘다른 사람에게 배울 의향이 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m willing to learn from others.’라고 말하면 ‘다른 사람에게 배울 의향이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11101,7 +11101,7 @@ export const wordBank = [
     example: 'I’m willing to work weekends.',
     exampleKo: '주말 근무도 가능합니다.',
     usageNuance:
-      "'I’m willing to work weekends.'는 '주말 근무도 할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m willing to work weekends.는 ‘주말 근무도 할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m willing to work weekends.’라고 말하면 ‘주말 근무도 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11114,7 +11114,7 @@ export const wordBank = [
     example: 'My visa allows me to work.',
     exampleKo: '제 비자로 근무할 수 있습니다.',
     usageNuance:
-      "'My visa allows me to work.'는 '제 비자로 일할 수 있어요'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'My visa allows me to work.는 ‘제 비자로 일할 수 있어요’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘My visa allows me to work.’라고 말하면 ‘제 비자로 근무할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11127,7 +11127,7 @@ export const wordBank = [
     example: 'Thank you for the opportunity.',
     exampleKo: '기회를 주셔서 감사합니다.',
     usageNuance:
-      "'Thank you for the opportunity.'는 '기회를 주셔서 감사합니다'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thank you for the opportunity.는 ‘기회를 주셔서 감사합니다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Thank you for the opportunity.’라고 말하면 ‘기회를 주셔서 감사합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11140,7 +11140,7 @@ export const wordBank = [
     example: 'What are the working hours?',
     exampleKo: '근무 시간이 어떻게 되나요?',
     usageNuance:
-      "'What are the working hours?'는 '근무 시간이 어떻게 되나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What are the working hours?는 ‘근무 시간이 어떻게 되나요?’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘What are the working hours?’라고 말하면 ‘근무 시간이 어떻게 되나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11153,7 +11153,7 @@ export const wordBank = [
     example: 'What would my main duties be?',
     exampleKo: '제 주요 업무가 무엇인가요?',
     usageNuance:
-      "'What would my main duties be?'는 '주요 업무가 무엇인가요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What would my main duties be?는 ‘주요 업무가 무엇인가요?’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘What would my main duties be?’라고 말하면 ‘제 주요 업무가 무엇인가요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11166,280 +11166,280 @@ export const wordBank = [
     example: 'When can I start?',
     exampleKo: '언제 시작할 수 있나요?',
     usageNuance:
-      "'When can I start?'는 '언제 시작할 수 있나요?'라는 의미로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'When can I start?는 ‘언제 시작할 수 있나요?’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘When can I start?’라고 말하면 ‘언제 시작할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0860-be-available-for',
     sourceId: 860,
-    phrase: 'be available for',
+    phrase: 'be available for A',
     meaningKo: '~에 가능하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m available for weekend shifts.',
     exampleKo: '주말 근무 가능합니다.',
     usageNuance:
-      "'be available for'는 '어떤 대상이나 상황에 가능하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be available for A는 ‘~에 가능하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m available for weekend shifts.’라고 말하면 ‘주말 근무 가능합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0861-be-good-at',
     sourceId: 861,
-    phrase: 'be good at',
+    phrase: 'be good at A',
     meaningKo: '~을 잘하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m good at following instructions.',
     exampleKo: '지시를 따르는 것을 잘합니다.',
     usageNuance:
-      "'be good at'는 '무언가를 잘하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be good at A는 ‘~을 잘하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I’m good at following instructions.’라고 말하면 ‘지시를 따르는 것을 잘합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0862-be-interested-in',
     sourceId: 862,
-    phrase: 'be interested in',
+    phrase: 'be interested in A',
     meaningKo: '~에 관심이 있다',
     category: 'Work',
     level: 'A2',
     example: 'I’m interested in this position.',
     exampleKo: '이 포지션에 관심이 있습니다.',
     usageNuance:
-      "'be interested in'는 '어떤 대상이나 상황에 관심이 있다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be interested in A는 ‘~에 관심이 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I’m interested in this position.’라고 말하면 ‘이 포지션에 관심이 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0863-be-proud-of',
     sourceId: 863,
-    phrase: 'be proud of',
+    phrase: 'be proud of A',
     meaningKo: '~을 자랑스러워하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m proud of my work ethic.',
     exampleKo: '제 근무 태도를 자랑스럽게 생각합니다.',
     usageNuance:
-      "'be proud of'는 '무언가를 자랑스러워하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be proud of A는 ‘~을 자랑스러워하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m proud of my work ethic.’라고 말하면 ‘제 근무 태도를 자랑스럽게 생각합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0864-be-ready-for',
     sourceId: 864,
-    phrase: 'be ready for',
+    phrase: 'be ready for A',
     meaningKo: '~할 준비가 되다',
     category: 'Work',
     level: 'A2',
     example: 'I’m ready for training.',
     exampleKo: '교육 받을 준비가 되어 있습니다.',
     usageNuance:
-      "'be ready for'는 '무언가할 준비가 되다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be ready for A는 ‘~할 준비가 되다’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. A 자리에는 interview, trip, test처럼 준비하는 일을 넣으면 돼요. 예문처럼 ‘I’m ready for training.’라고 말하면 ‘교육 받을 준비가 되어 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0865-be-willing-to',
     sourceId: 865,
-    phrase: 'be willing to',
+    phrase: 'be willing to A',
     meaningKo: '기꺼이 ~하다',
     category: 'Work',
     level: 'A2',
     example: 'I’m willing to learn quickly.',
     exampleKo: '빠르게 배울 의지가 있습니다.',
     usageNuance:
-      "'be willing to'는 '기꺼이 ~하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be willing to A는 ‘기꺼이 ~하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m willing to learn quickly.’라고 말하면 ‘빠르게 배울 의지가 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0866-be-committed-to',
     sourceId: 866,
-    phrase: 'be committed to',
+    phrase: 'be committed to A',
     meaningKo: '~에 전념하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m committed to working hard.',
     exampleKo: '열심히 일하는 데 전념하겠습니다.',
     usageNuance:
-      "'be committed to'는 '어떤 대상이나 상황에 전념하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be committed to A는 ‘~에 전념하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m committed to working hard.’라고 말하면 ‘열심히 일하는 데 전념하겠습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0867-be-confident-in',
     sourceId: 867,
-    phrase: 'be confident in',
+    phrase: 'be confident in A',
     meaningKo: '~에 자신 있다',
     category: 'Work',
     level: 'B1',
     example: 'I’m confident in my communication skills.',
     exampleKo: '제 의사소통 능력에 자신 있습니다.',
     usageNuance:
-      "'be confident in'는 '어떤 대상이나 상황에 자신 있다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be confident in A는 ‘~에 자신 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I’m confident in my communication skills.’라고 말하면 ‘제 의사소통 능력에 자신 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0868-be-familiar-with',
     sourceId: 868,
-    phrase: 'be familiar with',
+    phrase: 'be familiar with A',
     meaningKo: '~에 익숙하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m familiar with basic safety rules.',
     exampleKo: '기본 안전 규칙에 익숙합니다.',
     usageNuance:
-      "'be familiar with'는 '어떤 대상이나 상황에 익숙하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be familiar with A는 ‘~에 익숙하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m familiar with basic safety rules.’라고 말하면 ‘기본 안전 규칙에 익숙합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0869-be-flexible-with',
     sourceId: 869,
-    phrase: 'be flexible with',
+    phrase: 'be flexible with A',
     meaningKo: '~에 유연하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m flexible with working hours.',
     exampleKo: '근무 시간에 유연하게 맞출 수 있어요.',
     usageNuance:
-      "'be flexible with'는 '어떤 대상이나 상황에 유연하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be flexible with A는 ‘~에 유연하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m flexible with working hours.’라고 말하면 ‘근무 시간에 유연하게 맞출 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0870-be-keen-on',
     sourceId: 870,
-    phrase: 'be keen on',
+    phrase: 'be keen on A',
     meaningKo: '~에 관심이 많다',
     category: 'Work',
     level: 'B1',
     example: 'I’m keen on learning new skills.',
     exampleKo: '새로운 기술을 배우는 데 관심이 많습니다.',
     usageNuance:
-      "'be keen on'는 '어떤 대상이나 상황에 관심이 많다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be keen on A는 ‘~에 관심이 많다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I’m keen on learning new skills.’라고 말하면 ‘새로운 기술을 배우는 데 관심이 많습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0871-be-known-for',
     sourceId: 871,
-    phrase: 'be known for',
+    phrase: 'be known for A',
     meaningKo: '~로 알려져 있다',
     category: 'Work',
     level: 'B1',
     example: 'I’m known for being punctual.',
     exampleKo: '저는 시간을 잘 지키는 사람으로 알려져 있어요.',
     usageNuance:
-      "'be known for'는 '어떤 곳이나 방법으로 알려져 있다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be known for A는 ‘~로 알려져 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m known for being punctual.’라고 말하면 ‘저는 시간을 잘 지키는 사람으로 알려져 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0872-interview-for',
     sourceId: 872,
-    phrase: 'interview for',
+    phrase: 'interview for A',
     meaningKo: '~ 면접을 보다',
     category: 'Work',
     level: 'B1',
     example: 'I’m interviewing for a kitchen hand role.',
     exampleKo: '주방 보조 역할 면접을 보고 있어요.',
     usageNuance:
-      "'interview for'는 '무언가 면접을 보다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'interview for A는 ‘~ 면접을 보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m interviewing for a kitchen hand role.’라고 말하면 ‘주방 보조 역할 면접을 보고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0873-learn-about',
     sourceId: 873,
-    phrase: 'learn about',
+    phrase: 'learn about A',
     meaningKo: '~에 대해 배우다',
     category: 'Work',
     level: 'A2',
     example: 'I’d like to learn more about the role.',
     exampleKo: '그 역할에 대해 더 배우고 싶어요.',
     usageNuance:
-      "'learn about'는 '어떤 것에 대해 배우다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'learn about A는 ‘~에 대해 배우다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’d like to learn more about the role.’라고 말하면 ‘그 역할에 대해 더 배우고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0874-start-with',
     sourceId: 874,
-    phrase: 'start with',
+    phrase: 'start with A',
     meaningKo: '~부터 시작하다',
     category: 'Work',
     level: 'A2',
     example: 'I can start with basic tasks.',
     exampleKo: '기본적인 업무부터 시작할 수 있어요.',
     usageNuance:
-      "'start with'는 '어떤 시점이나 장소부터 시작하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'start with A는 ‘~부터 시작하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I can start with basic tasks.’라고 말하면 ‘기본적인 업무부터 시작할 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0875-be-based-on',
     sourceId: 875,
-    phrase: 'be based on',
+    phrase: 'be based on A',
     meaningKo: '~에 기반하다',
     category: 'Work',
     level: 'B1',
     example: 'My answer is based on my experience.',
     exampleKo: '제 답변은 제 경험을 바탕으로 합니다.',
     usageNuance:
-      "'be based on'는 '어떤 대상이나 상황에 기반하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be based on A는 ‘~에 기반하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘My answer is based on my experience.’라고 말하면 ‘제 답변은 제 경험을 바탕으로 합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0876-be-responsible-for',
     sourceId: 876,
-    phrase: 'be responsible for',
+    phrase: 'be responsible for A',
     meaningKo: '~을 담당하다',
     category: 'Work',
     level: 'B1',
     example: 'I was responsible for cleaning rooms.',
     exampleKo: '객실 청소를 담당했어요.',
     usageNuance:
-      "'be responsible for'는 '무언가를 담당하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be responsible for A는 ‘~을 담당하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I was responsible for cleaning rooms.’라고 말하면 ‘객실 청소를 담당했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0877-be-suitable-for',
     sourceId: 877,
-    phrase: 'be suitable for',
+    phrase: 'be suitable for A',
     meaningKo: '~에 적합하다',
     category: 'Work',
     level: 'B1',
     example: 'I think I’m suitable for this role.',
     exampleKo: '제가 이 역할에 적합하다고 생각합니다.',
     usageNuance:
-      "'be suitable for'는 '어떤 대상이나 상황에 적합하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be suitable for A는 ‘~에 적합하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I think I’m suitable for this role.’라고 말하면 ‘제가 이 역할에 적합하다고 생각합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0878-qualify-for',
     sourceId: 878,
-    phrase: 'qualify for',
+    phrase: 'qualify for A',
     meaningKo: '~의 자격이 있다',
     category: 'Work',
     level: 'B1',
     example: 'I qualify for this visa.',
     exampleKo: '저는 이 비자 자격이 있어요.',
     usageNuance:
-      "'qualify for'는 '무언가의 자격이 있다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'qualify for A는 ‘~의 자격이 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I qualify for this visa.’라고 말하면 ‘저는 이 비자 자격이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0879-train-for',
     sourceId: 879,
-    phrase: 'train for',
+    phrase: 'train for A',
     meaningKo: '~을 위해 훈련하다',
     category: 'Work',
     level: 'B1',
     example: 'I trained for this role last month.',
     exampleKo: '지난달 이 역할을 위해 교육을 받았어요.',
     usageNuance:
-      "'train for'는 '무언가를 위해 훈련하다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'train for A는 ‘~을 위해 훈련하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I trained for this role last month.’라고 말하면 ‘지난달 이 역할을 위해 교육을 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0880-be-capable-of',
     sourceId: 880,
-    phrase: 'be capable of',
+    phrase: 'be capable of A',
     meaningKo: '~할 능력이 있다',
     category: 'Work',
     level: 'B2',
     example: 'I’m capable of working under pressure.',
     exampleKo: '압박 속에서도 일할 수 있습니다.',
     usageNuance:
-      "'be capable of'는 '무언가할 능력이 있다'라는 뜻으로, 면접이나 구직 상황에서 가능 여부, 경험, 의지를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be capable of A는 ‘~할 능력이 있다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m capable of working under pressure.’라고 말하면 ‘압박 속에서도 일할 수 있습니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11452,7 +11452,7 @@ export const wordBank = [
     example: 'I need to apply for a TFN.',
     exampleKo: '세금 파일 번호를 신청해야 해요.',
     usageNuance:
-      "'apply for a TFN'는 '세금 파일 번호를 신청하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'apply for a TFN는 ‘세금 파일 번호를 신청하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to apply for a TFN.’라고 말하면 ‘세금 파일 번호를 신청해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11465,7 +11465,7 @@ export const wordBank = [
     example: 'I need to ask about overtime.',
     exampleKo: '초과근무에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about overtime'는 '초과근무에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about overtime는 ‘초과근무에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about overtime.’라고 말하면 ‘초과근무에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11478,7 +11478,7 @@ export const wordBank = [
     example: 'I need to ask about public holiday rates.',
     exampleKo: '공휴일 수당에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about public holiday rates'는 '공휴일 수당에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about public holiday rates는 ‘공휴일 수당에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about public holiday rates.’라고 말하면 ‘공휴일 수당에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11491,7 +11491,7 @@ export const wordBank = [
     example: 'I need to ask about the break policy.',
     exampleKo: '휴식 규정에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about the break policy'는 '휴식 규정에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about the break policy는 ‘휴식 규정에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about the break policy.’라고 말하면 ‘휴식 규정에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11504,7 +11504,7 @@ export const wordBank = [
     example: 'I need to ask about the notice period.',
     exampleKo: '통보 기간에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about the notice period'는 '통보 기간에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about the notice period는 ‘통보 기간에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about the notice period.’라고 말하면 ‘통보 기간에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11517,7 +11517,7 @@ export const wordBank = [
     example: 'I need to ask about the pay rate.',
     exampleKo: '시급에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about the pay rate'는 '시급에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about the pay rate는 ‘시급에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about the pay rate.’라고 말하면 ‘시급에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11530,7 +11530,7 @@ export const wordBank = [
     example: 'I need to ask about the roster.',
     exampleKo: '근무표에 대해 물어봐야 해요.',
     usageNuance:
-      "'ask about the roster'는 '근무표에 대해 묻다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask about the roster는 ‘근무표에 대해 묻다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to ask about the roster.’라고 말하면 ‘근무표에 대해 물어봐야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11543,7 +11543,7 @@ export const wordBank = [
     example: 'I need to ask for fewer hours.',
     exampleKo: '근무 시간을 줄여달라고 요청해야 해요.',
     usageNuance:
-      "'ask for fewer hours'는 '근무 시간을 줄여달라고 요청하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask for fewer hours는 ‘근무 시간을 줄여달라고 요청하다’라는 뜻이에요. 도움, 휴가, 정보, 허락처럼 상대에게 원하는 것을 요청할 때 써요. 예문처럼 ‘I need to ask for fewer hours.’라고 말하면 ‘근무 시간을 줄여달라고 요청해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11556,7 +11556,7 @@ export const wordBank = [
     example: 'I want to ask for more hours.',
     exampleKo: '근무 시간을 더 요청하고 싶어요.',
     usageNuance:
-      "'ask for more hours'는 '근무 시간을 더 요청하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask for more hours는 ‘근무 시간을 더 요청하다’라는 뜻이에요. 도움, 휴가, 정보, 허락처럼 상대에게 원하는 것을 요청할 때 써요. 예문처럼 ‘I want to ask for more hours.’라고 말하면 ‘근무 시간을 더 요청하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11569,7 +11569,7 @@ export const wordBank = [
     example: 'I’ll ask HR about it.',
     exampleKo: '인사팀에 물어볼게요.',
     usageNuance:
-      "'ask HR about it'는 '인사팀에 물어보다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask HR about it는 ‘인사팀에 물어보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. 예문처럼 ‘I’ll ask HR about it.’라고 말하면 ‘인사팀에 물어볼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11582,7 +11582,7 @@ export const wordBank = [
     example: 'I need to book a medical check.',
     exampleKo: '건강 검진을 예약해야 해요.',
     usageNuance:
-      "'book a medical check'는 '건강 검진을 예약하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'book a medical check는 ‘건강 검진을 예약하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to book a medical check.’라고 말하면 ‘건강 검진을 예약해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11595,7 +11595,7 @@ export const wordBank = [
     example: 'I need to bring closed-in shoes.',
     exampleKo: '막힌 신발을 가져가야 해요.',
     usageNuance:
-      "'bring closed-in shoes'는 '막힌 신발을 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring closed-in shoes는 ‘막힌 신발을 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to bring closed-in shoes.’라고 말하면 ‘막힌 신발을 가져가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11608,7 +11608,7 @@ export const wordBank = [
     example: 'I need to bring long socks.',
     exampleKo: '긴 양말을 가져가야 해요.',
     usageNuance:
-      "'bring long socks'는 '긴 양말을 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring long socks는 ‘긴 양말을 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to bring long socks.’라고 말하면 ‘긴 양말을 가져가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11621,7 +11621,7 @@ export const wordBank = [
     example: 'I usually bring my own lunch.',
     exampleKo: '저는 보통 도시락을 가져가요.',
     usageNuance:
-      "'bring my own lunch'는 '도시락을 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring my own lunch는 ‘도시락을 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I usually bring my own lunch.’라고 말하면 ‘저는 보통 도시락을 가져가요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11634,7 +11634,7 @@ export const wordBank = [
     example: 'I need to bring my passport.',
     exampleKo: '여권을 가져가야 해요.',
     usageNuance:
-      "'bring my passport'는 '여권을 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring my passport는 ‘여권을 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to bring my passport.’라고 말하면 ‘여권을 가져가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11647,7 +11647,7 @@ export const wordBank = [
     example: 'I need to bring my tax file number.',
     exampleKo: '세금 파일 번호를 가져가야 해요.',
     usageNuance:
-      "'bring my tax file number'는 '세금 파일 번호를 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring my tax file number는 ‘세금 파일 번호를 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to bring my tax file number.’라고 말하면 ‘세금 파일 번호를 가져가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11660,7 +11660,7 @@ export const wordBank = [
     example: 'I need to bring my visa documents.',
     exampleKo: '비자 서류를 가져가야 해요.',
     usageNuance:
-      "'bring my visa documents'는 '비자 서류를 가져가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'bring my visa documents는 ‘비자 서류를 가져가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to bring my visa documents.’라고 말하면 ‘비자 서류를 가져가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11673,7 +11673,7 @@ export const wordBank = [
     example: 'I can buy food at the cafeteria.',
     exampleKo: '카페테리아에서 음식을 살 수 있어요.',
     usageNuance:
-      "'buy food at the cafeteria'는 '카페테리아에서 음식을 사다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'buy food at the cafeteria는 ‘카페테리아에서 음식을 사다’라는 뜻이에요. 물건을 산 장소나 사람을 말할 때 써요. 예문처럼 ‘I can buy food at the cafeteria.’라고 말하면 ‘카페테리아에서 음식을 살 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11686,7 +11686,7 @@ export const wordBank = [
     example: 'I need to call in sick today.',
     exampleKo: '오늘 아파서 결근한다고 연락해야 해요.',
     usageNuance:
-      "'call in sick'는 '아파서 결근한다고 연락하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'call in sick는 ‘아파서 결근한다고 연락하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I need to call in sick today.’라고 말하면 ‘오늘 아파서 결근한다고 연락해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11699,7 +11699,7 @@ export const wordBank = [
     example: 'I need to check my bank details.',
     exampleKo: '은행 정보를 확인해야 해요.',
     usageNuance:
-      "'check my bank details'는 '은행 정보를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my bank details는 ‘은행 정보를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my bank details.’라고 말하면 ‘은행 정보를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11712,7 +11712,7 @@ export const wordBank = [
     example: 'I need to check my induction details.',
     exampleKo: '오리엔테이션 정보를 확인해야 해요.',
     usageNuance:
-      "'check my induction details'는 '오리엔테이션 정보를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my induction details는 ‘오리엔테이션 정보를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my induction details.’라고 말하면 ‘오리엔테이션 정보를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11725,7 +11725,7 @@ export const wordBank = [
     example: 'I need to check my payslip.',
     exampleKo: '급여명세서를 확인해야 해요.',
     usageNuance:
-      "'check my payslip'는 '급여명세서를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my payslip는 ‘급여명세서를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my payslip.’라고 말하면 ‘급여명세서를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11738,7 +11738,7 @@ export const wordBank = [
     example: 'I need to check my roster.',
     exampleKo: '근무표를 확인해야 해요.',
     usageNuance:
-      "'check my roster'는 '근무표를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my roster는 ‘근무표를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my roster.’라고 말하면 ‘근무표를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11751,7 +11751,7 @@ export const wordBank = [
     example: 'I need to check my shift.',
     exampleKo: '근무 시간을 확인해야 해요.',
     usageNuance:
-      "'check my shift'는 '근무 시간을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my shift는 ‘근무 시간을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my shift.’라고 말하면 ‘근무 시간을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11764,7 +11764,7 @@ export const wordBank = [
     example: 'I need to check my work rights.',
     exampleKo: '근로 가능 자격을 확인해야 해요.',
     usageNuance:
-      "'check my work rights'는 '근로 가능 자격을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my work rights는 ‘근로 가능 자격을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check my work rights.’라고 말하면 ‘근로 가능 자격을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11777,7 +11777,7 @@ export const wordBank = [
     example: 'I need to check the bus timetable.',
     exampleKo: '버스 시간표를 확인해야 해요.',
     usageNuance:
-      "'check the bus timetable'는 '버스 시간표를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check the bus timetable는 ‘버스 시간표를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check the bus timetable.’라고 말하면 ‘버스 시간표를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11790,7 +11790,7 @@ export const wordBank = [
     example: 'I need to check the notice board.',
     exampleKo: '공지판을 확인해야 해요.',
     usageNuance:
-      "'check the notice board'는 '공지판을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check the notice board는 ‘공지판을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to check the notice board.’라고 말하면 ‘공지판을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11803,7 +11803,7 @@ export const wordBank = [
     example: 'I need to clock in before work.',
     exampleKo: '근무 전에 출근 기록을 찍어야 해요.',
     usageNuance:
-      "'clock in'는 '출근 기록을 찍다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'clock in는 ‘출근 기록을 찍다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to clock in before work.’라고 말하면 ‘근무 전에 출근 기록을 찍어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11816,7 +11816,7 @@ export const wordBank = [
     example: 'I need to clock out after work.',
     exampleKo: '근무 후에 퇴근 기록을 찍어야 해요.',
     usageNuance:
-      "'clock out'는 '퇴근 기록을 찍다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'clock out는 ‘퇴근 기록을 찍다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to clock out after work.’라고 말하면 ‘근무 후에 퇴근 기록을 찍어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11829,7 +11829,7 @@ export const wordBank = [
     example: 'I need to confirm my shift time.',
     exampleKo: '근무 시간을 확인해야 해요.',
     usageNuance:
-      "'confirm my shift time'는 '근무 시간을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'confirm my shift time는 ‘근무 시간을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to confirm my shift time.’라고 말하면 ‘근무 시간을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11842,7 +11842,7 @@ export const wordBank = [
     example: 'I need to confirm my start date.',
     exampleKo: '시작일을 확인해야 해요.',
     usageNuance:
-      "'confirm my start date'는 '시작일을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'confirm my start date는 ‘시작일을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to confirm my start date.’라고 말하면 ‘시작일을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11855,7 +11855,7 @@ export const wordBank = [
     example: 'I need to confirm my uniform size.',
     exampleKo: '유니폼 사이즈를 확인해야 해요.',
     usageNuance:
-      "'confirm my uniform size'는 '유니폼 사이즈를 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'confirm my uniform size는 ‘유니폼 사이즈를 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to confirm my uniform size.’라고 말하면 ‘유니폼 사이즈를 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11868,7 +11868,7 @@ export const wordBank = [
     example: 'I need to confirm my visa conditions.',
     exampleKo: '비자 조건을 확인해야 해요.',
     usageNuance:
-      "'confirm my visa conditions'는 '비자 조건을 확인하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'confirm my visa conditions는 ‘비자 조건을 확인하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to confirm my visa conditions.’라고 말하면 ‘비자 조건을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11881,7 +11881,7 @@ export const wordBank = [
     example: 'I need to fill out the form.',
     exampleKo: '양식을 작성해야 해요.',
     usageNuance:
-      "'fill out the form'는 '양식을 작성하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'fill out the form는 ‘양식을 작성하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to fill out the form.’라고 말하면 ‘양식을 작성해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11894,7 +11894,7 @@ export const wordBank = [
     example: 'I finish my shift at 3 p.m.',
     exampleKo: '오후 3시에 근무를 마쳐요.',
     usageNuance:
-      "'finish my shift'는 '근무를 마치다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'finish my shift는 ‘근무를 마치다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I finish my shift at 3 p.m.’라고 말하면 ‘오후 3시에 근무를 마쳐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11907,7 +11907,7 @@ export const wordBank = [
     example: 'I need to follow safety rules.',
     exampleKo: '안전 규칙을 따라야 해요.',
     usageNuance:
-      "'follow safety rules'는 '안전 규칙을 따르다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'follow safety rules는 ‘안전 규칙을 따르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to follow safety rules.’라고 말하면 ‘안전 규칙을 따라야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11920,7 +11920,7 @@ export const wordBank = [
     example: 'I need to follow the site rules.',
     exampleKo: '현장 규칙을 따라야 해요.',
     usageNuance:
-      "'follow the site rules'는 '현장 규칙을 따르다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'follow the site rules는 ‘현장 규칙을 따르다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to follow the site rules.’라고 말하면 ‘현장 규칙을 따라야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11933,7 +11933,7 @@ export const wordBank = [
     example: 'I got a lift to work today.',
     exampleKo: '오늘 차를 얻어 타고 출근했어요.',
     usageNuance:
-      "'get a lift to work'는 '차를 얻어 타고 출근하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get a lift to work는 ‘차를 얻어 타고 출근하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I got a lift to work today.’라고 말하면 ‘오늘 차를 얻어 타고 출근했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11946,7 +11946,7 @@ export const wordBank = [
     example: 'I’m learning how to get around town.',
     exampleKo: '동네를 어떻게 돌아다니는지 배우고 있어요.',
     usageNuance:
-      "'get around town'는 '동네를 돌아다니다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get around town는 ‘동네를 돌아다니다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m learning how to get around town.’라고 말하면 ‘동네를 어떻게 돌아다니는지 배우고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11959,7 +11959,7 @@ export const wordBank = [
     example: 'I’m getting used to the accent.',
     exampleKo: '억양에 익숙해지고 있어요.',
     usageNuance:
-      "'get used to the accent'는 '억양에 익숙해지다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 새로운 환경이나 습관에 익숙해지는 과정을 말할 때 씁니다.",
+      'get used to the accent는 ‘억양에 익숙해지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m getting used to the accent.’라고 말하면 ‘억양에 익숙해지고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11972,7 +11972,7 @@ export const wordBank = [
     example: 'I’m getting used to the weather.',
     exampleKo: '날씨에 익숙해지고 있어요.',
     usageNuance:
-      "'get used to the weather'는 '날씨에 익숙해지다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 새로운 환경이나 습관에 익숙해지는 과정을 말할 때 씁니다.",
+      'get used to the weather는 ‘날씨에 익숙해지다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m getting used to the weather.’라고 말하면 ‘날씨에 익숙해지고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11985,7 +11985,7 @@ export const wordBank = [
     example: 'I need to give two weeks’ notice.',
     exampleKo: '2주 전에 사전 통보해야 해요.',
     usageNuance:
-      "'give notice'는 '사전 통보를 하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'give notice는 ‘사전 통보를 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to give two weeks’ notice.’라고 말하면 ‘2주 전에 사전 통보해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -11998,7 +11998,7 @@ export const wordBank = [
     example: 'I need to go through induction.',
     exampleKo: '오리엔테이션을 받아야 해요.',
     usageNuance:
-      "'go through induction'는 '오리엔테이션을 받다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'go through induction는 ‘오리엔테이션을 받다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to go through induction.’라고 말하면 ‘오리엔테이션을 받아야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12011,7 +12011,7 @@ export const wordBank = [
     example: 'I need to keep my locker clean.',
     exampleKo: '사물함을 깨끗하게 유지해야 해요.',
     usageNuance:
-      "'keep my locker clean'는 '사물함을 깨끗하게 유지하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'keep my locker clean는 ‘사물함을 깨끗하게 유지하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to keep my locker clean.’라고 말하면 ‘사물함을 깨끗하게 유지해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12024,7 +12024,7 @@ export const wordBank = [
     example: 'I’m looking for accommodation.',
     exampleKo: '숙소를 찾고 있어요.',
     usageNuance:
-      "'look for accommodation'는 '숙소를 찾다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'look for accommodation는 ‘숙소를 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. 예문처럼 ‘I’m looking for accommodation.’라고 말하면 ‘숙소를 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12037,7 +12037,7 @@ export const wordBank = [
     example: 'I’m looking for factory work.',
     exampleKo: '공장 일을 찾고 있어요.',
     usageNuance:
-      "'look for factory work'는 '공장 일을 찾다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'look for factory work는 ‘공장 일을 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. 예문처럼 ‘I’m looking for factory work.’라고 말하면 ‘공장 일을 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12050,7 +12050,7 @@ export const wordBank = [
     example: 'I’m looking for farm work.',
     exampleKo: '농장 일을 찾고 있어요.',
     usageNuance:
-      "'look for farm work'는 '농장 일을 찾다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'look for farm work는 ‘농장 일을 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. 예문처럼 ‘I’m looking for farm work.’라고 말하면 ‘농장 일을 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12063,7 +12063,7 @@ export const wordBank = [
     example: 'I moved into a share house.',
     exampleKo: '쉐어하우스에 입주했어요.',
     usageNuance:
-      "'move into a share house'는 '쉐어하우스에 입주하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'move into a share house는 ‘쉐어하우스에 입주하다’라는 뜻이에요. 새 방, 집, 숙소로 옮겨 들어갈 때 써요. 예문처럼 ‘I moved into a share house.’라고 말하면 ‘쉐어하우스에 입주했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12076,7 +12076,7 @@ export const wordBank = [
     example: 'I moved out of the hostel.',
     exampleKo: '호스텔에서 나왔어요.',
     usageNuance:
-      "'move out of the hostel'는 '호스텔에서 나가다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'move out of the hostel는 ‘호스텔에서 나가다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I moved out of the hostel.’라고 말하면 ‘호스텔에서 나왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12089,7 +12089,7 @@ export const wordBank = [
     example: 'I passed the induction yesterday.',
     exampleKo: '어제 오리엔테이션을 통과했어요.',
     usageNuance:
-      "'pass the induction'는 '오리엔테이션을 통과하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pass the induction는 ‘오리엔테이션을 통과하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I passed the induction yesterday.’라고 말하면 ‘어제 오리엔테이션을 통과했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12102,7 +12102,7 @@ export const wordBank = [
     example: 'I need to pay the bond.',
     exampleKo: '보증금을 내야 해요.',
     usageNuance:
-      "'pay the bond'는 '보증금을 내다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pay the bond는 ‘보증금을 내다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to pay the bond.’라고 말하면 ‘보증금을 내야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12115,7 +12115,7 @@ export const wordBank = [
     example: 'I can pick up a shift this weekend.',
     exampleKo: '이번 주말에 추가 근무를 받을 수 있어요.',
     usageNuance:
-      "'pick up a shift'는 '추가 근무를 받다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pick up a shift는 ‘추가 근무를 받다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I can pick up a shift this weekend.’라고 말하면 ‘이번 주말에 추가 근무를 받을 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12128,7 +12128,7 @@ export const wordBank = [
     example: 'I need to report a problem.',
     exampleKo: '문제를 보고해야 해요.',
     usageNuance:
-      "'report a problem'는 '문제를 보고하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'report a problem는 ‘문제를 보고하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to report a problem.’라고 말하면 ‘문제를 보고해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12141,7 +12141,7 @@ export const wordBank = [
     example: 'I’ll send my availability tonight.',
     exampleKo: '오늘 밤 근무 가능 시간을 보낼게요.',
     usageNuance:
-      "'send my availability'는 '근무 가능 시간을 보내다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'send my availability는 ‘근무 가능 시간을 보내다’라는 뜻이에요. 물건이나 정보를 사람·장소로 보낼 때 써요. 예문처럼 ‘I’ll send my availability tonight.’라고 말하면 ‘오늘 밤 근무 가능 시간을 보낼게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12154,7 +12154,7 @@ export const wordBank = [
     example: 'I need to set up a bank account.',
     exampleKo: '은행 계좌를 만들어야 해요.',
     usageNuance:
-      "'set up a bank account'는 '은행 계좌를 만들다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'set up a bank account는 ‘은행 계좌를 만들다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to set up a bank account.’라고 말하면 ‘은행 계좌를 만들어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12167,7 +12167,7 @@ export const wordBank = [
     example: 'I need to set up superannuation.',
     exampleKo: '슈퍼 계좌를 설정해야 해요.',
     usageNuance:
-      "'set up superannuation'는 '슈퍼 계좌를 설정하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'set up superannuation는 ‘슈퍼 계좌를 설정하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to set up superannuation.’라고 말하면 ‘슈퍼 계좌를 설정해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12180,7 +12180,7 @@ export const wordBank = [
     example: 'I’m settling into life here.',
     exampleKo: '여기 생활에 적응하고 있어요.',
     usageNuance:
-      "'settle into life here'는 '현지 생활에 적응하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'settle into life here는 ‘현지 생활에 적응하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. 예문처럼 ‘I’m settling into life here.’라고 말하면 ‘여기 생활에 적응하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12193,7 +12193,7 @@ export const wordBank = [
     example: 'Can we share a ride to work?',
     exampleKo: '같이 차 타고 출근할 수 있을까요?',
     usageNuance:
-      "'share a ride'는 '차를 함께 타다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'share a ride는 ‘차를 함께 타다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Can we share a ride to work?’라고 말하면 ‘같이 차 타고 출근할 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12206,7 +12206,7 @@ export const wordBank = [
     example: 'I always show up on time.',
     exampleKo: '저는 항상 제시간에 도착합니다.',
     usageNuance:
-      "'show up on time'는 '제시간에 도착하다 / 나타나다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'show up on time는 ‘제시간에 도착하다 / 나타나다’라는 뜻이에요. 장소나 지역에 도착한 시간을 말할 때 써요. 예문처럼 ‘I always show up on time.’라고 말하면 ‘저는 항상 제시간에 도착합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12219,7 +12219,7 @@ export const wordBank = [
     example: 'I need to sign in at security.',
     exampleKo: '보안 게이트에서 출입 등록을 해야 해요.',
     usageNuance:
-      "'sign in at security'는 '보안 게이트에서 출입 등록하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'sign in at security는 ‘보안 게이트에서 출입 등록하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to sign in at security.’라고 말하면 ‘보안 게이트에서 출입 등록을 해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12232,7 +12232,7 @@ export const wordBank = [
     example: 'I need to sort out my accommodation.',
     exampleKo: '숙소 문제를 해결해야 해요.',
     usageNuance:
-      "'sort out my accommodation'는 '숙소 문제를 해결하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'sort out my accommodation는 ‘숙소 문제를 해결하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to sort out my accommodation.’라고 말하면 ‘숙소 문제를 해결해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12245,7 +12245,7 @@ export const wordBank = [
     example: 'I need to sort out my bank details.',
     exampleKo: '은행 정보를 정리해야 해요.',
     usageNuance:
-      "'sort out my bank details'는 '은행 정보를 정리하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'sort out my bank details는 ‘은행 정보를 정리하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to sort out my bank details.’라고 말하면 ‘은행 정보를 정리해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12258,7 +12258,7 @@ export const wordBank = [
     example: 'I need to sort out my transport.',
     exampleKo: '교통편을 해결해야 해요.',
     usageNuance:
-      "'sort out my transport'는 '교통편을 해결하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'sort out my transport는 ‘교통편을 해결하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to sort out my transport.’라고 말하면 ‘교통편을 해결해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12271,7 +12271,7 @@ export const wordBank = [
     example: 'We split the rent every week.',
     exampleKo: '우리는 매주 월세를 나눠 내요.',
     usageNuance:
-      "'split the rent'는 '월세를 나눠 내다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'split the rent는 ‘월세를 나눠 내다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘We split the rent every week.’라고 말하면 ‘우리는 매주 월세를 나눠 내요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12284,7 +12284,7 @@ export const wordBank = [
     example: 'I start my first shift tomorrow.',
     exampleKo: '내일 첫 근무를 시작해요.',
     usageNuance:
-      "'start my first shift'는 '첫 근무를 시작하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'start my first shift는 ‘첫 근무를 시작하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I start my first shift tomorrow.’라고 말하면 ‘내일 첫 근무를 시작해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12297,7 +12297,7 @@ export const wordBank = [
     example: 'Can I store my lunch in the fridge?',
     exampleKo: '점심을 냉장고에 보관해도 될까요?',
     usageNuance:
-      "'store my lunch in the fridge'는 '점심을 냉장고에 보관하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'store my lunch in the fridge는 ‘점심을 냉장고에 보관하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Can I store my lunch in the fridge?’라고 말하면 ‘점심을 냉장고에 보관해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12310,7 +12310,7 @@ export const wordBank = [
     example: 'Can I swap shifts with someone?',
     exampleKo: '다른 사람과 근무를 바꿀 수 있을까요?',
     usageNuance:
-      "'swap shifts'는 '근무를 바꾸다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'swap shifts는 ‘근무를 바꾸다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘Can I swap shifts with someone?’라고 말하면 ‘다른 사람과 근무를 바꿀 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12323,7 +12323,7 @@ export const wordBank = [
     example: 'I need to take a day off.',
     exampleKo: '하루 쉬어야 해요.',
     usageNuance:
-      "'take a day off'는 '하루 쉬다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'take a day off는 ‘하루 쉬다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to take a day off.’라고 말하면 ‘하루 쉬어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12336,7 +12336,7 @@ export const wordBank = [
     example: 'I’m going to take my break now.',
     exampleKo: '지금 휴식 시간을 가질게요.',
     usageNuance:
-      "'take my break'는 '휴식 시간을 갖다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'take my break는 ‘휴식 시간을 갖다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m going to take my break now.’라고 말하면 ‘지금 휴식 시간을 가질게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12349,7 +12349,7 @@ export const wordBank = [
     example: 'I take the bus to work.',
     exampleKo: '저는 버스로 출근해요.',
     usageNuance:
-      "'take the bus to work'는 '버스로 출근하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'take the bus to work는 ‘버스로 출근하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I take the bus to work.’라고 말하면 ‘저는 버스로 출근해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12362,7 +12362,7 @@ export const wordBank = [
     example: 'I need to talk to my supervisor.',
     exampleKo: '관리자와 이야기해야 해요.',
     usageNuance:
-      "'talk to my supervisor'는 '관리자와 이야기하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'talk to my supervisor는 ‘관리자와 이야기하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘I need to talk to my supervisor.’라고 말하면 ‘관리자와 이야기해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12375,7 +12375,7 @@ export const wordBank = [
     example: 'I need to update my availability.',
     exampleKo: '근무 가능 시간을 업데이트해야 해요.',
     usageNuance:
-      "'update my availability'는 '근무 가능 시간을 업데이트하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'update my availability는 ‘근무 가능 시간을 업데이트하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to update my availability.’라고 말하면 ‘근무 가능 시간을 업데이트해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12388,7 +12388,7 @@ export const wordBank = [
     example: 'Can I use the microwave?',
     exampleKo: '전자레인지를 써도 될까요?',
     usageNuance:
-      "'use the microwave'는 '전자레인지를 쓰다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'use the microwave는 ‘전자레인지를 쓰다’라는 뜻이에요. 시간이나 돈을 어디에 쓰는지 말할 때 써요. 예문처럼 ‘Can I use the microwave?’라고 말하면 ‘전자레인지를 써도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12401,7 +12401,7 @@ export const wordBank = [
     example: 'I need to wear issued clothing.',
     exampleKo: '지급받은 작업복을 입어야 해요.',
     usageNuance:
-      "'wear issued clothing'는 '지급받은 작업복을 입다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'wear issued clothing는 ‘지급받은 작업복을 입다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to wear issued clothing.’라고 말하면 ‘지급받은 작업복을 입어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12414,7 +12414,7 @@ export const wordBank = [
     example: 'I need to wear PPE.',
     exampleKo: '보호장비를 착용해야 해요.',
     usageNuance:
-      "'wear PPE'는 '보호장비를 착용하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'wear PPE는 ‘보호장비를 착용하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I need to wear PPE.’라고 말하면 ‘보호장비를 착용해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12427,7 +12427,7 @@ export const wordBank = [
     example: 'I’m working a morning shift tomorrow.',
     exampleKo: '내일 오전 근무를 해요.',
     usageNuance:
-      "'work a morning shift'는 '오전 근무를 하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'work a morning shift는 ‘오전 근무를 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m working a morning shift tomorrow.’라고 말하면 ‘내일 오전 근무를 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12440,7 +12440,7 @@ export const wordBank = [
     example: 'I’m working a night shift tonight.',
     exampleKo: '오늘 밤 야간 근무를 해요.',
     usageNuance:
-      "'work a night shift'는 '야간 근무를 하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'work a night shift는 ‘야간 근무를 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m working a night shift tonight.’라고 말하면 ‘오늘 밤 야간 근무를 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12453,7 +12453,7 @@ export const wordBank = [
     example: 'I’m working an afternoon shift today.',
     exampleKo: '오늘 오후 근무를 해요.',
     usageNuance:
-      "'work an afternoon shift'는 '오후 근무를 하다'라는 의미로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'work an afternoon shift는 ‘오후 근무를 하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 예문처럼 ‘I’m working an afternoon shift today.’라고 말하면 ‘오늘 오후 근무를 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12466,241 +12466,241 @@ export const wordBank = [
     example: 'I’m off on Monday.',
     exampleKo: '월요일에 쉬어요.',
     usageNuance:
-      "'be off'는 '쉬다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be off는 ‘쉬다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘I’m off on Monday.’라고 말하면 ‘월요일에 쉬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0960-be-on',
     sourceId: 960,
-    phrase: 'be on',
+    phrase: 'be on A',
     meaningKo: '~중이다 / 배정되다',
     category: 'Work',
     level: 'A2',
     example: 'I’m on the morning shift.',
     exampleKo: '저는 오전 근무예요.',
     usageNuance:
-      "'be on'는 '무언가중이다 / 배정되다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be on A는 ‘~중이다 / 배정되다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I’m on the morning shift.’라고 말하면 ‘저는 오전 근무예요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0961-save-up-for',
     sourceId: 961,
-    phrase: 'save up for',
+    phrase: 'save up for A',
     meaningKo: '~을 위해 돈을 모으다',
     category: 'Work',
     level: 'A2',
     example: 'I’m saving up for a trip.',
     exampleKo: '여행을 위해 돈을 모으고 있어요.',
     usageNuance:
-      "'save up for'는 '무언가를 위해 돈을 모으다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'save up for A는 ‘~을 위해 돈을 모으다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m saving up for a trip.’라고 말하면 ‘여행을 위해 돈을 모으고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0962-settle-into',
     sourceId: 962,
-    phrase: 'settle into',
+    phrase: 'settle into A',
     meaningKo: '~에 적응하다',
     category: 'Work',
     level: 'B1',
     example: 'I’m settling into life in Australia.',
     exampleKo: '호주 생활에 적응하고 있어요.',
     usageNuance:
-      "'settle into'는 '어떤 대상이나 상황에 적응하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'settle into A는 ‘~에 적응하다’라는 뜻이에요. 새 팀, 환경, 생활 방식에 맞춰지는 상황을 말할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I’m settling into life in Australia.’라고 말하면 ‘호주 생활에 적응하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0963-swap-with',
     sourceId: 963,
-    phrase: 'swap with',
+    phrase: 'swap with A',
     meaningKo: '~와 바꾸다',
     category: 'Work',
     level: 'B1',
     example: 'Can I swap shifts with you?',
     exampleKo: '너랑 근무를 바꿀 수 있을까?',
     usageNuance:
-      "'swap with'는 '누군가와 바꾸다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'swap with A는 ‘~와 바꾸다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Can I swap shifts with you?’라고 말하면 ‘너랑 근무를 바꿀 수 있을까?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0964-be-paid-for',
     sourceId: 964,
-    phrase: 'be paid for',
+    phrase: 'be paid for A',
     meaningKo: '~에 대해 급여를 받다',
     category: 'Work',
     level: 'A2',
     example: 'I was paid for induction.',
     exampleKo: '인덕션 시간에 대해서도 급여를 받았어요.',
     usageNuance:
-      "'be paid for'는 '어떤 것에 대해 급여를 받다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be paid for A는 ‘~에 대해 급여를 받다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I was paid for induction.’라고 말하면 ‘인덕션 시간에 대해서도 급여를 받았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0965-fill-in',
     sourceId: 965,
-    phrase: 'fill in',
+    phrase: 'fill in A',
     meaningKo: '~을 작성하다',
     category: 'Work',
     level: 'A2',
     example: 'I filled in the form.',
     exampleKo: '양식을 작성했어요.',
     usageNuance:
-      "'fill in'는 '무언가를 작성하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'fill in A는 ‘~을 작성하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 form, application처럼 작성해야 하는 문서를 넣으면 돼요. 예문처럼 ‘I filled in the form.’라고 말하면 ‘양식을 작성했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0966-fill-out',
     sourceId: 966,
-    phrase: 'fill out',
-    meaningKo: '~을 작성하다',
+    phrase: 'fill out A',
+    meaningKo: 'A를 작성하다',
     category: 'Work',
     level: 'A2',
     example: 'Please fill out this form.',
     exampleKo: '이 양식을 작성해주세요.',
     usageNuance:
-      "'fill out'는 '무언가를 작성하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'fill out A는 ‘A를 작성하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 form, application처럼 작성해야 하는 문서를 넣으면 돼요. 예문처럼 ‘Please fill out this form.’라고 말하면 ‘이 양식을 작성해주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0967-hand-in',
     sourceId: 967,
-    phrase: 'hand in',
-    meaningKo: '~을 제출하다',
+    phrase: 'hand in A',
+    meaningKo: 'A를 제출하다',
     category: 'Work',
     level: 'A2',
     example: 'I handed in my documents.',
     exampleKo: '서류를 제출했어요.',
     usageNuance:
-      "'hand in'는 '무언가를 제출하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'hand in A는 ‘A를 제출하다’라는 뜻이에요. 서류, 과제, 신청서를 공식적으로 낼 때 써요. A 자리에는 documents, assignment, application처럼 제출하는 것을 넣으면 돼요. 예문처럼 ‘I handed in my documents.’라고 말하면 ‘서류를 제출했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0968-hand-out',
     sourceId: 968,
-    phrase: 'hand out',
-    meaningKo: '~을 나눠주다',
+    phrase: 'hand out A',
+    meaningKo: 'A를 나눠주다 / 배포하다',
     category: 'Work',
     level: 'A2',
     example: 'They handed out uniforms.',
     exampleKo: '그들은 유니폼을 나눠줬어요.',
     usageNuance:
-      "'hand out'는 '무언가를 나눠주다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'hand out A는 ‘A를 나눠주다 / 배포하다’라는 뜻이에요. 자료, 유니폼, 전단지처럼 여러 사람에게 나눠줄 때 써요. A 자리에는 uniforms, flyers, papers처럼 나눠주는 물건을 넣으면 돼요. 예문처럼 ‘They handed out uniforms.’라고 말하면 ‘그들은 유니폼을 나눠줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0969-move-into',
     sourceId: 969,
-    phrase: 'move into',
+    phrase: 'move into A',
     meaningKo: '~로 이사 들어가다',
     category: 'Work',
     level: 'A2',
     example: 'I moved into a new room.',
     exampleKo: '새 방으로 이사 들어갔어요.',
     usageNuance:
-      "'move into'는 '어떤 곳이나 방법으로 이사 들어가다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'move into A는 ‘~로 이사 들어가다’라는 뜻이에요. 새 방, 집, 숙소로 옮겨 들어갈 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I moved into a new room.’라고 말하면 ‘새 방으로 이사 들어갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0970-show-up-for',
     sourceId: 970,
-    phrase: 'show up for',
+    phrase: 'show up for A',
     meaningKo: '~에 나타나다 / 참석하다',
     category: 'Work',
     level: 'A2',
     example: 'I showed up for induction early.',
     exampleKo: '인덕션에 일찍 도착했어요.',
     usageNuance:
-      "'show up for'는 '어떤 대상이나 상황에 나타나다 / 참석하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'show up for A는 ‘~에 나타나다 / 참석하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I showed up for induction early.’라고 말하면 ‘인덕션에 일찍 도착했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0971-start-at',
     sourceId: 971,
-    phrase: 'start at',
+    phrase: 'start at A',
     meaningKo: '~시에 시작하다',
     category: 'Work',
     level: 'A2',
     example: 'My shift starts at 7 a.m.',
     exampleKo: '제 근무는 오전 7시에 시작해요.',
     usageNuance:
-      "'start at'는 '무언가시에 시작하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'start at A는 ‘~시에 시작하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘My shift starts at 7 a.m.’라고 말하면 ‘제 근무는 오전 7시에 시작해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0972-call-in-sick-to',
     sourceId: 972,
-    phrase: 'call in sick to',
+    phrase: 'call in sick to A',
     meaningKo: '~에 병가 전화하다',
     category: 'Work',
     level: 'B1',
     example: 'I called in sick to my manager.',
     exampleKo: '매니저에게 아파서 못 간다고 전화했어요.',
     usageNuance:
-      "'call in sick to'는 '어떤 대상이나 상황에 병가 전화하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'call in sick to A는 ‘~에 병가 전화하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I called in sick to my manager.’라고 말하면 ‘매니저에게 아파서 못 간다고 전화했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0973-clock-in-at',
     sourceId: 973,
-    phrase: 'clock in at',
+    phrase: 'clock in at A',
     meaningKo: '~시에 출근 기록하다',
     category: 'Work',
     level: 'B1',
     example: 'I clock in at 6 a.m.',
     exampleKo: '오전 6시에 출근 기록을 해요.',
     usageNuance:
-      "'clock in at'는 '무언가시에 출근 기록하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'clock in at A는 ‘~시에 출근 기록하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I clock in at 6 a.m.’라고 말하면 ‘오전 6시에 출근 기록을 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0974-clock-out-at',
     sourceId: 974,
-    phrase: 'clock out at',
+    phrase: 'clock out at A',
     meaningKo: '~시에 퇴근 기록하다',
     category: 'Work',
     level: 'B1',
     example: 'I clock out at 3 p.m.',
     exampleKo: '오후 3시에 퇴근 기록을 해요.',
     usageNuance:
-      "'clock out at'는 '무언가시에 퇴근 기록하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'clock out at A는 ‘~시에 퇴근 기록하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I clock out at 3 p.m.’라고 말하면 ‘오후 3시에 퇴근 기록을 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0975-cover-for',
     sourceId: 975,
-    phrase: 'cover for',
+    phrase: 'cover for A',
     meaningKo: '~를 대신하다',
     category: 'Work',
     level: 'B1',
     example: 'Can you cover for me tomorrow?',
     exampleKo: '내일 제 근무 대신 해줄 수 있나요?',
     usageNuance:
-      "'cover for'는 '무언가를 대신하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'cover for A는 ‘~를 대신하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Can you cover for me tomorrow?’라고 말하면 ‘내일 제 근무 대신 해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0976-register-with',
     sourceId: 976,
-    phrase: 'register with',
+    phrase: 'register with A',
     meaningKo: '~에 등록하다',
     category: 'Work',
     level: 'B1',
     example: 'I registered with a job agency.',
     exampleKo: '구직 에이전시에 등록했어요.',
     usageNuance:
-      "'register with'는 '어떤 대상이나 상황에 등록하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'register with A는 ‘~에 등록하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I registered with a job agency.’라고 말하면 ‘구직 에이전시에 등록했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0977-split-with',
     sourceId: 977,
-    phrase: 'split with',
+    phrase: 'split with A',
     meaningKo: '~와 나누다',
     category: 'Work',
     level: 'B1',
     example: 'I split the rent with my roommate.',
     exampleKo: '룸메이트와 집세를 나눠 내요.',
     usageNuance:
-      "'split with'는 '누군가와 나누다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'split with A는 ‘~와 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I split the rent with my roommate.’라고 말하면 ‘룸메이트와 집세를 나눠 내요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12713,7 +12713,7 @@ export const wordBank = [
     example: 'I work alongside other backpackers.',
     exampleKo: '다른 백패커들과 함께 일해요.',
     usageNuance:
-      "'work alongside'는 '누군가와 나란히 일하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work alongside는 ‘~와 나란히 일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘I work alongside other backpackers.’라고 말하면 ‘다른 백패커들과 함께 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12726,20 +12726,20 @@ export const wordBank = [
     example: 'I work under a supervisor.',
     exampleKo: '슈퍼바이저 아래에서 일해요.',
     usageNuance:
-      "'work under'는 '무언가아래에서 일하다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'work under는 ‘~아래에서 일하다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘I work under a supervisor.’라고 말하면 ‘슈퍼바이저 아래에서 일해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-0980-finish-at',
     sourceId: 980,
-    phrase: 'finish at',
+    phrase: 'finish at A',
     meaningKo: '~시에 끝나다',
     category: 'Work',
     level: 'A2',
     example: 'I finish at 3:30.',
     exampleKo: '3시 30분에 끝나요.',
     usageNuance:
-      "'finish at'는 '무언가시에 끝나다'라는 뜻으로, 워홀 생활에서 일자리, 근무 일정, 숙소, 생활 문제를 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'finish at A는 ‘~시에 끝나다’라는 뜻이에요. 근무, 면접, 업무 확인처럼 일과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I finish at 3:30.’라고 말하면 ‘3시 30분에 끝나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12752,7 +12752,7 @@ export const wordBank = [
     example: 'Are you free later today?',
     exampleKo: '오늘 나중에 시간 있어요?',
     usageNuance:
-      "'Are you free later?'는 '나중에 시간 있어요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Are you free later?는 ‘나중에 시간 있어요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Are you free later today?’라고 말하면 ‘오늘 나중에 시간 있어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12765,7 +12765,7 @@ export const wordBank = [
     example: 'Can I add you on Instagram?',
     exampleKo: '인스타그램 추가해도 될까요?',
     usageNuance:
-      "'Can I add you on Instagram?'는 '인스타그램 추가해도 될까요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I add you on Instagram?는 ‘인스타그램 추가해도 될까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I add you on Instagram?’라고 말하면 ‘인스타그램 추가해도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12778,7 +12778,7 @@ export const wordBank = [
     example: 'Can I bring a friend?',
     exampleKo: '친구를 데려가도 될까요?',
     usageNuance:
-      "'Can I bring a friend?'는 '친구를 데려가도 될까요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I bring a friend?는 ‘친구를 데려가도 될까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I bring a friend?’라고 말하면 ‘친구를 데려가도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12791,7 +12791,7 @@ export const wordBank = [
     example: 'Do you live nearby?',
     exampleKo: '근처에 살아요?',
     usageNuance:
-      "'Do you live nearby?'는 '근처에 살아요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you live nearby?는 ‘근처에 살아요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Do you live nearby?’라고 말하면 ‘근처에 살아요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12804,7 +12804,7 @@ export const wordBank = [
     example: 'Do you want to come with us?',
     exampleKo: '우리랑 같이 갈래요?',
     usageNuance:
-      "'Do you want to come with us?'는 '우리랑 같이 갈래요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you want to come with us?는 ‘우리랑 같이 갈래요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Do you want to come with us?’라고 말하면 ‘우리랑 같이 갈래요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12817,7 +12817,7 @@ export const wordBank = [
     example: 'Do you want to hang out later?',
     exampleKo: '나중에 같이 놀래요?',
     usageNuance:
-      "'Do you want to hang out?'는 '같이 놀래요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you want to hang out?는 ‘같이 놀래요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Do you want to hang out later?’라고 말하면 ‘나중에 같이 놀래요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12830,7 +12830,7 @@ export const wordBank = [
     example: 'Do you want to join us?',
     exampleKo: '우리랑 같이 할래요?',
     usageNuance:
-      "'Do you want to join us?'는 '같이 할래요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you want to join us?는 ‘같이 할래요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Do you want to join us?’라고 말하면 ‘우리랑 같이 할래요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12843,7 +12843,7 @@ export const wordBank = [
     example: 'How long have you been here?',
     exampleKo: '여기 온 지 얼마나 됐어요?',
     usageNuance:
-      "'How long have you been here?'는 '여기 온 지 얼마나 됐어요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How long have you been here?는 ‘여기 온 지 얼마나 됐어요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘How long have you been here?’라고 말하면 ‘여기 온 지 얼마나 됐어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12856,7 +12856,7 @@ export const wordBank = [
     example: 'How was your day?',
     exampleKo: '오늘 어땠어요?',
     usageNuance:
-      "'How was your day?'는 '오늘 어땠어요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How was your day?는 ‘오늘 어땠어요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘How was your day?’라고 말하면 ‘오늘 어땠어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12869,7 +12869,7 @@ export const wordBank = [
     example: 'I had a great time.',
     exampleKo: '정말 즐거웠어요.',
     usageNuance:
-      "'I had a great time.'는 '즐거웠어요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I had a great time.는 ‘즐거웠어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I had a great time.’라고 말하면 ‘정말 즐거웠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12882,7 +12882,7 @@ export const wordBank = [
     example: 'It was nice meeting you.',
     exampleKo: '만나서 반가웠어요.',
     usageNuance:
-      "'It was nice meeting you.'는 '만나서 반가웠어요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'It was nice meeting you.는 ‘만나서 반가웠어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘It was nice meeting you.’라고 말하면 ‘만나서 반가웠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12895,7 +12895,7 @@ export const wordBank = [
     example: 'I’ll bring snacks.',
     exampleKo: '간식 가져갈게요.',
     usageNuance:
-      "'I’ll bring snacks.'는 '간식 가져갈게요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll bring snacks.는 ‘간식 가져갈게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll bring snacks.’라고 말하면 ‘간식 가져갈게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12908,7 +12908,7 @@ export const wordBank = [
     example: 'I’ll meet you there.',
     exampleKo: '거기서 만날게요.',
     usageNuance:
-      "'I’ll meet you there.'는 '거기서 만날게요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll meet you there.는 ‘거기서 만날게요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll meet you there.’라고 말하면 ‘거기서 만날게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12921,7 +12921,7 @@ export const wordBank = [
     example: 'I’ll see you around.',
     exampleKo: '또 봐요.',
     usageNuance:
-      "'I’ll see you around.'는 '또 봐요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll see you around.는 ‘또 봐요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’ll see you around.’라고 말하면 ‘또 봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12934,7 +12934,7 @@ export const wordBank = [
     example: 'I’m down for that.',
     exampleKo: '저 그거 좋아요.',
     usageNuance:
-      "'I’m down.'는 '좋아요, 할래요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m down.는 ‘좋아요, 할래요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m down for that.’라고 말하면 ‘저 그거 좋아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12947,7 +12947,7 @@ export const wordBank = [
     example: 'I’m glad you came.',
     exampleKo: '와줘서 기뻐요.',
     usageNuance:
-      "'I’m glad you came.'는 '와줘서 기뻐요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m glad you came.는 ‘와줘서 기뻐요’라는 뜻이에요. 결과나 소식에 만족하거나 기쁘다고 말할 때 써요. 예문처럼 ‘I’m glad you came.’라고 말하면 ‘와줘서 기뻐요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12960,7 +12960,7 @@ export const wordBank = [
     example: 'I’m just chilling today.',
     exampleKo: '오늘은 그냥 쉬고 있어요.',
     usageNuance:
-      "'I’m just chilling.'는 '그냥 쉬고 있어요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m just chilling.는 ‘그냥 쉬고 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m just chilling today.’라고 말하면 ‘오늘은 그냥 쉬고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12973,7 +12973,7 @@ export const wordBank = [
     example: 'I’m not feeling very social today.',
     exampleKo: '오늘은 사람 만날 기분이 별로 아니에요.',
     usageNuance:
-      "'I’m not feeling social.'는 '사람 만날 기분이 아니에요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not feeling social.는 ‘사람 만날 기분이 아니에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m not feeling very social today.’라고 말하면 ‘오늘은 사람 만날 기분이 별로 아니에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12986,7 +12986,7 @@ export const wordBank = [
     example: 'I’m not really into clubbing.',
     exampleKo: '클럽 가는 건 별로 취향이 아니에요.',
     usageNuance:
-      "'I’m not really into it.'는 '그건 별로 취향이 아니에요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m not really into it.는 ‘그건 별로 취향이 아니에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m not really into clubbing.’라고 말하면 ‘클럽 가는 건 별로 취향이 아니에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -12999,7 +12999,7 @@ export const wordBank = [
     example: 'I’m up for it.',
     exampleKo: '저는 할 의향 있어요.',
     usageNuance:
-      "'I’m up for it.'는 '할 의향이 있어요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m up for it.는 ‘할 의향이 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m up for it.’라고 말하면 ‘저는 할 의향 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13012,7 +13012,7 @@ export const wordBank = [
     example: 'Let me know if you’re free.',
     exampleKo: '시간 있으면 알려줘요.',
     usageNuance:
-      "'Let me know if you’re free.'는 '시간 있으면 알려줘요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Let me know if you’re free.는 ‘시간 있으면 알려줘요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Let me know if you’re free.’라고 말하면 ‘시간 있으면 알려줘요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13025,7 +13025,7 @@ export const wordBank = [
     example: 'Let’s do something this weekend.',
     exampleKo: '이번 주말에 뭔가 같이 해요.',
     usageNuance:
-      "'Let’s do something this weekend.'는 '이번 주말에 뭔가 같이 해요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Let’s do something this weekend.는 ‘이번 주말에 뭔가 같이 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. something 자리에는 말하고 싶은 사물이나 내용을 넣으면 돼요. 예문처럼 ‘Let’s do something this weekend.’라고 말하면 ‘이번 주말에 뭔가 같이 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13038,7 +13038,7 @@ export const wordBank = [
     example: 'Let’s grab coffee sometime.',
     exampleKo: '언제 커피 한잔하러 가요.',
     usageNuance:
-      "'Let’s grab coffee.'는 '커피 한잔하러 가요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Let’s grab coffee.는 ‘커피 한잔하러 가요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Let’s grab coffee sometime.’라고 말하면 ‘언제 커피 한잔하러 가요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13051,7 +13051,7 @@ export const wordBank = [
     example: 'Let’s keep in touch.',
     exampleKo: '연락하고 지내요.',
     usageNuance:
-      "'Let’s keep in touch.'는 '연락하고 지내요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Let’s keep in touch.는 ‘연락하고 지내요’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘Let’s keep in touch.’라고 말하면 ‘연락하고 지내요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13064,7 +13064,7 @@ export const wordBank = [
     example: 'Maybe next time.',
     exampleKo: '다음 기회에요.',
     usageNuance:
-      "'Maybe next time.'는 '다음 기회에요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Maybe next time.는 ‘다음 기회에요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Maybe next time.’라고 말하면 ‘다음 기회에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13077,7 +13077,7 @@ export const wordBank = [
     example: 'Sorry, I already have plans.',
     exampleKo: '미안하지만 이미 약속이 있어요.',
     usageNuance:
-      "'Sorry, I already have plans.'는 '미안하지만 이미 약속이 있어요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Sorry, I already have plans.는 ‘미안하지만 이미 약속이 있어요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Sorry, I already have plans.’라고 말하면 ‘미안하지만 이미 약속이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13090,7 +13090,7 @@ export const wordBank = [
     example: 'Thanks for helping me.',
     exampleKo: '도와줘서 고마워요.',
     usageNuance:
-      "'Thanks for helping me.'는 '도와줘서 고마워요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thanks for helping me.는 ‘도와줘서 고마워요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Thanks for helping me.’라고 말하면 ‘도와줘서 고마워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13103,7 +13103,7 @@ export const wordBank = [
     example: 'Thanks for inviting me.',
     exampleKo: '초대해줘서 고마워요.',
     usageNuance:
-      "'Thanks for inviting me.'는 '초대해줘서 고마워요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Thanks for inviting me.는 ‘초대해줘서 고마워요’라는 뜻이에요. 사람을 행사, 식사, 장소에 부를 때 써요. 예문처럼 ‘Thanks for inviting me.’라고 말하면 ‘초대해줘서 고마워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13116,7 +13116,7 @@ export const wordBank = [
     example: 'That sounds fun.',
     exampleKo: '재밌겠다.',
     usageNuance:
-      "'That sounds fun.'는 '재밌겠다'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'That sounds fun.는 ‘재밌겠다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘That sounds fun.’라고 말하면 ‘재밌겠다.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13129,7 +13129,7 @@ export const wordBank = [
     example: 'We should catch up soon.',
     exampleKo: '곧 한번 만나서 이야기해요.',
     usageNuance:
-      "'We should catch up.'는 '한번 만나서 이야기해요'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'We should catch up.는 ‘한번 만나서 이야기해요’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. 예문처럼 ‘We should catch up soon.’라고 말하면 ‘곧 한번 만나서 이야기해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13142,7 +13142,7 @@ export const wordBank = [
     example: 'What are you into these days?',
     exampleKo: '요즘 뭐에 관심 있어요?',
     usageNuance:
-      "'What are you into?'는 '무엇에 관심 있어요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What are you into?는 ‘무엇에 관심 있어요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘What are you into these days?’라고 말하면 ‘요즘 뭐에 관심 있어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13155,7 +13155,7 @@ export const wordBank = [
     example: 'What do you do for work?',
     exampleKo: '무슨 일 해요?',
     usageNuance:
-      "'What do you do for work?'는 '무슨 일 해요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What do you do for work?는 ‘무슨 일 해요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘What do you do for work?’라고 말하면 ‘무슨 일 해요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13168,7 +13168,7 @@ export const wordBank = [
     example: 'What time should we meet?',
     exampleKo: '몇 시에 만날까요?',
     usageNuance:
-      "'What time should we meet?'는 '몇 시에 만날까요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What time should we meet?는 ‘몇 시에 만날까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘What time should we meet?’라고 말하면 ‘몇 시에 만날까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13181,7 +13181,7 @@ export const wordBank = [
     example: 'Where are you from?',
     exampleKo: '어디 출신이에요?',
     usageNuance:
-      "'Where are you from?'는 '어디 출신이에요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where are you from?는 ‘어디 출신이에요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Where are you from?’라고 말하면 ‘어디 출신이에요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13194,358 +13194,358 @@ export const wordBank = [
     example: 'Where should we meet?',
     exampleKo: '어디서 만날까요?',
     usageNuance:
-      "'Where should we meet?'는 '어디서 만날까요?'라는 의미로, 친구나 처음 만난 사람과 가볍게 대화할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where should we meet?는 ‘어디서 만날까요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Where should we meet?’라고 말하면 ‘어디서 만날까요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1016-be-afraid-of',
     sourceId: 1016,
-    phrase: 'be afraid of',
+    phrase: 'be afraid of A',
     meaningKo: '~을 두려워하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m afraid of making mistakes.',
     exampleKo: '실수하는 게 두려워요.',
     usageNuance:
-      "'be afraid of'는 '무언가를 두려워하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be afraid of A는 ‘~을 두려워하다’라는 뜻이에요. 무서워하는 대상이나 상황을 말할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m afraid of making mistakes.’라고 말하면 ‘실수하는 게 두려워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1017-be-bad-at',
     sourceId: 1017,
-    phrase: 'be bad at',
+    phrase: 'be bad at A',
     meaningKo: '~을 못하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m bad at starting conversations.',
     exampleKo: '대화를 먼저 시작하는 것을 잘 못해요.',
     usageNuance:
-      "'be bad at'는 '무언가를 못하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be bad at A는 ‘~을 못하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I’m bad at starting conversations.’라고 말하면 ‘대화를 먼저 시작하는 것을 잘 못해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1018-be-bored-with',
     sourceId: 1018,
-    phrase: 'be bored with',
+    phrase: 'be bored with A',
     meaningKo: '~에 지루해하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m bored with this routine.',
     exampleKo: '이 루틴이 지루해요.',
     usageNuance:
-      "'be bored with'는 '어떤 대상이나 상황에 지루해하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be bored with A는 ‘~에 지루해하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m bored with this routine.’라고 말하면 ‘이 루틴이 지루해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1019-be-excited-about',
     sourceId: 1019,
-    phrase: 'be excited about',
+    phrase: 'be excited about A',
     meaningKo: '~에 신나다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m excited about the trip.',
     exampleKo: '여행이 기대돼요.',
     usageNuance:
-      "'be excited about'는 '어떤 대상이나 상황에 신나다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be excited about A는 ‘~에 신나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m excited about the trip.’라고 말하면 ‘여행이 기대돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1020-be-friendly-with',
     sourceId: 1020,
-    phrase: 'be friendly with',
+    phrase: 'be friendly with A',
     meaningKo: '~와 친하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m friendly with my coworkers.',
     exampleKo: '동료들과 친하게 지내요.',
     usageNuance:
-      "'be friendly with'는 '누군가와 친하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be friendly with A는 ‘~와 친하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m friendly with my coworkers.’라고 말하면 ‘동료들과 친하게 지내요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1021-be-happy-with',
     sourceId: 1021,
-    phrase: 'be happy with',
+    phrase: 'be happy with A',
     meaningKo: '~에 만족하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m happy with the result.',
     exampleKo: '결과에 만족해요.',
     usageNuance:
-      "'be happy with'는 '어떤 대상이나 상황에 만족하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be happy with A는 ‘~에 만족하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m happy with the result.’라고 말하면 ‘결과에 만족해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1022-be-into',
     sourceId: 1022,
-    phrase: 'be into',
+    phrase: 'be into A',
     meaningKo: '~에 관심이 많다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m into football.',
     exampleKo: '저는 축구에 관심이 많아요.',
     usageNuance:
-      "'be into'는 '어떤 대상이나 상황에 관심이 많다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be into A는 ‘~에 관심이 많다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘I’m into football.’라고 말하면 ‘저는 축구에 관심이 많아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1023-be-nervous-about',
     sourceId: 1023,
-    phrase: 'be nervous about',
+    phrase: 'be nervous about A',
     meaningKo: '~에 긴장하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m nervous about the interview.',
     exampleKo: '면접 때문에 긴장돼요.',
     usageNuance:
-      "'be nervous about'는 '어떤 대상이나 상황에 긴장하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be nervous about A는 ‘~에 긴장하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m nervous about the interview.’라고 말하면 ‘면접 때문에 긴장돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1024-be-scared-of',
     sourceId: 1024,
-    phrase: 'be scared of',
+    phrase: 'be scared of A',
     meaningKo: '~을 무서워하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m scared of speaking first.',
     exampleKo: '먼저 말 거는 게 무서워요.',
     usageNuance:
-      "'be scared of'는 '무언가를 무서워하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be scared of A는 ‘~을 무서워하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m scared of speaking first.’라고 말하면 ‘먼저 말 거는 게 무서워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1025-be-sorry-about',
     sourceId: 1025,
-    phrase: 'be sorry about',
+    phrase: 'be sorry about A',
     meaningKo: '~에 대해 유감이다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m sorry about yesterday.',
     exampleKo: '어제 일은 미안해요.',
     usageNuance:
-      "'be sorry about'는 '어떤 것에 대해 유감이다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be sorry about A는 ‘~에 대해 유감이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m sorry about yesterday.’라고 말하면 ‘어제 일은 미안해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1026-be-sorry-for',
     sourceId: 1026,
-    phrase: 'be sorry for',
+    phrase: 'be sorry for A',
     meaningKo: '~에 대해 미안하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m sorry for the mistake.',
     exampleKo: '실수해서 죄송합니다.',
     usageNuance:
-      "'be sorry for'는 '어떤 것에 대해 미안하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be sorry for A는 ‘~에 대해 미안하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m sorry for the mistake.’라고 말하면 ‘실수해서 죄송합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1027-be-thankful-for',
     sourceId: 1027,
-    phrase: 'be thankful for',
+    phrase: 'be thankful for A',
     meaningKo: '~에 감사하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m thankful for your help.',
     exampleKo: '도움에 감사해요.',
     usageNuance:
-      "'be thankful for'는 '어떤 대상이나 상황에 감사하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be thankful for A는 ‘~에 감사하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m thankful for your help.’라고 말하면 ‘도움에 감사해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1028-be-tired-of',
     sourceId: 1028,
-    phrase: 'be tired of',
+    phrase: 'be tired of A',
     meaningKo: '~에 질리다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m tired of making the same mistake.',
     exampleKo: '같은 실수를 반복하는 게 지겨워요.',
     usageNuance:
-      "'be tired of'는 '어떤 대상이나 상황에 질리다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be tired of A는 ‘~에 질리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I’m tired of making the same mistake.’라고 말하면 ‘같은 실수를 반복하는 게 지겨워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1029-be-upset-about',
     sourceId: 1029,
-    phrase: 'be upset about',
+    phrase: 'be upset about A',
     meaningKo: '~에 속상하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m upset about what happened.',
     exampleKo: '일어난 일 때문에 속상해요.',
     usageNuance:
-      "'be upset about'는 '어떤 대상이나 상황에 속상하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be upset about A는 ‘~에 속상하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m upset about what happened.’라고 말하면 ‘일어난 일 때문에 속상해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1030-be-worried-about',
     sourceId: 1030,
-    phrase: 'be worried about',
+    phrase: 'be worried about A',
     meaningKo: '~을 걱정하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m worried about my English.',
     exampleKo: '제 영어가 걱정돼요.',
     usageNuance:
-      "'be worried about'는 '무언가를 걱정하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be worried about A는 ‘~을 걱정하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m worried about my English.’라고 말하면 ‘제 영어가 걱정돼요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1031-root-for',
     sourceId: 1031,
-    phrase: 'root for',
+    phrase: 'root for A',
     meaningKo: '~을 응원하다',
     category: 'Daily',
     level: 'A2',
     example: 'I’m rooting for you.',
     exampleKo: '널 응원하고 있어.',
     usageNuance:
-      "'root for'는 '무언가를 응원하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 root + for + person/team처럼 잡으면 이해하기 쉽습니다.",
+      'root for A는 ‘~을 응원하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m rooting for you.’라고 말하면 ‘널 응원하고 있어.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1032-be-good-with',
     sourceId: 1032,
-    phrase: 'be good with',
+    phrase: 'be good with A',
     meaningKo: '~을 잘 다루다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m good with people.',
     exampleKo: '저는 사람들을 잘 대합니다.',
     usageNuance:
-      "'be good with'는 '무언가를 잘 다루다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be good with A는 ‘~을 잘 다루다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m good with people.’라고 말하면 ‘저는 사람들을 잘 대합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1033-be-grateful-for',
     sourceId: 1033,
-    phrase: 'be grateful for',
+    phrase: 'be grateful for A',
     meaningKo: '~에 감사하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m grateful for this opportunity.',
     exampleKo: '이 기회에 감사드립니다.',
     usageNuance:
-      "'be grateful for'는 '어떤 대상이나 상황에 감사하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be grateful for A는 ‘~에 감사하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m grateful for this opportunity.’라고 말하면 ‘이 기회에 감사드립니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1034-be-open-to',
     sourceId: 1034,
-    phrase: 'be open to',
+    phrase: 'be open to A',
     meaningKo: '~에 열려 있다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m open to new ideas.',
     exampleKo: '새로운 아이디어에 열려 있어요.',
     usageNuance:
-      "'be open to'는 '어떤 대상이나 상황에 열려 있다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be open to A는 ‘~에 열려 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m open to new ideas.’라고 말하면 ‘새로운 아이디어에 열려 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1035-be-satisfied-with',
     sourceId: 1035,
-    phrase: 'be satisfied with',
+    phrase: 'be satisfied with A',
     meaningKo: '~에 만족하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m satisfied with my progress.',
     exampleKo: '제 발전에 만족해요.',
     usageNuance:
-      "'be satisfied with'는 '어떤 대상이나 상황에 만족하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be satisfied with A는 ‘~에 만족하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m satisfied with my progress.’라고 말하면 ‘제 발전에 만족해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1036-be-serious-about',
     sourceId: 1036,
-    phrase: 'be serious about',
+    phrase: 'be serious about A',
     meaningKo: '~에 진지하다',
     category: 'Daily',
     level: 'B1',
     example: 'I’m serious about improving my English.',
     exampleKo: '영어 실력 향상에 진지합니다.',
     usageNuance:
-      "'be serious about'는 '어떤 대상이나 상황에 진지하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be serious about A는 ‘~에 진지하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m serious about improving my English.’라고 말하면 ‘영어 실력 향상에 진지합니다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1037-be-angry-with',
     sourceId: 1037,
-    phrase: 'be angry with',
+    phrase: 'be angry with A',
     meaningKo: '~에게 화나다',
     category: 'Daily',
     level: 'A2',
     example: 'I was angry with myself.',
     exampleKo: '제 자신에게 화가 났어요.',
     usageNuance:
-      "'be angry with'는 '어떤 대상이나 상황에 게 화나다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be angry with A는 ‘~에게 화나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I was angry with myself.’라고 말하면 ‘제 자신에게 화가 났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1038-be-honest-with',
     sourceId: 1038,
-    phrase: 'be honest with',
+    phrase: 'be honest with A',
     meaningKo: '~에게 솔직하다',
     category: 'Daily',
     level: 'A2',
     example: 'Be honest with me.',
     exampleKo: '저에게 솔직히 말해주세요.',
     usageNuance:
-      "'be honest with'는 '어떤 대상이나 상황에 게 솔직하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be honest with A는 ‘~에게 솔직하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Be honest with me.’라고 말하면 ‘저에게 솔직히 말해주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1039-be-kind-to',
     sourceId: 1039,
-    phrase: 'be kind to',
+    phrase: 'be kind to A',
     meaningKo: '~에게 친절하다',
     category: 'Daily',
     level: 'A2',
     example: 'She was kind to me.',
     exampleKo: '그녀는 저에게 친절했어요.',
     usageNuance:
-      "'be kind to'는 '어떤 대상이나 상황에 게 친절하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be kind to A는 ‘~에게 친절하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘She was kind to me.’라고 말하면 ‘그녀는 저에게 친절했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1040-be-mad-at',
     sourceId: 1040,
-    phrase: 'be mad at',
+    phrase: 'be mad at A',
     meaningKo: '~에게 화나다',
     category: 'Daily',
     level: 'A2',
     example: 'She was mad at me.',
     exampleKo: '그녀는 저에게 화가 났어요.',
     usageNuance:
-      "'be mad at'는 '어떤 대상이나 상황에 게 화나다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be mad at A는 ‘~에게 화나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘She was mad at me.’라고 말하면 ‘그녀는 저에게 화가 났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1041-be-rude-to',
     sourceId: 1041,
-    phrase: 'be rude to',
+    phrase: 'be rude to A',
     meaningKo: '~에게 무례하다',
     category: 'Daily',
     level: 'A2',
     example: 'Don’t be rude to customers.',
     exampleKo: '고객에게 무례하게 굴지 마세요.',
     usageNuance:
-      "'be rude to'는 '어떤 대상이나 상황에 게 무례하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be rude to A는 ‘~에게 무례하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘Don’t be rude to customers.’라고 말하면 ‘고객에게 무례하게 굴지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1042-cheer-for',
     sourceId: 1042,
-    phrase: 'cheer for',
+    phrase: 'cheer for A',
     meaningKo: '~을 응원하다',
     category: 'Daily',
     level: 'A2',
     example: 'Who are you cheering for?',
     exampleKo: '누구를 응원하고 있어요?',
     usageNuance:
-      "'cheer for'는 '무언가를 응원하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 cheer + for + team/person처럼 잡으면 이해하기 쉽습니다.",
+      'cheer for A는 ‘~을 응원하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘Who are you cheering for?’라고 말하면 ‘누구를 응원하고 있어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13558,228 +13558,228 @@ export const wordBank = [
     example: 'I invited her to the party.',
     exampleKo: '그녀를 파티에 초대했어요.',
     usageNuance:
-      "'invite someone to'는 '누구를 ~에 초대하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 invite + person + to + event/place처럼 잡으면 이해하기 쉽습니다.",
+      'invite someone to는 ‘누구를 ~에 초대하다’라는 뜻이에요. 사람을 행사, 식사, 장소에 부를 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I invited her to the party.’라고 말하면 ‘그녀를 파티에 초대했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1044-laugh-about',
     sourceId: 1044,
-    phrase: 'laugh about',
+    phrase: 'laugh about A',
     meaningKo: '~에 대해 웃다',
     category: 'Daily',
     level: 'A2',
     example: 'We still laugh about that mistake.',
     exampleKo: '우리는 아직도 그 실수에 대해 웃어요.',
     usageNuance:
-      "'laugh about'는 '어떤 것에 대해 웃다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 laugh + about + thing처럼 잡으면 이해하기 쉽습니다.",
+      'laugh about A는 ‘~에 대해 웃다’라는 뜻이에요. 사람, 농담, 상황을 보고 웃을 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘We still laugh about that mistake.’라고 말하면 ‘우리는 아직도 그 실수에 대해 웃어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1045-nod-to',
     sourceId: 1045,
-    phrase: 'nod to',
+    phrase: 'nod to A',
     meaningKo: '~에게 고개를 끄덕이다',
     category: 'Daily',
     level: 'A2',
     example: 'He nodded to me as he passed.',
     exampleKo: '그는 지나가며 나에게 고개를 끄덕였어요.',
     usageNuance:
-      "'nod to'는 '어떤 대상이나 상황에 게 고개를 끄덕이다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 nod + to + person처럼 잡으면 이해하기 쉽습니다.",
+      'nod to A는 ‘~에게 고개를 끄덕이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘He nodded to me as he passed.’라고 말하면 ‘그는 지나가며 나에게 고개를 끄덕였어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1046-be-ashamed-of',
     sourceId: 1046,
-    phrase: 'be ashamed of',
+    phrase: 'be ashamed of A',
     meaningKo: '~을 부끄러워하다',
     category: 'Daily',
     level: 'B1',
     example: 'Don’t be ashamed of your accent.',
     exampleKo: '네 억양을 부끄러워하지 마세요.',
     usageNuance:
-      "'be ashamed of'는 '무언가를 부끄러워하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be ashamed of A는 ‘~을 부끄러워하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘Don’t be ashamed of your accent.’라고 말하면 ‘네 억양을 부끄러워하지 마세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1047-be-disappointed-with',
     sourceId: 1047,
-    phrase: 'be disappointed with',
+    phrase: 'be disappointed with A',
     meaningKo: '~에 실망하다',
     category: 'Daily',
     level: 'B1',
     example: 'I was disappointed with the service.',
     exampleKo: '서비스에 실망했어요.',
     usageNuance:
-      "'be disappointed with'는 '어떤 대상이나 상황에 실망하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be disappointed with A는 ‘~에 실망하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I was disappointed with the service.’라고 말하면 ‘서비스에 실망했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1048-compete-in',
     sourceId: 1048,
-    phrase: 'compete in',
+    phrase: 'compete in A',
     meaningKo: '~에 참가하다',
     category: 'Daily',
     level: 'B1',
     example: 'She competed in a local race.',
     exampleKo: '그녀는 지역 경주에 참가했어요.',
     usageNuance:
-      "'compete in'는 '어떤 대상이나 상황에 참가하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compete + in + event처럼 잡으면 이해하기 쉽습니다.",
+      'compete in A는 ‘~에 참가하다’라는 뜻이에요. 수업, 회의, 프로젝트, 활동에 참여할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘She competed in a local race.’라고 말하면 ‘그녀는 지역 경주에 참가했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1049-compliment-someone-on',
     sourceId: 1049,
-    phrase: 'compliment someone on',
+    phrase: 'compliment someone on A',
     meaningKo: '누구에게 ~에 대해 칭찬하다',
     category: 'Daily',
     level: 'B1',
     example: 'She complimented me on my English.',
     exampleKo: '그녀가 제 영어를 칭찬해줬어요.',
     usageNuance:
-      "'compliment someone on'는 '누구에게 ~에 대해 칭찬하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 compliment + person + on + noun처럼 잡으면 이해하기 쉽습니다.",
+      'compliment someone on A는 ‘누구에게 ~에 대해 칭찬하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘She complimented me on my English.’라고 말하면 ‘그녀가 제 영어를 칭찬해줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1050-congratulate-someone-on',
     sourceId: 1050,
-    phrase: 'congratulate someone on',
+    phrase: 'congratulate someone on A',
     meaningKo: '누구에게 ~에 대해 축하하다',
     category: 'Daily',
     level: 'B1',
     example: 'I congratulated him on his new job.',
     exampleKo: '그의 새 직장을 축하해줬어요.',
     usageNuance:
-      "'congratulate someone on'는 '누구에게 ~에 대해 축하하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 congratulate + person + on + achievement처럼 잡으면 이해하기 쉽습니다.",
+      'congratulate someone on A는 ‘누구에게 ~에 대해 축하하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 사람을 넣고, A 자리에는 이유·대상·내용을 넣으면 돼요. 예문처럼 ‘I congratulated him on his new job.’라고 말하면 ‘그의 새 직장을 축하해줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1051-flirt-with',
     sourceId: 1051,
-    phrase: 'flirt with',
+    phrase: 'flirt with A',
     meaningKo: '~에게 플러팅하다 / 추파를 던지다',
     category: 'Daily',
     level: 'B1',
     example: 'He was flirting with her at the party.',
     exampleKo: '그는 파티에서 그녀에게 플러팅하고 있었어요.',
     usageNuance:
-      "'flirt with'는 '어떤 대상이나 상황에 게 플러팅하다 / 추파를 던지다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 flirt + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'flirt with A는 ‘~에게 플러팅하다 / 추파를 던지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘He was flirting with her at the party.’라고 말하면 ‘그는 파티에서 그녀에게 플러팅하고 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1052-invite-over',
     sourceId: 1052,
-    phrase: 'invite over',
+    phrase: 'invite over A',
     meaningKo: '~을 집으로 초대하다',
     category: 'Daily',
     level: 'B1',
     example: 'I invited my friends over for dinner.',
     exampleKo: '친구들을 저녁 식사에 초대했어요.',
     usageNuance:
-      "'invite over'는 '무언가를 집으로 초대하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 invite + person + over처럼 잡으면 이해하기 쉽습니다.",
+      'invite over A는 ‘~을 집으로 초대하다’라는 뜻이에요. 사람을 행사, 식사, 장소에 부를 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I invited my friends over for dinner.’라고 말하면 ‘친구들을 저녁 식사에 초대했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1053-side-with',
     sourceId: 1053,
-    phrase: 'side with',
+    phrase: 'side with A',
     meaningKo: '~의 편을 들다',
     category: 'Daily',
     level: 'B1',
     example: 'I don’t want to side with anyone.',
     exampleKo: '저는 누구 편도 들고 싶지 않아요.',
     usageNuance:
-      "'side with'는 '무언가의 편을 들다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 side with + person/group처럼 잡으면 이해하기 쉽습니다.",
+      'side with A는 ‘~의 편을 들다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I don’t want to side with anyone.’라고 말하면 ‘저는 누구 편도 들고 싶지 않아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1054-converse-with',
     sourceId: 1054,
-    phrase: 'converse with',
+    phrase: 'converse with A',
     meaningKo: '~와 대화하다',
     category: 'Daily',
     level: 'B2',
     example: 'I had a chance to converse with locals.',
     exampleKo: '현지인들과 대화할 기회가 있었어요.',
     usageNuance:
-      "'converse with'는 '누군가와 대화하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 converse + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'converse with A는 ‘~와 대화하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I had a chance to converse with locals.’라고 말하면 ‘현지인들과 대화할 기회가 있었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1055-hold-against',
     sourceId: 1055,
-    phrase: 'hold against',
+    phrase: 'hold against A',
     meaningKo: '~을 두고 원망하다',
     category: 'Daily',
     level: 'B2',
     example: 'I won’t hold it against you.',
     exampleKo: '그걸 두고 너를 원망하지 않을게.',
     usageNuance:
-      "'hold against'는 '무언가를 두고 원망하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 hold + against + person처럼 잡으면 이해하기 쉽습니다.",
+      'hold against A는 ‘~을 두고 원망하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘I won’t hold it against you.’라고 말하면 ‘그걸 두고 너를 원망하지 않을게.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1056-level-with',
     sourceId: 1056,
-    phrase: 'level with',
+    phrase: 'level with A',
     meaningKo: '~에게 솔직하게 말하다',
     category: 'Daily',
     level: 'B2',
     example: 'Let me level with you.',
     exampleKo: '솔직히 말할게요.',
     usageNuance:
-      "'level with'는 '어떤 대상이나 상황에 게 솔직하게 말하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 level + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'level with A는 ‘~에게 솔직하게 말하다’라는 뜻이에요. 상대와 직접 이야기하거나 연락할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘Let me level with you.’라고 말하면 ‘솔직히 말할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1057-rally-around',
     sourceId: 1057,
-    phrase: 'rally around',
+    phrase: 'rally around A',
     meaningKo: '~을 중심으로 뭉치다',
     category: 'Daily',
     level: 'B2',
     example: 'The team rallied around their captain.',
     exampleKo: '팀은 주장 중심으로 뭉쳤어요.',
     usageNuance:
-      "'rally around'는 '무언가를 중심으로 뭉치다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 rally + around + person/cause처럼 잡으면 이해하기 쉽습니다.",
+      'rally around A는 ‘~을 중심으로 뭉치다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 주변을 둘러볼 장소나 중심 주제를 넣을 수 있어요. 예문처럼 ‘The team rallied around their captain.’라고 말하면 ‘팀은 주장 중심으로 뭉쳤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1058-reason-with',
     sourceId: 1058,
-    phrase: 'reason with',
+    phrase: 'reason with A',
     meaningKo: '~을 설득하려 하다',
     category: 'Daily',
     level: 'B2',
     example: 'I tried to reason with him.',
     exampleKo: '그를 설득해보려고 했어요.',
     usageNuance:
-      "'reason with'는 '무언가를 설득하려 하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reason + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'reason with A는 ‘~을 설득하려 하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I tried to reason with him.’라고 말하면 ‘그를 설득해보려고 했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1059-reconcile-with',
     sourceId: 1059,
-    phrase: 'reconcile with',
+    phrase: 'reconcile with A',
     meaningKo: '~와 화해하다',
     category: 'Daily',
     level: 'B2',
     example: 'He reconciled with his friend.',
     exampleKo: '그는 친구와 화해했어요.',
     usageNuance:
-      "'reconcile with'는 '누군가와 화해하다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reconcile + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'reconcile with A는 ‘~와 화해하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘He reconciled with his friend.’라고 말하면 ‘그는 친구와 화해했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1060-turn-against',
     sourceId: 1060,
-    phrase: 'turn against',
+    phrase: 'turn against A',
     meaningKo: '~에게 등을 돌리다',
     category: 'Daily',
     level: 'B2',
     example: 'His friends turned against him.',
     exampleKo: '친구들이 그에게 등을 돌렸어요.',
     usageNuance:
-      "'turn against'는 '어떤 대상이나 상황에 게 등을 돌리다'라는 뜻으로, 친구나 처음 만난 사람과 가볍게 대화할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 turn + against + person처럼 잡으면 이해하기 쉽습니다.",
+      'turn against A는 ‘~에게 등을 돌리다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 반대하거나 대비하는 대상을 넣으면 돼요. 예문처럼 ‘His friends turned against him.’라고 말하면 ‘친구들이 그에게 등을 돌렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13792,7 +13792,7 @@ export const wordBank = [
     example: 'Can I buy a ticket here?',
     exampleKo: '여기서 표를 살 수 있나요?',
     usageNuance:
-      "'Can I buy a ticket here?'는 '여기서 표를 살 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I buy a ticket here?는 ‘여기서 표를 살 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I buy a ticket here?’라고 말하면 ‘여기서 표를 살 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13805,7 +13805,7 @@ export const wordBank = [
     example: 'Can I cancel my booking?',
     exampleKo: '예약을 취소할 수 있나요?',
     usageNuance:
-      "'Can I cancel my booking?'는 '예약을 취소할 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I cancel my booking?는 ‘예약을 취소할 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I cancel my booking?’라고 말하면 ‘예약을 취소할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13818,7 +13818,7 @@ export const wordBank = [
     example: 'Can I change my booking?',
     exampleKo: '예약을 변경할 수 있나요?',
     usageNuance:
-      "'Can I change my booking?'는 '예약을 변경할 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I change my booking?는 ‘예약을 변경할 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I change my booking?’라고 말하면 ‘예약을 변경할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13831,7 +13831,7 @@ export const wordBank = [
     example: 'Can I check in now?',
     exampleKo: '지금 체크인할 수 있나요?',
     usageNuance:
-      "'Can I check in now?'는 '지금 체크인할 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I check in now?는 ‘지금 체크인할 수 있나요?’라는 뜻이에요. 숙소나 공항에서 도착 절차를 할 때 써요. 예문처럼 ‘Can I check in now?’라고 말하면 ‘지금 체크인할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13844,7 +13844,7 @@ export const wordBank = [
     example: 'Can I get a timetable?',
     exampleKo: '시간표를 받을 수 있나요?',
     usageNuance:
-      "'Can I get a timetable?'는 '시간표를 받을 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I get a timetable?는 ‘시간표를 받을 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I get a timetable?’라고 말하면 ‘시간표를 받을 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13857,7 +13857,7 @@ export const wordBank = [
     example: 'Can I have the Wi-Fi password?',
     exampleKo: '와이파이 비밀번호를 받을 수 있나요?',
     usageNuance:
-      "'Can I have the Wi-Fi password?'는 '와이파이 비밀번호를 받을 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I have the Wi-Fi password?는 ‘와이파이 비밀번호를 받을 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I have the Wi-Fi password?’라고 말하면 ‘와이파이 비밀번호를 받을 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13870,7 +13870,7 @@ export const wordBank = [
     example: 'Can I leave my bag here?',
     exampleKo: '가방을 여기 둬도 될까요?',
     usageNuance:
-      "'Can I leave my bag here?'는 '가방을 여기 둬도 될까요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I leave my bag here?는 ‘가방을 여기 둬도 될까요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I leave my bag here?’라고 말하면 ‘가방을 여기 둬도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13883,7 +13883,7 @@ export const wordBank = [
     example: 'Can I store my luggage here?',
     exampleKo: '짐을 여기 보관할 수 있나요?',
     usageNuance:
-      "'Can I store my luggage here?'는 '짐을 여기 보관할 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I store my luggage here?는 ‘짐을 여기 보관할 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can I store my luggage here?’라고 말하면 ‘짐을 여기 보관할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13896,7 +13896,7 @@ export const wordBank = [
     example: 'Can you show me on the map?',
     exampleKo: '지도에서 보여주실 수 있나요?',
     usageNuance:
-      "'Can you show me on the map?'는 '지도에서 보여주실 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you show me on the map?는 ‘지도에서 보여주실 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can you show me on the map?’라고 말하면 ‘지도에서 보여주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13909,7 +13909,7 @@ export const wordBank = [
     example: 'Can you take a photo of me?',
     exampleKo: '사진 좀 찍어주실 수 있나요?',
     usageNuance:
-      "'Can you take a photo of me?'는 '사진 좀 찍어주실 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you take a photo of me?는 ‘사진 좀 찍어주실 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Can you take a photo of me?’라고 말하면 ‘사진 좀 찍어주실 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13922,7 +13922,7 @@ export const wordBank = [
     example: 'Do I need a reservation?',
     exampleKo: '예약이 필요한가요?',
     usageNuance:
-      "'Do I need a reservation?'는 '예약이 필요한가요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do I need a reservation?는 ‘예약이 필요한가요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Do I need a reservation?’라고 말하면 ‘예약이 필요한가요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13935,7 +13935,7 @@ export const wordBank = [
     example: 'Do you have any rooms available tonight?',
     exampleKo: '오늘 밤 남는 방이 있나요?',
     usageNuance:
-      "'Do you have any rooms available?'는 '남는 방이 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you have any rooms available?는 ‘남는 방이 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Do you have any rooms available tonight?’라고 말하면 ‘오늘 밤 남는 방이 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13948,7 +13948,7 @@ export const wordBank = [
     example: 'Do you have Wi-Fi?',
     exampleKo: '와이파이가 있나요?',
     usageNuance:
-      "'Do you have Wi-Fi?'는 '와이파이가 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Do you have Wi-Fi?는 ‘와이파이가 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Do you have Wi-Fi?’라고 말하면 ‘와이파이가 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13961,7 +13961,7 @@ export const wordBank = [
     example: 'How do I get to the station?',
     exampleKo: '역에 어떻게 가나요?',
     usageNuance:
-      "'How do I get to...?'는 '어떤 대상이나 상황에 어떻게 가나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How do I get to...?는 ‘~에 어떻게 가나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘How do I get to the station?’라고 말하면 ‘역에 어떻게 가나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13974,7 +13974,7 @@ export const wordBank = [
     example: 'How long does it take by bus?',
     exampleKo: '버스로 얼마나 걸려요?',
     usageNuance:
-      "'How long does it take?'는 '얼마나 걸려요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How long does it take?는 ‘얼마나 걸려요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘How long does it take by bus?’라고 말하면 ‘버스로 얼마나 걸려요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -13987,7 +13987,7 @@ export const wordBank = [
     example: 'How much is a ticket?',
     exampleKo: '표가 얼마예요?',
     usageNuance:
-      "'How much is a ticket?'는 '표가 얼마예요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How much is a ticket?는 ‘표가 얼마예요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘How much is a ticket?’라고 말하면 ‘표가 얼마예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14000,7 +14000,7 @@ export const wordBank = [
     example: 'I need directions to the beach.',
     exampleKo: '해변까지 길 안내가 필요해요.',
     usageNuance:
-      "'I need directions.'는 '길 안내가 필요해요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need directions.는 ‘길 안내가 필요해요’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. 예문처럼 ‘I need directions to the beach.’라고 말하면 ‘해변까지 길 안내가 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14013,7 +14013,7 @@ export const wordBank = [
     example: 'I think I’m lost.',
     exampleKo: '길을 잃은 것 같아요.',
     usageNuance:
-      "'I think I’m lost.'는 '길을 잃은 것 같아요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I think I’m lost.는 ‘길을 잃은 것 같아요’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. 예문처럼 ‘I think I’m lost.’라고 말하면 ‘길을 잃은 것 같아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14026,7 +14026,7 @@ export const wordBank = [
     example: 'Is it far from here?',
     exampleKo: '여기서 멀어요?',
     usageNuance:
-      "'Is it far from here?'는 '여기서 멀어요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is it far from here?는 ‘여기서 멀어요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is it far from here?’라고 말하면 ‘여기서 멀어요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14039,7 +14039,7 @@ export const wordBank = [
     example: 'Is it safe to swim here?',
     exampleKo: '여기서 수영해도 안전한가요?',
     usageNuance:
-      "'Is it safe to swim here?'는 '여기서 수영해도 안전한가요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is it safe to swim here?는 ‘여기서 수영해도 안전한가요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is it safe to swim here?’라고 말하면 ‘여기서 수영해도 안전한가요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14052,7 +14052,7 @@ export const wordBank = [
     example: 'Is there a toilet nearby?',
     exampleKo: '근처에 화장실이 있나요?',
     usageNuance:
-      "'Is there a toilet nearby?'는 '근처에 화장실이 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is there a toilet nearby?는 ‘근처에 화장실이 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is there a toilet nearby?’라고 말하면 ‘근처에 화장실이 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14065,7 +14065,7 @@ export const wordBank = [
     example: 'Is this the right platform?',
     exampleKo: '이 플랫폼이 맞나요?',
     usageNuance:
-      "'Is this the right platform?'는 '이 플랫폼이 맞나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is this the right platform?는 ‘이 플랫폼이 맞나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is this the right platform?’라고 말하면 ‘이 플랫폼이 맞나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14078,7 +14078,7 @@ export const wordBank = [
     example: 'Is this seat taken?',
     exampleKo: '이 자리 비었나요?',
     usageNuance:
-      "'Is this seat taken?'는 '이 자리 비었나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is this seat taken?는 ‘이 자리 비었나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is this seat taken?’라고 말하면 ‘이 자리 비었나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14091,7 +14091,7 @@ export const wordBank = [
     example: 'Is this the right bus to Yeppoon?',
     exampleKo: '예푼 가는 버스 맞나요?',
     usageNuance:
-      "'Is this the right bus?'는 '이 버스 맞나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is this the right bus?는 ‘이 버스 맞나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Is this the right bus to Yeppoon?’라고 말하면 ‘예푼 가는 버스 맞나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14104,7 +14104,7 @@ export const wordBank = [
     example: 'I’d like a one-way ticket.',
     exampleKo: '편도 티켓 주세요.',
     usageNuance:
-      "'I’d like a one-way ticket.'는 '편도 티켓을 주세요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’d like a one-way ticket.는 ‘편도 티켓을 주세요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’d like a one-way ticket.’라고 말하면 ‘편도 티켓 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14117,7 +14117,7 @@ export const wordBank = [
     example: 'I’d like a return ticket.',
     exampleKo: '왕복 티켓 주세요.',
     usageNuance:
-      "'I’d like a return ticket.'는 '왕복 티켓을 주세요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’d like a return ticket.는 ‘왕복 티켓을 주세요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’d like a return ticket.’라고 말하면 ‘왕복 티켓 주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14130,7 +14130,7 @@ export const wordBank = [
     example: 'I’d like to book a room.',
     exampleKo: '방을 예약하고 싶어요.',
     usageNuance:
-      "'I’d like to book a room.'는 '방을 예약하고 싶어요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’d like to book a room.는 ‘방을 예약하고 싶어요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’d like to book a room.’라고 말하면 ‘방을 예약하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14143,7 +14143,7 @@ export const wordBank = [
     example: 'I’m heading to the beach.',
     exampleKo: '해변으로 가는 중이에요.',
     usageNuance:
-      "'I’m heading to the beach.'는 '해변으로 가는 중이에요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m heading to the beach.는 ‘해변으로 가는 중이에요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’m heading to the beach.’라고 말하면 ‘해변으로 가는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14156,7 +14156,7 @@ export const wordBank = [
     example: 'I’m here for a few days.',
     exampleKo: '며칠 동안 여기 있어요.',
     usageNuance:
-      "'I’m here for a few days.'는 '며칠 동안 여기 있어요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m here for a few days.는 ‘며칠 동안 여기 있어요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’m here for a few days.’라고 말하면 ‘며칠 동안 여기 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14169,7 +14169,7 @@ export const wordBank = [
     example: 'I’m travelling alone.',
     exampleKo: '혼자 여행 중이에요.',
     usageNuance:
-      "'I’m travelling alone.'는 '혼자 여행 중이에요'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m travelling alone.는 ‘혼자 여행 중이에요’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘I’m travelling alone.’라고 말하면 ‘혼자 여행 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14182,7 +14182,7 @@ export const wordBank = [
     example: 'What time does it close?',
     exampleKo: '몇 시에 닫나요?',
     usageNuance:
-      "'What time does it close?'는 '몇 시에 닫나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What time does it close?는 ‘몇 시에 닫나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘What time does it close?’라고 말하면 ‘몇 시에 닫나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14195,7 +14195,7 @@ export const wordBank = [
     example: 'What time is checkout?',
     exampleKo: '체크아웃 시간이 몇 시예요?',
     usageNuance:
-      "'What time is checkout?'는 '체크아웃 시간이 몇 시예요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What time is checkout?는 ‘체크아웃 시간이 몇 시예요?’라는 뜻이에요. 사람, 농담, 상황을 보고 웃을 때 써요. 예문처럼 ‘What time is checkout?’라고 말하면 ‘체크아웃 시간이 몇 시예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14208,7 +14208,7 @@ export const wordBank = [
     example: 'What’s the best way to get there?',
     exampleKo: '거기 가는 가장 좋은 방법이 뭐예요?',
     usageNuance:
-      "'What’s the best way to get there?'는 '거기 가는 가장 좋은 방법이 뭐예요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What’s the best way to get there?는 ‘거기 가는 가장 좋은 방법이 뭐예요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘What’s the best way to get there?’라고 말하면 ‘거기 가는 가장 좋은 방법이 뭐예요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14221,7 +14221,7 @@ export const wordBank = [
     example: 'Where can I charge my phone?',
     exampleKo: '휴대폰을 어디서 충전할 수 있나요?',
     usageNuance:
-      "'Where can I charge my phone?'는 '휴대폰을 어디서 충전할 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where can I charge my phone?는 ‘휴대폰을 어디서 충전할 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Where can I charge my phone?’라고 말하면 ‘휴대폰을 어디서 충전할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14234,7 +14234,7 @@ export const wordBank = [
     example: 'Where can I rent a bike?',
     exampleKo: '자전거를 어디서 빌릴 수 있나요?',
     usageNuance:
-      "'Where can I rent a bike?'는 '자전거를 어디서 빌릴 수 있나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where can I rent a bike?는 ‘자전거를 어디서 빌릴 수 있나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Where can I rent a bike?’라고 말하면 ‘자전거를 어디서 빌릴 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14247,228 +14247,228 @@ export const wordBank = [
     example: 'Where should I get off?',
     exampleKo: '어디서 내려야 하나요?',
     usageNuance:
-      "'Where should I get off?'는 '어디서 내려야 하나요?'라는 의미로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Where should I get off?는 ‘어디서 내려야 하나요?’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 예문처럼 ‘Where should I get off?’라고 말하면 ‘어디서 내려야 하나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1097-go-to',
     sourceId: 1097,
-    phrase: 'go to',
+    phrase: 'go to A',
     meaningKo: '~에 가다',
     category: 'Travel',
     level: 'A1',
     example: 'I’m going to Yeppoon tomorrow.',
     exampleKo: '내일 예푼에 가요.',
     usageNuance:
-      "'go to'는 '어떤 대상이나 상황에 가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'go to A는 ‘~에 가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m going to Yeppoon tomorrow.’라고 말하면 ‘내일 예푼에 가요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1098-head-to',
     sourceId: 1098,
-    phrase: 'head to',
+    phrase: 'head to A',
     meaningKo: '~로 향하다',
     category: 'Travel',
     level: 'A2',
     example: 'I’m heading to the station.',
     exampleKo: '역으로 가는 중이에요.',
     usageNuance:
-      "'head to'는 '어떤 곳이나 방법으로 향하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'head to A는 ‘~로 향하다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I’m heading to the station.’라고 말하면 ‘역으로 가는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1099-stay-at',
     sourceId: 1099,
-    phrase: 'stay at',
+    phrase: 'stay at A',
     meaningKo: '~에 머물다',
     category: 'Travel',
     level: 'A2',
     example: 'I’m staying at a backpackers.',
     exampleKo: '백패커스에 머물고 있어요.',
     usageNuance:
-      "'stay at'는 '어떤 대상이나 상황에 머물다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'stay at A는 ‘~에 머물다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I’m staying at a backpackers.’라고 말하면 ‘백패커스에 머물고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1100-travel-around',
     sourceId: 1100,
-    phrase: 'travel around',
+    phrase: 'travel around A',
     meaningKo: '~을 돌아다니다',
     category: 'Travel',
     level: 'A2',
     example: 'I want to travel around Australia.',
     exampleKo: '호주를 여행하며 돌아다니고 싶어요.',
     usageNuance:
-      "'travel around'는 '무언가를 돌아다니다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'travel around A는 ‘~을 돌아다니다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 주변을 둘러볼 장소나 중심 주제를 넣을 수 있어요. 예문처럼 ‘I want to travel around Australia.’라고 말하면 ‘호주를 여행하며 돌아다니고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1101-travel-to',
     sourceId: 1101,
-    phrase: 'travel to',
+    phrase: 'travel to A',
     meaningKo: '~로 여행하다',
     category: 'Travel',
     level: 'A2',
     example: 'I want to travel to China.',
     exampleKo: '중국으로 여행 가고 싶어요.',
     usageNuance:
-      "'travel to'는 '어떤 곳이나 방법으로 여행하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'travel to A는 ‘~로 여행하다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I want to travel to China.’라고 말하면 ‘중국으로 여행 가고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1102-be-next-to',
     sourceId: 1102,
-    phrase: 'be next to',
+    phrase: 'be next to A',
     meaningKo: '~ 옆에 있다',
     category: 'Travel',
     level: 'A1',
     example: 'The café is next to the bank.',
     exampleKo: '카페는 은행 옆에 있어요.',
     usageNuance:
-      "'be next to'는 '무언가 옆에 있다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be next to A는 ‘~ 옆에 있다’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The café is next to the bank.’라고 말하면 ‘카페는 은행 옆에 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1103-be-across-from',
     sourceId: 1103,
-    phrase: 'be across from',
+    phrase: 'be across from A',
     meaningKo: '~ 맞은편에 있다',
     category: 'Travel',
     level: 'A2',
     example: 'The pharmacy is across from the station.',
     exampleKo: '약국은 역 맞은편에 있어요.',
     usageNuance:
-      "'be across from'는 '무언가 맞은편에 있다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be across from A는 ‘~ 맞은편에 있다’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The pharmacy is across from the station.’라고 말하면 ‘약국은 역 맞은편에 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1104-be-close-to',
     sourceId: 1104,
-    phrase: 'be close to',
+    phrase: 'be close to A',
     meaningKo: '~에 가깝다',
     category: 'Travel',
     level: 'A2',
     example: 'The hostel is close to the beach.',
     exampleKo: '호스텔은 해변과 가까워요.',
     usageNuance:
-      "'be close to'는 '어떤 대상이나 상황에 가깝다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be close to A는 ‘~에 가깝다’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘The hostel is close to the beach.’라고 말하면 ‘호스텔은 해변과 가까워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1105-be-far-from',
     sourceId: 1105,
-    phrase: 'be far from',
+    phrase: 'be far from A',
     meaningKo: '~에서 멀다',
     category: 'Travel',
     level: 'A2',
     example: 'The farm is far from town.',
     exampleKo: '농장은 시내에서 멀어요.',
     usageNuance:
-      "'be far from'는 '어떤 대상이나 상황에 서 멀다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be far from A는 ‘~에서 멀다’라는 뜻이에요. 위치, 거리, 방향을 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The farm is far from town.’라고 말하면 ‘농장은 시내에서 멀어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1106-check-in-at',
     sourceId: 1106,
-    phrase: 'check in at',
+    phrase: 'check in at A',
     meaningKo: '~에서 체크인하다',
     category: 'Travel',
     level: 'A2',
     example: 'We checked in at the hostel.',
     exampleKo: '호스텔에서 체크인했어요.',
     usageNuance:
-      "'check in at'는 '어떤 대상이나 상황에 서 체크인하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'check in at A는 ‘~에서 체크인하다’라는 뜻이에요. 숙소나 공항에서 도착 절차를 할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘We checked in at the hostel.’라고 말하면 ‘호스텔에서 체크인했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1107-check-out-of',
     sourceId: 1107,
-    phrase: 'check out of',
+    phrase: 'check out of A',
     meaningKo: '~에서 체크아웃하다',
     category: 'Travel',
     level: 'A2',
     example: 'I checked out of the hotel early.',
     exampleKo: '호텔에서 일찍 체크아웃했어요.',
     usageNuance:
-      "'check out of'는 '어떤 대상이나 상황에 서 체크아웃하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'check out of A는 ‘~에서 체크아웃하다’라는 뜻이에요. 사람, 농담, 상황을 보고 웃을 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘I checked out of the hotel early.’라고 말하면 ‘호텔에서 일찍 체크아웃했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1108-come-back-from',
     sourceId: 1108,
-    phrase: 'come back from',
+    phrase: 'come back from A',
     meaningKo: '~에서 돌아오다',
     category: 'Travel',
     level: 'A2',
     example: 'I came back from the beach.',
     exampleKo: '해변에서 돌아왔어요.',
     usageNuance:
-      "'come back from'는 '어떤 대상이나 상황에 서 돌아오다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'come back from A는 ‘~에서 돌아오다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I came back from the beach.’라고 말하면 ‘해변에서 돌아왔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1109-drive-through',
     sourceId: 1109,
-    phrase: 'drive through',
+    phrase: 'drive through A',
     meaningKo: '~을 지나 운전하다',
     category: 'Travel',
     level: 'A2',
     example: 'We drove through a small town.',
     exampleKo: '작은 마을을 지나 운전했어요.',
     usageNuance:
-      "'drive through'는 '무언가를 지나 운전하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 drive + through + place처럼 잡으면 이해하기 쉽습니다.",
+      'drive through A는 ‘~을 지나 운전하다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘We drove through a small town.’라고 말하면 ‘작은 마을을 지나 운전했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1110-drive-to',
     sourceId: 1110,
-    phrase: 'drive to',
+    phrase: 'drive to A',
     meaningKo: '~로 운전해서 가다',
     category: 'Travel',
     level: 'A2',
     example: 'We drove to the coast.',
     exampleKo: '해안으로 운전해서 갔어요.',
     usageNuance:
-      "'drive to'는 '어떤 곳이나 방법으로 운전해서 가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'drive to A는 ‘~로 운전해서 가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘We drove to the coast.’라고 말하면 ‘해안으로 운전해서 갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1111-drop-off-at',
     sourceId: 1111,
-    phrase: 'drop off at',
+    phrase: 'drop off at A',
     meaningKo: '~에 내려주다',
     category: 'Travel',
     level: 'A2',
     example: 'Please drop me off at the gate.',
     exampleKo: '문 앞에 내려주세요.',
     usageNuance:
-      "'drop off at'는 '어떤 대상이나 상황에 내려주다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'drop off at A는 ‘~에 내려주다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Please drop me off at the gate.’라고 말하면 ‘문 앞에 내려주세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1112-get-off-at',
     sourceId: 1112,
-    phrase: 'get off at',
+    phrase: 'get off at A',
     meaningKo: '~에서 내리다',
     category: 'Travel',
     level: 'A2',
     example: 'Get off at the next stop.',
     exampleKo: '다음 정류장에서 내리세요.',
     usageNuance:
-      "'get off at'는 '어떤 대상이나 상황에 서 내리다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'get off at A는 ‘~에서 내리다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘Get off at the next stop.’라고 말하면 ‘다음 정류장에서 내리세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1113-get-on-at',
     sourceId: 1113,
-    phrase: 'get on at',
+    phrase: 'get on at A',
     meaningKo: '~에서 타다',
     category: 'Travel',
     level: 'A2',
     example: 'I got on at the main station.',
     exampleKo: '중앙역에서 탔어요.',
     usageNuance:
-      "'get on at'는 '어떤 대상이나 상황에 서 타다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'get on at A는 ‘~에서 타다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘I got on at the main station.’라고 말하면 ‘중앙역에서 탔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14481,59 +14481,59 @@ export const wordBank = [
     example: 'Go past the supermarket.',
     exampleKo: '슈퍼마켓을 지나가세요.',
     usageNuance:
-      "'go past'는 '무언가를 지나가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'go past는 ‘~을 지나가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘Go past the supermarket.’라고 말하면 ‘슈퍼마켓을 지나가세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1115-pick-up-from',
     sourceId: 1115,
-    phrase: 'pick up from',
+    phrase: 'pick up from A',
     meaningKo: '~에서 데리러 오다',
     category: 'Travel',
     level: 'A2',
     example: 'Can you pick me up from the hostel?',
     exampleKo: '호스텔에서 저를 데리러 와줄 수 있나요?',
     usageNuance:
-      "'pick up from'는 '어떤 대상이나 상황에 서 데리러 오다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'pick up from A는 ‘~에서 데리러 오다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Can you pick me up from the hostel?’라고 말하면 ‘호스텔에서 저를 데리러 와줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1116-return-to',
     sourceId: 1116,
-    phrase: 'return to',
+    phrase: 'return to A',
     meaningKo: '~로 돌아가다',
     category: 'Travel',
     level: 'A2',
     example: 'I returned to the hostel.',
     exampleKo: '호스텔로 돌아갔어요.',
     usageNuance:
-      "'return to'는 '어떤 곳이나 방법으로 돌아가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'return to A는 ‘~로 돌아가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I returned to the hostel.’라고 말하면 ‘호스텔로 돌아갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1117-ride-to',
     sourceId: 1117,
-    phrase: 'ride to',
+    phrase: 'ride to A',
     meaningKo: '~로 타고 가다',
     category: 'Travel',
     level: 'A2',
     example: 'I rode my bike to work.',
     exampleKo: '자전거를 타고 출근했어요.',
     usageNuance:
-      "'ride to'는 '어떤 곳이나 방법으로 타고 가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'ride to A는 ‘~로 타고 가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘I rode my bike to work.’라고 말하면 ‘자전거를 타고 출근했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1118-stay-in',
     sourceId: 1118,
-    phrase: 'stay in',
+    phrase: 'stay in A',
     meaningKo: '~에 머물다',
     category: 'Travel',
     level: 'A2',
     example: 'I stayed in Brisbane for a week.',
     exampleKo: '브리즈번에 일주일 머물렀어요.',
     usageNuance:
-      "'stay in'는 '어떤 대상이나 상황에 머물다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'stay in A는 ‘~에 머물다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I stayed in Brisbane for a week.’라고 말하면 ‘브리즈번에 일주일 머물렀어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14546,7 +14546,7 @@ export const wordBank = [
     example: 'Can you take me to the station?',
     exampleKo: '역까지 데려다줄 수 있나요?',
     usageNuance:
-      "'take someone to'는 '누구를 ~로 데려가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'take someone to는 ‘누구를 ~로 데려가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘Can you take me to the station?’라고 말하면 ‘역까지 데려다줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14559,137 +14559,137 @@ export const wordBank = [
     example: 'We walked along the river.',
     exampleKo: '강을 따라 걸었어요.',
     usageNuance:
-      "'walk along'는 '무언가를 따라 걷다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'walk along는 ‘~을 따라 걷다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘We walked along the river.’라고 말하면 ‘강을 따라 걸었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1121-walk-through',
     sourceId: 1121,
-    phrase: 'walk through',
+    phrase: 'walk through A',
     meaningKo: '~을 걸어서 지나가다',
     category: 'Travel',
     level: 'A2',
     example: 'We walked through the park.',
     exampleKo: '공원을 걸어서 지나갔어요.',
     usageNuance:
-      "'walk through'는 '무언가를 걸어서 지나가다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'walk through A는 ‘~을 걸어서 지나가다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘We walked through the park.’라고 말하면 ‘공원을 걸어서 지나갔어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1122-circle-around',
     sourceId: 1122,
-    phrase: 'circle around',
+    phrase: 'circle around A',
     meaningKo: '~주위를 돌다',
     category: 'Travel',
     level: 'B1',
     example: 'We circled around the block looking for parking.',
     exampleKo: '주차할 곳을 찾으려고 블록 주위를 돌았어요.',
     usageNuance:
-      "'circle around'는 '무언가주위를 돌다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 circle + around + place처럼 잡으면 이해하기 쉽습니다.",
+      'circle around A는 ‘~주위를 돌다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 주변을 둘러볼 장소나 중심 주제를 넣을 수 있어요. 예문처럼 ‘We circled around the block looking for parking.’라고 말하면 ‘주차할 곳을 찾으려고 블록 주위를 돌았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1123-depart-from',
     sourceId: 1123,
-    phrase: 'depart from',
+    phrase: 'depart from A',
     meaningKo: '~에서 출발하다',
     category: 'Travel',
     level: 'B1',
     example: 'The bus departs from platform three.',
     exampleKo: '버스는 3번 플랫폼에서 출발해요.',
     usageNuance:
-      "'depart from'는 '어떤 대상이나 상황에 서 출발하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'depart from A는 ‘~에서 출발하다’라는 뜻이에요. 어딘가로 출발하거나 떠난다고 말할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The bus departs from platform three.’라고 말하면 ‘버스는 3번 플랫폼에서 출발해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1124-escape-to',
     sourceId: 1124,
-    phrase: 'escape to',
+    phrase: 'escape to A',
     meaningKo: '~로 잠시 떠나다 / 도피하다',
     category: 'Travel',
     level: 'B1',
     example: 'I escaped to the beach for the weekend.',
     exampleKo: '주말에 해변으로 떠났어요.',
     usageNuance:
-      "'escape to'는 '어떤 곳이나 방법으로 잠시 떠나다 / 도피하다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 escape + to + place처럼 잡으면 이해하기 쉽습니다.",
+      'escape to A는 ‘~로 잠시 떠나다 / 도피하다’라는 뜻이에요. 어딘가로 출발하거나 떠난다고 말할 때 써요. A 자리에는 Brisbane, work, school처럼 향하는 목적지를 넣으면 돼요. 예문처럼 ‘I escaped to the beach for the weekend.’라고 말하면 ‘주말에 해변으로 떠났어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1125-go-through',
     sourceId: 1125,
-    phrase: 'go through',
+    phrase: 'go through A',
     meaningKo: '~을 통과하다 / 겪다',
     category: 'Travel',
     level: 'B1',
     example: 'We went through security quickly.',
     exampleKo: '보안 검색을 빨리 통과했어요.',
     usageNuance:
-      "'go through'는 '무언가를 통과하다 / 겪다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'go through A는 ‘~을 통과하다 / 겪다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘We went through security quickly.’라고 말하면 ‘보안 검색을 빨리 통과했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1126-pack-into',
     sourceId: 1126,
-    phrase: 'pack into',
-    meaningKo: '~에 가득 넣다',
+    phrase: 'pack A into B',
+    meaningKo: 'A를 B에 넣다',
     category: 'Travel',
     level: 'B1',
     example: 'We packed everything into one bag.',
     exampleKo: '모든 것을 가방 하나에 넣었어요.',
     usageNuance:
-      "'pack into'는 '어떤 대상이나 상황에 가득 넣다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 pack + into + container처럼 잡으면 이해하기 쉽습니다.",
+      'pack A into B는 ‘A를 B에 넣다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘We packed everything into one bag.’라고 말하면 ‘모든 것을 가방 하나에 넣었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1127-transfer-at',
     sourceId: 1127,
-    phrase: 'transfer at',
+    phrase: 'transfer at A',
     meaningKo: '~에서 갈아타다',
     category: 'Travel',
     level: 'B1',
     example: 'You need to transfer at Central.',
     exampleKo: '센트럴에서 갈아타야 해요.',
     usageNuance:
-      "'transfer at'는 '어떤 대상이나 상황에 서 갈아타다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'transfer at A는 ‘~에서 갈아타다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘You need to transfer at Central.’라고 말하면 ‘센트럴에서 갈아타야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1128-wander-through',
     sourceId: 1128,
-    phrase: 'wander through',
+    phrase: 'wander through A',
     meaningKo: '~을 거닐다',
     category: 'Travel',
     level: 'B1',
     example: 'We wandered through the market.',
     exampleKo: '우리는 시장을 거닐었어요.',
     usageNuance:
-      "'wander through'는 '무언가를 거닐다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 wander + through + place처럼 잡으면 이해하기 쉽습니다.",
+      'wander through A는 ‘~을 거닐다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘We wandered through the market.’라고 말하면 ‘우리는 시장을 거닐었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1129-look-out-over',
     sourceId: 1129,
-    phrase: 'look out over',
+    phrase: 'look out over A',
     meaningKo: '~을 내려다보다',
     category: 'Travel',
     level: 'B2',
     example: 'The lookout looks out over the ocean.',
     exampleKo: '전망대가 바다를 내려다봐요.',
     usageNuance:
-      "'look out over'는 '무언가를 내려다보다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look out over A는 ‘~을 내려다보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘The lookout looks out over the ocean.’라고 말하면 ‘전망대가 바다를 내려다봐요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1130-open-onto',
     sourceId: 1130,
-    phrase: 'open onto',
+    phrase: 'open onto A',
     meaningKo: '~로 나 있다',
     category: 'Travel',
     level: 'B2',
     example: 'The room opens onto a small balcony.',
     exampleKo: '그 방은 작은 발코니로 나 있어요.',
     usageNuance:
-      "'open onto'는 '어떤 곳이나 방법으로 나 있다'라는 뜻으로, 여행 중 길찾기, 교통, 숙소, 예약 상황에서 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 open + onto + place처럼 잡으면 이해하기 쉽습니다.",
+      'open onto A는 ‘~로 나 있다’라는 뜻이에요. 숙소, 교통, 길찾기, 여행 일정처럼 이동과 관련된 상황에서 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘The room opens onto a small balcony.’라고 말하면 ‘그 방은 작은 발코니로 나 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14702,7 +14702,7 @@ export const wordBank = [
     example: 'Can I try again?',
     exampleKo: '다시 해봐도 될까요?',
     usageNuance:
-      "'Can I try again?'는 '다시 해봐도 될까요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I try again?는 ‘다시 해봐도 될까요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can I try again?’라고 말하면 ‘다시 해봐도 될까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14715,7 +14715,7 @@ export const wordBank = [
     example: 'Can you check my pronunciation?',
     exampleKo: '제 발음을 확인해줄 수 있나요?',
     usageNuance:
-      "'Can you check my pronunciation?'는 '제 발음을 확인해줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you check my pronunciation?는 ‘제 발음을 확인해줄 수 있나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can you check my pronunciation?’라고 말하면 ‘제 발음을 확인해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14728,7 +14728,7 @@ export const wordBank = [
     example: 'Can you correct my sentence?',
     exampleKo: '제 문장을 고쳐줄 수 있나요?',
     usageNuance:
-      "'Can you correct my sentence?'는 '제 문장을 고쳐줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you correct my sentence?는 ‘제 문장을 고쳐줄 수 있나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can you correct my sentence?’라고 말하면 ‘제 문장을 고쳐줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14741,7 +14741,7 @@ export const wordBank = [
     example: 'Can you explain it simply?',
     exampleKo: '간단하게 설명해줄 수 있나요?',
     usageNuance:
-      "'Can you explain it simply?'는 '간단하게 설명해줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you explain it simply?는 ‘간단하게 설명해줄 수 있나요?’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. 예문처럼 ‘Can you explain it simply?’라고 말하면 ‘간단하게 설명해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14754,7 +14754,7 @@ export const wordBank = [
     example: 'Can you give me an example?',
     exampleKo: '예문을 들어줄 수 있나요?',
     usageNuance:
-      "'Can you give me an example?'는 '예문을 들어줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you give me an example?는 ‘예문을 들어줄 수 있나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can you give me an example?’라고 말하면 ‘예문을 들어줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14767,7 +14767,7 @@ export const wordBank = [
     example: 'Can you make it simpler?',
     exampleKo: '더 쉽게 바꿔줄 수 있나요?',
     usageNuance:
-      "'Can you make it simpler?'는 '더 쉽게 바꿔줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you make it simpler?는 ‘더 쉽게 바꿔줄 수 있나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can you make it simpler?’라고 말하면 ‘더 쉽게 바꿔줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14780,7 +14780,7 @@ export const wordBank = [
     example: 'Can you speak more slowly?',
     exampleKo: '조금 천천히 말해줄 수 있나요?',
     usageNuance:
-      "'Can you speak more slowly?'는 '조금 천천히 말해줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you speak more slowly?는 ‘조금 천천히 말해줄 수 있나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can you speak more slowly?’라고 말하면 ‘조금 천천히 말해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14793,7 +14793,7 @@ export const wordBank = [
     example: 'How can I say this naturally?',
     exampleKo: '이걸 자연스럽게 어떻게 말하나요?',
     usageNuance:
-      "'How can I say this naturally?'는 '이걸 자연스럽게 어떻게 말하나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How can I say this naturally?는 ‘이걸 자연스럽게 어떻게 말하나요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘How can I say this naturally?’라고 말하면 ‘이걸 자연스럽게 어떻게 말하나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14806,7 +14806,7 @@ export const wordBank = [
     example: 'How do you pronounce this word?',
     exampleKo: '이 단어는 어떻게 발음해요?',
     usageNuance:
-      "'How do you pronounce this?'는 '이거 어떻게 발음해요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'How do you pronounce this?는 ‘이거 어떻게 발음해요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘How do you pronounce this word?’라고 말하면 ‘이 단어는 어떻게 발음해요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14819,7 +14819,7 @@ export const wordBank = [
     example: 'I don’t understand the grammar.',
     exampleKo: '문법을 이해하지 못했어요.',
     usageNuance:
-      "'I don’t understand the grammar.'는 '문법을 이해하지 못했어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t understand the grammar.는 ‘문법을 이해하지 못했어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I don’t understand the grammar.’라고 말하면 ‘문법을 이해하지 못했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14832,7 +14832,7 @@ export const wordBank = [
     example: 'I keep making the same mistake.',
     exampleKo: '같은 실수를 계속해요.',
     usageNuance:
-      "'I keep making the same mistake.'는 '같은 실수를 계속해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I keep making the same mistake.는 ‘같은 실수를 계속해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I keep making the same mistake.’라고 말하면 ‘같은 실수를 계속해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14845,7 +14845,7 @@ export const wordBank = [
     example: 'I need more practice.',
     exampleKo: '연습이 더 필요해요.',
     usageNuance:
-      "'I need more practice.'는 '연습이 더 필요해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need more practice.는 ‘연습이 더 필요해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need more practice.’라고 말하면 ‘연습이 더 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14858,7 +14858,7 @@ export const wordBank = [
     example: 'I need to build my vocabulary.',
     exampleKo: '어휘를 늘려야 해요.',
     usageNuance:
-      "'I need to build my vocabulary.'는 '어휘를 늘려야 해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to build my vocabulary.는 ‘어휘를 늘려야 해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need to build my vocabulary.’라고 말하면 ‘어휘를 늘려야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14871,7 +14871,7 @@ export const wordBank = [
     example: 'I want to sound more natural.',
     exampleKo: '더 자연스럽게 말하고 싶어요.',
     usageNuance:
-      "'I want to sound more natural.'는 '더 자연스럽게 말하고 싶어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I want to sound more natural.는 ‘더 자연스럽게 말하고 싶어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I want to sound more natural.’라고 말하면 ‘더 자연스럽게 말하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14884,7 +14884,7 @@ export const wordBank = [
     example: 'Is this sentence natural?',
     exampleKo: '이 문장 자연스러워요?',
     usageNuance:
-      "'Is this natural?'는 '이 표현 자연스러워요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'Is this natural?는 ‘이 표현 자연스러워요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Is this sentence natural?’라고 말하면 ‘이 문장 자연스러워요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14897,7 +14897,7 @@ export const wordBank = [
     example: 'I’ll review it later.',
     exampleKo: '나중에 복습할게요.',
     usageNuance:
-      "'I’ll review it later.'는 '나중에 복습할게요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll review it later.는 ‘나중에 복습할게요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’ll review it later.’라고 말하면 ‘나중에 복습할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14910,7 +14910,7 @@ export const wordBank = [
     example: 'I’m confused about this part.',
     exampleKo: '이 부분이 헷갈려요.',
     usageNuance:
-      "'I’m confused about this.'는 '이 부분이 헷갈려요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m confused about this.는 ‘이 부분이 헷갈려요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m confused about this part.’라고 말하면 ‘이 부분이 헷갈려요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14923,7 +14923,7 @@ export const wordBank = [
     example: 'I’m learning one phrase a day.',
     exampleKo: '하루에 한 표현씩 배우고 있어요.',
     usageNuance:
-      "'I’m learning one phrase a day.'는 '하루에 한 표현씩 배우고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m learning one phrase a day.는 ‘하루에 한 표현씩 배우고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m learning one phrase a day.’라고 말하면 ‘하루에 한 표현씩 배우고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14936,7 +14936,7 @@ export const wordBank = [
     example: 'I’m still learning English.',
     exampleKo: '아직 영어를 배우는 중이에요.',
     usageNuance:
-      "'I’m still learning English.'는 '아직 영어를 배우는 중이에요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m still learning English.는 ‘아직 영어를 배우는 중이에요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m still learning English.’라고 말하면 ‘아직 영어를 배우는 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14949,7 +14949,7 @@ export const wordBank = [
     example: 'I’m trying to improve my speaking.',
     exampleKo: '말하기를 늘리려고 노력 중이에요.',
     usageNuance:
-      "'I’m trying to improve my speaking.'는 '말하기를 늘리려고 노력 중이에요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 아직 완성하지 못했지만 노력 중이라는 뉘앙스를 줍니다.",
+      'I’m trying to improve my speaking.는 ‘말하기를 늘리려고 노력 중이에요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m trying to improve my speaking.’라고 말하면 ‘말하기를 늘리려고 노력 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14962,7 +14962,7 @@ export const wordBank = [
     example: 'This phrase is useful for work.',
     exampleKo: '이 표현은 일할 때 유용해요.',
     usageNuance:
-      "'This phrase is useful.'는 '이 표현은 유용해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This phrase is useful.는 ‘이 표현은 유용해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘This phrase is useful for work.’라고 말하면 ‘이 표현은 일할 때 유용해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14975,7 +14975,7 @@ export const wordBank = [
     example: 'What does this mean?',
     exampleKo: '이게 무슨 뜻이에요?',
     usageNuance:
-      "'What does this mean?'는 '이게 무슨 뜻이에요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What does this mean?는 ‘이게 무슨 뜻이에요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘What does this mean?’라고 말하면 ‘이게 무슨 뜻이에요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -14988,319 +14988,319 @@ export const wordBank = [
     example: 'What’s the difference between these two words?',
     exampleKo: '이 두 단어의 차이가 뭐예요?',
     usageNuance:
-      "'What’s the difference between...?'는 '무언가의 차이가 뭐예요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'What’s the difference between...?는 ‘~의 차이가 뭐예요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘What’s the difference between these two words?’라고 말하면 ‘이 두 단어의 차이가 뭐예요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1154-be-confused-about',
     sourceId: 1154,
-    phrase: 'be confused about',
+    phrase: 'be confused about A',
     meaningKo: '~에 대해 헷갈리다',
     category: 'Basic',
     level: 'A2',
     example: 'I’m confused about this expression.',
     exampleKo: '이 표현이 헷갈려요.',
     usageNuance:
-      "'be confused about'는 '어떤 것에 대해 헷갈리다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be confused about A는 ‘~에 대해 헷갈리다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I’m confused about this expression.’라고 말하면 ‘이 표현이 헷갈려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1155-be-strong-in',
     sourceId: 1155,
-    phrase: 'be strong in',
+    phrase: 'be strong in A',
     meaningKo: '~에 강하다',
     category: 'Basic',
     level: 'A2',
     example: 'I’m strong in grammar.',
     exampleKo: '문법에 강해요.',
     usageNuance:
-      "'be strong in'는 '어떤 대상이나 상황에 강하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be strong in A는 ‘~에 강하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I’m strong in grammar.’라고 말하면 ‘문법에 강해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1156-be-weak-in',
     sourceId: 1156,
-    phrase: 'be weak in',
+    phrase: 'be weak in A',
     meaningKo: '~에 약하다',
     category: 'Basic',
     level: 'A2',
     example: 'I’m weak in listening.',
     exampleKo: '듣기에 약해요.',
     usageNuance:
-      "'be weak in'는 '어떤 대상이나 상황에 약하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be weak in A는 ‘~에 약하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I’m weak in listening.’라고 말하면 ‘듣기에 약해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1157-study-for',
     sourceId: 1157,
-    phrase: 'study for',
+    phrase: 'study for A',
     meaningKo: '~을 위해 공부하다',
     category: 'Basic',
     level: 'A2',
     example: 'I’m studying for IELTS.',
     exampleKo: 'IELTS를 위해 공부하고 있어요.',
     usageNuance:
-      "'study for'는 '무언가를 위해 공부하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'study for A는 ‘~을 위해 공부하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I’m studying for IELTS.’라고 말하면 ‘IELTS를 위해 공부하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1158-improve-in',
     sourceId: 1158,
-    phrase: 'improve in',
+    phrase: 'improve in A',
     meaningKo: '~이 향상되다',
     category: 'Basic',
     level: 'B1',
     example: 'I’m improving in speaking.',
     exampleKo: '말하기가 향상되고 있어요.',
     usageNuance:
-      "'improve in'는 '무언가이 향상되다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'improve in A는 ‘~이 향상되다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I’m improving in speaking.’라고 말하면 ‘말하기가 향상되고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1159-stand-for',
     sourceId: 1159,
-    phrase: 'stand for',
+    phrase: 'stand for A',
     meaningKo: '~을 의미하다 / 대표하다',
     category: 'Basic',
     level: 'B1',
     example: 'What does TFN stand for?',
     exampleKo: 'TFN은 무엇을 의미하나요?',
     usageNuance:
-      "'stand for'는 '무언가를 의미하다 / 대표하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 stand for + abbreviation/idea처럼 잡으면 이해하기 쉽습니다.",
+      'stand for A는 ‘~을 의미하다 / 대표하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘What does TFN stand for?’라고 말하면 ‘TFN은 무엇을 의미하나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1160-be-different-from',
     sourceId: 1160,
-    phrase: 'be different from',
+    phrase: 'be different from A',
     meaningKo: '~와 다르다',
     category: 'Basic',
     level: 'A2',
     example: 'This is different from Korean.',
     exampleKo: '이건 한국어와 달라요.',
     usageNuance:
-      "'be different from'는 '누군가와 다르다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be different from A는 ‘~와 다르다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This is different from Korean.’라고 말하면 ‘이건 한국어와 달라요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1161-be-similar-to',
     sourceId: 1161,
-    phrase: 'be similar to',
+    phrase: 'be similar to A',
     meaningKo: '~와 비슷하다',
     category: 'Basic',
     level: 'A2',
     example: 'This phrase is similar to another one.',
     exampleKo: '이 표현은 다른 표현과 비슷해요.',
     usageNuance:
-      "'be similar to'는 '누군가와 비슷하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be similar to A는 ‘~와 비슷하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This phrase is similar to another one.’라고 말하면 ‘이 표현은 다른 표현과 비슷해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1162-explain-in',
     sourceId: 1162,
-    phrase: 'explain in',
+    phrase: 'explain in A',
     meaningKo: '~로 설명하다',
     category: 'Basic',
     level: 'A2',
     example: 'Can you explain it in simple English?',
     exampleKo: '쉬운 영어로 설명해줄 수 있나요?',
     usageNuance:
-      "'explain in'는 '어떤 곳이나 방법으로 설명하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'explain in A는 ‘~로 설명하다’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘Can you explain it in simple English?’라고 말하면 ‘쉬운 영어로 설명해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1163-look-up',
     sourceId: 1163,
-    phrase: 'look up',
-    meaningKo: '~을 찾아보다',
+    phrase: 'look up A',
+    meaningKo: 'A를 찾아보다',
     category: 'Basic',
     level: 'A2',
     example: 'I looked up the word in a dictionary.',
     exampleKo: '사전에서 그 단어를 찾아봤어요.',
     usageNuance:
-      "'look up'는 '무언가를 찾아보다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'look up A는 ‘A를 찾아보다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. A 자리에는 모르는 단어, 주소, 정보를 넣으면 돼요. 예문처럼 ‘I looked up the word in a dictionary.’라고 말하면 ‘사전에서 그 단어를 찾아봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1164-practice-for',
     sourceId: 1164,
-    phrase: 'practice for',
+    phrase: 'practice for A',
     meaningKo: '~을 위해 연습하다',
     category: 'Basic',
     level: 'A2',
     example: 'I practiced for the interview.',
     exampleKo: '면접을 위해 연습했어요.',
     usageNuance:
-      "'practice for'는 '무언가를 위해 연습하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'practice for A는 ‘~을 위해 연습하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I practiced for the interview.’라고 말하면 ‘면접을 위해 연습했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1165-practice-with',
     sourceId: 1165,
-    phrase: 'practice with',
+    phrase: 'practice with A',
     meaningKo: '~로 연습하다 / ~와 연습하다',
     category: 'Basic',
     level: 'A2',
     example: 'I practice English with friends.',
     exampleKo: '친구들과 영어를 연습해요.',
     usageNuance:
-      "'practice with'는 '어떤 곳이나 방법으로 연습하다 / ~와 연습하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'practice with A는 ‘~로 연습하다 / ~와 연습하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I practice English with friends.’라고 말하면 ‘친구들과 영어를 연습해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1166-review-for',
     sourceId: 1166,
-    phrase: 'review for',
+    phrase: 'review for A',
     meaningKo: '~을 위해 복습하다',
     category: 'Basic',
     level: 'A2',
     example: 'I reviewed for the test.',
     exampleKo: '시험을 위해 복습했어요.',
     usageNuance:
-      "'review for'는 '무언가를 위해 복습하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'review for A는 ‘~을 위해 복습하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I reviewed for the test.’라고 말하면 ‘시험을 위해 복습했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1167-write-down',
     sourceId: 1167,
-    phrase: 'write down',
-    meaningKo: '~을 적다',
+    phrase: 'write down A',
+    meaningKo: 'A를 적어두다',
     category: 'Basic',
     level: 'A2',
     example: 'I wrote down the new expression.',
     exampleKo: '새 표현을 적었어요.',
     usageNuance:
-      "'write down'는 '무언가를 적다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'write down A는 ‘A를 적어두다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 이름, 번호, 중요한 내용을 넣으면 돼요. 예문처럼 ‘I wrote down the new expression.’라고 말하면 ‘새 표현을 적었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1168-be-related-to',
     sourceId: 1168,
-    phrase: 'be related to',
+    phrase: 'be related to A',
     meaningKo: '~와 관련 있다',
     category: 'Basic',
     level: 'B1',
     example: 'This word is related to work.',
     exampleKo: '이 단어는 일과 관련 있어요.',
     usageNuance:
-      "'be related to'는 '누군가와 관련 있다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'be related to A는 ‘~와 관련 있다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 사람·장소·방향·대상을 넣으면 돼요. 예문처럼 ‘This word is related to work.’라고 말하면 ‘이 단어는 일과 관련 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1169-break-into',
     sourceId: 1169,
-    phrase: 'break into',
-    meaningKo: '~로 나누다 / 침입하다',
+    phrase: 'break A into B',
+    meaningKo: 'A를 B로 나누다',
     category: 'Basic',
     level: 'B1',
     example: 'Break the sentence into parts.',
     exampleKo: '문장을 부분별로 나누세요.',
     usageNuance:
-      "'break into'는 '어떤 곳이나 방법으로 나누다 / 침입하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'break A into B는 ‘A를 B로 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Break the sentence into parts.’라고 말하면 ‘문장을 부분별로 나누세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1170-confuse-with',
     sourceId: 1170,
-    phrase: 'confuse with',
+    phrase: 'confuse with A',
     meaningKo: '~와 혼동하다',
     category: 'Basic',
     level: 'B1',
     example: 'I confused this word with another word.',
     exampleKo: '이 단어를 다른 단어와 혼동했어요.',
     usageNuance:
-      "'confuse with'는 '누군가와 혼동하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'confuse with A는 ‘~와 혼동하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I confused this word with another word.’라고 말하면 ‘이 단어를 다른 단어와 혼동했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1171-learn-by',
     sourceId: 1171,
-    phrase: 'learn by',
+    phrase: 'learn by A',
     meaningKo: '~함으로써 배우다',
     category: 'Basic',
     level: 'B1',
     example: 'I learn by making mistakes.',
     exampleKo: '실수하면서 배워요.',
     usageNuance:
-      "'learn by'는 '무언가함으로써 배우다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'learn by A는 ‘~함으로써 배우다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘I learn by making mistakes.’라고 말하면 ‘실수하면서 배워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1172-learn-through',
     sourceId: 1172,
-    phrase: 'learn through',
+    phrase: 'learn through A',
     meaningKo: '~을 통해 배우다',
     category: 'Basic',
     level: 'B1',
     example: 'I learn through real conversations.',
     exampleKo: '실제 대화를 통해 배워요.',
     usageNuance:
-      "'learn through'는 '무언가를 통해 배우다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'learn through A는 ‘~을 통해 배우다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I learn through real conversations.’라고 말하면 ‘실제 대화를 통해 배워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1173-memorize-by',
     sourceId: 1173,
-    phrase: 'memorize by',
+    phrase: 'memorize by A',
     meaningKo: '~로 외우다',
     category: 'Basic',
     level: 'B1',
     example: 'I memorize phrases by repeating them.',
     exampleKo: '반복해서 표현을 외워요.',
     usageNuance:
-      "'memorize by'는 '어떤 곳이나 방법으로 외우다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'memorize by A는 ‘~로 외우다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘I memorize phrases by repeating them.’라고 말하면 ‘반복해서 표현을 외워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1174-note-down',
     sourceId: 1174,
-    phrase: 'note down',
-    meaningKo: '~을 메모하다',
+    phrase: 'note down A',
+    meaningKo: 'A를 메모하다',
     category: 'Basic',
     level: 'B1',
     example: 'I noted down the pronunciation.',
     exampleKo: '발음을 메모했어요.',
     usageNuance:
-      "'note down'는 '무언가를 메모하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'note down A는 ‘A를 메모하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 이름, 번호, 중요한 내용을 넣으면 돼요. 예문처럼 ‘I noted down the pronunciation.’라고 말하면 ‘발음을 메모했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1175-separate-into',
     sourceId: 1175,
-    phrase: 'separate into',
-    meaningKo: '~로 나누다',
+    phrase: 'separate A into B',
+    meaningKo: 'A를 B로 나누다',
     category: 'Basic',
     level: 'B1',
     example: 'Separate the words into groups.',
     exampleKo: '단어를 그룹으로 나누세요.',
     usageNuance:
-      "'separate into'는 '어떤 곳이나 방법으로 나누다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'separate A into B는 ‘A를 B로 나누다’라는 뜻이에요. 일, 문장, 그룹을 여러 부분으로 나눌 때 써요. A 자리에는 나누거나 바꾸는 대상, B 자리에는 결과·부분·상태를 넣으면 돼요. 예문처럼 ‘Separate the words into groups.’라고 말하면 ‘단어를 그룹으로 나누세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1176-translate-from',
     sourceId: 1176,
-    phrase: 'translate from',
+    phrase: 'translate from A',
     meaningKo: '~에서 번역하다',
     category: 'Basic',
     level: 'B1',
     example: 'I translated it from Korean to English.',
     exampleKo: '한국어에서 영어로 번역했어요.',
     usageNuance:
-      "'translate from'는 '어떤 대상이나 상황에 서 번역하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'translate from A는 ‘~에서 번역하다’라는 뜻이에요. 문장이나 말을 다른 언어로 바꿀 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I translated it from Korean to English.’라고 말하면 ‘한국어에서 영어로 번역했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1177-improve-on',
     sourceId: 1177,
-    phrase: 'improve on',
+    phrase: 'improve on A',
     meaningKo: '~을 개선하다',
     category: 'Daily',
     level: 'B2',
     example: 'I want to improve on my pronunciation.',
     exampleKo: '발음을 개선하고 싶어요.',
     usageNuance:
-      "'improve on'는 '무언가를 개선하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'improve on A는 ‘~을 개선하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I want to improve on my pronunciation.’라고 말하면 ‘발음을 개선하고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15313,33 +15313,33 @@ export const wordBank = [
     example: 'This app exposes me to useful English every day.',
     exampleKo: '이 앱은 매일 유용한 영어를 접하게 해줘요.',
     usageNuance:
-      "'expose someone to'는 '누구를 ~에 접하게 하다 / 노출시키다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 expose + person + to + thing처럼 잡으면 이해하기 쉽습니다.",
+      'expose someone to는 ‘누구를 ~에 접하게 하다 / 노출시키다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘This app exposes me to useful English every day.’라고 말하면 ‘이 앱은 매일 유용한 영어를 접하게 해줘요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1179-mistake-for',
     sourceId: 1179,
-    phrase: 'mistake for',
+    phrase: 'mistake for A',
     meaningKo: '~로 착각하다',
     category: 'Daily',
     level: 'B2',
     example: 'I mistook him for someone else.',
     exampleKo: '그를 다른 사람으로 착각했어요.',
     usageNuance:
-      "'mistake for'는 '어떤 곳이나 방법으로 착각하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'mistake for A는 ‘~로 착각하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘I mistook him for someone else.’라고 말하면 ‘그를 다른 사람으로 착각했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1180-differentiate-between',
     sourceId: 1180,
-    phrase: 'differentiate between',
-    meaningKo: '~와 ~을 구별하다',
+    phrase: 'differentiate between A and B',
+    meaningKo: 'A와 B를 구별하다',
     category: 'Basic',
     level: 'B1',
     example: 'It’s hard to differentiate between these two words.',
     exampleKo: '이 두 단어를 구별하기 어려워요.',
     usageNuance:
-      "'differentiate between'는 '누군가와 ~을 구별하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다.",
+      'differentiate between A and B는 ‘A와 B를 구별하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A와 B에는 비교하거나 선택하는 두 대상을 넣으면 돼요. A와 B 자리에는 비교하거나 선택하는 두 대상을 넣으면 돼요. 예문처럼 ‘It’s hard to differentiate between these two words.’라고 말하면 ‘이 두 단어를 구별하기 어려워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15352,7 +15352,7 @@ export const wordBank = [
     example: 'Can I borrow your notes?',
     exampleKo: '필기를 빌릴 수 있을까요?',
     usageNuance:
-      "'Can I borrow your notes?'는 '필기를 빌릴 수 있을까요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I borrow your notes?는 ‘필기를 빌릴 수 있을까요?’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘Can I borrow your notes?’라고 말하면 ‘필기를 빌릴 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15365,7 +15365,7 @@ export const wordBank = [
     example: 'Can you explain the question?',
     exampleKo: '문제를 설명해줄 수 있나요?',
     usageNuance:
-      "'Can you explain the question?'는 '문제를 설명해줄 수 있나요?'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can you explain the question?는 ‘문제를 설명해줄 수 있나요?’라는 뜻이에요. 정보나 방법을 상대에게 이해시키고 싶을 때 써요. 예문처럼 ‘Can you explain the question?’라고 말하면 ‘문제를 설명해줄 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15378,7 +15378,7 @@ export const wordBank = [
     example: 'I don’t know the answer.',
     exampleKo: '답을 모르겠어요.',
     usageNuance:
-      "'I don’t know the answer.'는 '답을 모르겠어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I don’t know the answer.는 ‘답을 모르겠어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I don’t know the answer.’라고 말하면 ‘답을 모르겠어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15391,7 +15391,7 @@ export const wordBank = [
     example: 'I fell behind in class.',
     exampleKo: '수업에서 뒤처졌어요.',
     usageNuance:
-      "'I fell behind.'는 '뒤처졌어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I fell behind.는 ‘뒤처졌어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I fell behind in class.’라고 말하면 ‘수업에서 뒤처졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15404,7 +15404,7 @@ export const wordBank = [
     example: 'I made a mistake here.',
     exampleKo: '여기서 실수했어요.',
     usageNuance:
-      "'I made a mistake here.'는 '여기서 실수했어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I made a mistake here.는 ‘여기서 실수했어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I made a mistake here.’라고 말하면 ‘여기서 실수했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15417,7 +15417,7 @@ export const wordBank = [
     example: 'I need more examples.',
     exampleKo: '예문이 더 필요해요.',
     usageNuance:
-      "'I need more examples.'는 '예문이 더 필요해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need more examples.는 ‘예문이 더 필요해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need more examples.’라고 말하면 ‘예문이 더 필요해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15430,7 +15430,7 @@ export const wordBank = [
     example: 'I need to catch up on class.',
     exampleKo: '수업 내용을 따라잡아야 해요.',
     usageNuance:
-      "'I need to catch up on class.'는 '수업 내용을 따라잡아야 해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to catch up on class.는 ‘수업 내용을 따라잡아야 해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need to catch up on class.’라고 말하면 ‘수업 내용을 따라잡아야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15443,7 +15443,7 @@ export const wordBank = [
     example: 'I need to hand in my assignment.',
     exampleKo: '과제를 제출해야 해요.',
     usageNuance:
-      "'I need to hand in my assignment.'는 '과제를 제출해야 해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to hand in my assignment.는 ‘과제를 제출해야 해요’라는 뜻이에요. 서류, 과제, 신청서를 공식적으로 낼 때 써요. 예문처럼 ‘I need to hand in my assignment.’라고 말하면 ‘과제를 제출해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15456,7 +15456,7 @@ export const wordBank = [
     example: 'I need to memorize this phrase.',
     exampleKo: '이 표현을 외워야 해요.',
     usageNuance:
-      "'I need to memorize this.'는 '이걸 외워야 해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to memorize this.는 ‘이걸 외워야 해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need to memorize this phrase.’라고 말하면 ‘이 표현을 외워야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15469,7 +15469,7 @@ export const wordBank = [
     example: 'I need to study for the test.',
     exampleKo: '시험 공부를 해야 해요.',
     usageNuance:
-      "'I need to study for the test.'는 '시험 공부를 해야 해요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to study for the test.는 ‘시험 공부를 해야 해요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I need to study for the test.’라고 말하면 ‘시험 공부를 해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15482,7 +15482,7 @@ export const wordBank = [
     example: 'I’ll practice again tomorrow.',
     exampleKo: '내일 다시 연습할게요.',
     usageNuance:
-      "'I’ll practice again tomorrow.'는 '내일 다시 연습할게요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’ll practice again tomorrow.는 ‘내일 다시 연습할게요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’ll practice again tomorrow.’라고 말하면 ‘내일 다시 연습할게요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15495,7 +15495,7 @@ export const wordBank = [
     example: 'I’m practicing listening.',
     exampleKo: '듣기 연습을 하고 있어요.',
     usageNuance:
-      "'I’m practicing listening.'는 '듣기 연습을 하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m practicing listening.는 ‘듣기 연습을 하고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m practicing listening.’라고 말하면 ‘듣기 연습을 하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15508,7 +15508,7 @@ export const wordBank = [
     example: 'I’m practicing speaking.',
     exampleKo: '말하기 연습을 하고 있어요.',
     usageNuance:
-      "'I’m practicing speaking.'는 '말하기 연습을 하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m practicing speaking.는 ‘말하기 연습을 하고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m practicing speaking.’라고 말하면 ‘말하기 연습을 하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15521,7 +15521,7 @@ export const wordBank = [
     example: 'I’m preparing for IELTS.',
     exampleKo: 'IELTS를 준비하고 있어요.',
     usageNuance:
-      "'I’m preparing for IELTS.'는 'IELTS를 준비하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m preparing for IELTS.는 ‘IELTS를 준비하고 있어요’라는 뜻이에요. 면접, 시험, 여행, 근무처럼 미리 준비해야 하는 일을 말할 때 써요. 예문처럼 ‘I’m preparing for IELTS.’라고 말하면 ‘IELTS를 준비하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15534,7 +15534,7 @@ export const wordBank = [
     example: 'I’m reviewing grammar.',
     exampleKo: '문법을 복습하고 있어요.',
     usageNuance:
-      "'I’m reviewing grammar.'는 '문법을 복습하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m reviewing grammar.는 ‘문법을 복습하고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m reviewing grammar.’라고 말하면 ‘문법을 복습하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15547,7 +15547,7 @@ export const wordBank = [
     example: 'I’m taking notes.',
     exampleKo: '필기하고 있어요.',
     usageNuance:
-      "'I’m taking notes.'는 '필기하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m taking notes.는 ‘필기하고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m taking notes.’라고 말하면 ‘필기하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15560,7 +15560,7 @@ export const wordBank = [
     example: 'I’m working on my assignment.',
     exampleKo: '과제를 하고 있어요.',
     usageNuance:
-      "'I’m working on my assignment.'는 '과제를 하고 있어요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I’m working on my assignment.는 ‘과제를 하고 있어요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘I’m working on my assignment.’라고 말하면 ‘과제를 하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15573,241 +15573,241 @@ export const wordBank = [
     example: 'This is hard to understand.',
     exampleKo: '이건 이해하기 어려워요.',
     usageNuance:
-      "'This is hard to understand.'는 '이건 이해하기 어려워요'라는 의미로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'This is hard to understand.는 ‘이건 이해하기 어려워요’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. 예문처럼 ‘This is hard to understand.’라고 말하면 ‘이건 이해하기 어려워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1199-major-in',
     sourceId: 1199,
-    phrase: 'major in',
+    phrase: 'major in A',
     meaningKo: '~을 전공하다',
     category: 'Basic',
     level: 'A2',
     example: 'I majored in computer science.',
     exampleKo: '컴퓨터공학을 전공했어요.',
     usageNuance:
-      "'major in'는 '무언가를 전공하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 major + in + subject처럼 잡으면 이해하기 쉽습니다.",
+      'major in A는 ‘~을 전공하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I majored in computer science.’라고 말하면 ‘컴퓨터공학을 전공했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1200-multiply-by',
     sourceId: 1200,
-    phrase: 'multiply by',
+    phrase: 'multiply by A',
     meaningKo: '~을 곱하다',
     category: 'Basic',
     level: 'A2',
     example: 'Multiply the number by ten.',
     exampleKo: '그 숫자에 10을 곱하세요.',
     usageNuance:
-      "'multiply by'는 '무언가를 곱하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 multiply + by + number처럼 잡으면 이해하기 쉽습니다.",
+      'multiply by A는 ‘~을 곱하다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 방법·수단·기준을 넣으면 돼요. 예문처럼 ‘Multiply the number by ten.’라고 말하면 ‘그 숫자에 10을 곱하세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1201-write-about',
     sourceId: 1201,
-    phrase: 'write about',
+    phrase: 'write about A',
     meaningKo: '~에 대해 쓰다',
     category: 'Basic',
     level: 'A2',
     example: 'I wrote about my day in English.',
     exampleKo: '제 하루에 대해 영어로 썼어요.',
     usageNuance:
-      "'write about'는 '어떤 것에 대해 쓰다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 write + about + topic처럼 잡으면 이해하기 쉽습니다.",
+      'write about A는 ‘~에 대해 쓰다’라는 뜻이에요. 시간이나 돈을 어디에 쓰는지 말할 때 써요. A 자리에는 이야기하거나 궁금해하는 주제·상황을 넣으면 돼요. 예문처럼 ‘I wrote about my day in English.’라고 말하면 ‘제 하루에 대해 영어로 썼어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1202-distract-from',
     sourceId: 1202,
-    phrase: 'distract from',
+    phrase: 'distract from A',
     meaningKo: '~에서 주의를 빼앗다',
     category: 'Daily',
     level: 'B1',
     example: 'Notifications distract me from studying.',
     exampleKo: '알림이 공부에서 주의를 빼앗아요.',
     usageNuance:
-      "'distract from'는 '어떤 대상이나 상황에 서 주의를 빼앗다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 distract + person + from + noun/gerund처럼 잡으면 이해하기 쉽습니다.",
+      'distract from A는 ‘~에서 주의를 빼앗다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘Notifications distract me from studying.’라고 말하면 ‘알림이 공부에서 주의를 빼앗아요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1203-enroll-in',
     sourceId: 1203,
-    phrase: 'enroll in',
+    phrase: 'enroll in A',
     meaningKo: '~에 등록하다',
     category: 'Daily',
     level: 'B1',
     example: 'I enrolled in an English course.',
     exampleKo: '영어 과정에 등록했어요.',
     usageNuance:
-      "'enroll in'는 '어떤 대상이나 상황에 등록하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 enroll + in + course처럼 잡으면 이해하기 쉽습니다.",
+      'enroll in A는 ‘~에 등록하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I enrolled in an English course.’라고 말하면 ‘영어 과정에 등록했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1204-lecture-on',
     sourceId: 1204,
-    phrase: 'lecture on',
+    phrase: 'lecture on A',
     meaningKo: '~에 대해 강의하다',
     category: 'Daily',
     level: 'B1',
     example: 'The professor lectured on AI ethics.',
     exampleKo: '교수님은 AI 윤리에 대해 강의했어요.',
     usageNuance:
-      "'lecture on'는 '어떤 것에 대해 강의하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 lecture + on + topic처럼 잡으면 이해하기 쉽습니다.",
+      'lecture on A는 ‘~에 대해 강의하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘The professor lectured on AI ethics.’라고 말하면 ‘교수님은 AI 윤리에 대해 강의했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1205-reflect-on',
     sourceId: 1205,
-    phrase: 'reflect on',
+    phrase: 'reflect on A',
     meaningKo: '~을 되돌아보다',
     category: 'Daily',
     level: 'B1',
     example: 'I reflected on my mistakes.',
     exampleKo: '제 실수를 되돌아봤어요.',
     usageNuance:
-      "'reflect on'는 '무언가를 되돌아보다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 reflect + on + experience처럼 잡으면 이해하기 쉽습니다.",
+      'reflect on A는 ‘~을 되돌아보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I reflected on my mistakes.’라고 말하면 ‘제 실수를 되돌아봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1206-skim-through',
     sourceId: 1206,
-    phrase: 'skim through',
+    phrase: 'skim through A',
     meaningKo: '~을 대충 훑어보다',
     category: 'Daily',
     level: 'B1',
     example: 'I skimmed through the article.',
     exampleKo: '그 기사를 대충 훑어봤어요.',
     usageNuance:
-      "'skim through'는 '무언가를 대충 훑어보다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 skim + through + text처럼 잡으면 이해하기 쉽습니다.",
+      'skim through A는 ‘~을 대충 훑어보다’라는 뜻이에요. 대상을 보거나 시선을 향할 때 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I skimmed through the article.’라고 말하면 ‘그 기사를 대충 훑어봤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1207-subtract-from',
     sourceId: 1207,
-    phrase: 'subtract from',
+    phrase: 'subtract A from B',
     meaningKo: '~에서 빼다',
     category: 'Basic',
     level: 'B1',
     example: 'Subtract five from twenty.',
     exampleKo: '20에서 5를 빼세요.',
     usageNuance:
-      "'subtract from'는 '어떤 대상이나 상황에 서 빼다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 subtract + number + from + number처럼 잡으면 이해하기 쉽습니다.",
+      'subtract A from B는 ‘~에서 빼다’라는 뜻이에요. 처음 만났을 때, 요청할 때, 상태를 말할 때 쓰는 기본 문장입니다. A 자리에는 빌리거나 떼어내는 대상, B 자리에는 사람·출처·기준점을 넣으면 돼요. 예문처럼 ‘Subtract five from twenty.’라고 말하면 ‘20에서 5를 빼세요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1208-infer-from',
     sourceId: 1208,
-    phrase: 'infer from',
+    phrase: 'infer from A',
     meaningKo: '~에서 추론하다',
     category: 'Daily',
     level: 'B2',
     example: 'What can you infer from this sentence?',
     exampleKo: '이 문장에서 무엇을 추론할 수 있나요?',
     usageNuance:
-      "'infer from'는 '어떤 대상이나 상황에 서 추론하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 infer + from + evidence처럼 잡으면 이해하기 쉽습니다.",
+      'infer from A는 ‘~에서 추론하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘What can you infer from this sentence?’라고 말하면 ‘이 문장에서 무엇을 추론할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1209-wrestle-with',
     sourceId: 1209,
-    phrase: 'wrestle with',
+    phrase: 'wrestle with A',
     meaningKo: '~과 씨름하다',
     category: 'Daily',
     level: 'B2',
     example: 'I’m wrestling with this grammar point.',
     exampleKo: '이 문법 포인트와 씨름 중이에요.',
     usageNuance:
-      "'wrestle with'는 '무언가과 씨름하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 wrestle + with + problem처럼 잡으면 이해하기 쉽습니다.",
+      'wrestle with A는 ‘~과 씨름하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I’m wrestling with this grammar point.’라고 말하면 ‘이 문법 포인트와 씨름 중이에요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1210-debate-with',
     sourceId: 1210,
-    phrase: 'debate with',
+    phrase: 'debate with A',
     meaningKo: '~와 토론하다',
     category: 'Daily',
     level: 'B2',
     example: 'I debated with my classmate.',
     exampleKo: '반 친구와 토론했어요.',
     usageNuance:
-      "'debate with'는 '누군가와 토론하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 debate + with + person처럼 잡으면 이해하기 쉽습니다.",
+      'debate with A는 ‘~와 토론하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 함께하는 사람·도구·관련 대상을 넣으면 돼요. 예문처럼 ‘I debated with my classmate.’라고 말하면 ‘반 친구와 토론했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1211-delve-into',
     sourceId: 1211,
-    phrase: 'delve into',
+    phrase: 'delve into A',
     meaningKo: '~을 깊이 파고들다',
     category: 'Daily',
     level: 'B2',
     example: 'Let’s delve into the details.',
     exampleKo: '세부 내용을 깊이 살펴봅시다.',
     usageNuance:
-      "'delve into'는 '무언가를 깊이 파고들다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 delve + into + topic처럼 잡으면 이해하기 쉽습니다.",
+      'delve into A는 ‘~을 깊이 파고들다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 들어가는 장소나 변화 후 상태를 넣으면 돼요. 예문처럼 ‘Let’s delve into the details.’라고 말하면 ‘세부 내용을 깊이 살펴봅시다.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1212-deprive-of',
     sourceId: 1212,
-    phrase: 'deprive of',
+    phrase: 'deprive of A',
     meaningKo: '~을 빼앗다',
     category: 'Daily',
     level: 'B2',
     example: 'Lack of sleep can deprive you of energy.',
     exampleKo: '수면 부족은 에너지를 빼앗을 수 있어요.',
     usageNuance:
-      "'deprive of'는 '무언가를 빼앗다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 deprive + person + of + thing처럼 잡으면 이해하기 쉽습니다.",
+      'deprive of A는 ‘~을 빼앗다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 감정이나 생각의 대상을 넣으면 돼요. 예문처럼 ‘Lack of sleep can deprive you of energy.’라고 말하면 ‘수면 부족은 에너지를 빼앗을 수 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1213-descend-from',
     sourceId: 1213,
-    phrase: 'descend from',
+    phrase: 'descend from A',
     meaningKo: '~에서 유래하다 / ~의 후손이다',
     category: 'Daily',
     level: 'B2',
     example: 'This tradition descends from ancient customs.',
     exampleKo: '이 전통은 고대 관습에서 유래했어요.',
     usageNuance:
-      "'descend from'는 '어떤 대상이나 상황에 서 유래하다 / ~의 후손이다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 descend + from + source처럼 잡으면 이해하기 쉽습니다.",
+      'descend from A는 ‘~에서 유래하다 / ~의 후손이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This tradition descends from ancient customs.’라고 말하면 ‘이 전통은 고대 관습에서 유래했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1214-immerse-in',
     sourceId: 1214,
-    phrase: 'immerse in',
+    phrase: 'immerse in A',
     meaningKo: '~에 몰두하다',
     category: 'Daily',
     level: 'B2',
     example: 'I immersed myself in English videos.',
     exampleKo: '영어 영상에 몰두했어요.',
     usageNuance:
-      "'immerse in'는 '어떤 대상이나 상황에 몰두하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 immerse + person + in + thing처럼 잡으면 이해하기 쉽습니다.",
+      'immerse in A는 ‘~에 몰두하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 장소·분야·상태·활동을 넣으면 돼요. 예문처럼 ‘I immersed myself in English videos.’라고 말하면 ‘영어 영상에 몰두했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1215-originate-from',
     sourceId: 1215,
-    phrase: 'originate from',
+    phrase: 'originate from A',
     meaningKo: '~에서 유래하다',
     category: 'Daily',
     level: 'B2',
     example: 'This custom originated from Europe.',
     exampleKo: '이 관습은 유럽에서 유래했어요.',
     usageNuance:
-      "'originate from'는 '어떤 대상이나 상황에 서 유래하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 originate + from + source처럼 잡으면 이해하기 쉽습니다.",
+      'originate from A는 ‘~에서 유래하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This custom originated from Europe.’라고 말하면 ‘이 관습은 유럽에서 유래했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1216-scrape-through',
     sourceId: 1216,
-    phrase: 'scrape through',
+    phrase: 'scrape through A',
     meaningKo: '간신히 통과하다',
     category: 'Daily',
     level: 'B2',
     example: 'I scraped through the exam.',
     exampleKo: '시험에 간신히 합격했어요.',
     usageNuance:
-      "'scrape through'는 '간신히 통과하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 scrape + through + exam처럼 잡으면 이해하기 쉽습니다.",
+      'scrape through A는 ‘간신히 통과하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 통과하는 장소·과정·자료를 넣으면 돼요. 예문처럼 ‘I scraped through the exam.’라고 말하면 ‘시험에 간신히 합격했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15820,46 +15820,46 @@ export const wordBank = [
     example: 'The storm swept across the coast.',
     exampleKo: '폭풍이 해안을 휩쓸었어요.',
     usageNuance:
-      "'sweep across'는 '무언가를 휩쓸다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 sweep + across + area처럼 잡으면 이해하기 쉽습니다.",
+      'sweep across는 ‘~을 휩쓸다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 고정 표현처럼 문장 전체를 그대로 써요. 예문처럼 ‘The storm swept across the coast.’라고 말하면 ‘폭풍이 해안을 휩쓸었어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1218-derive-from',
     sourceId: 1218,
-    phrase: 'derive from',
+    phrase: 'derive from A',
     meaningKo: '~에서 유래하다',
     category: 'Daily',
     level: 'B2',
     example: 'This word derives from Latin.',
     exampleKo: '이 단어는 라틴어에서 유래했어요.',
     usageNuance:
-      "'derive from'는 '어떤 대상이나 상황에 서 유래하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 derive + from + source처럼 잡으면 이해하기 쉽습니다.",
+      'derive from A는 ‘~에서 유래하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This word derives from Latin.’라고 말하면 ‘이 단어는 라틴어에서 유래했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1219-distinguish-between',
     sourceId: 1219,
-    phrase: 'distinguish between',
-    meaningKo: '~을 구별하다',
+    phrase: 'distinguish between A and B',
+    meaningKo: 'A와 B를 구별하다',
     category: 'Daily',
     level: 'B2',
     example: 'It’s hard to distinguish between these two sounds.',
     exampleKo: '이 두 소리를 구별하기 어려워요.',
     usageNuance:
-      "'distinguish between'는 '무언가를 구별하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 distinguish + between + A and B처럼 잡으면 이해하기 쉽습니다.",
+      'distinguish between A and B는 ‘A와 B를 구별하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A와 B에는 비교하거나 선택하는 두 대상을 넣으면 돼요. A와 B 자리에는 비교하거나 선택하는 두 대상을 넣으면 돼요. 예문처럼 ‘It’s hard to distinguish between these two sounds.’라고 말하면 ‘이 두 소리를 구별하기 어려워요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1220-distinguish-from',
     sourceId: 1220,
-    phrase: 'distinguish from',
+    phrase: 'distinguish from A',
     meaningKo: '~와 구별하다',
     category: 'Daily',
     level: 'B2',
     example: 'This feature distinguishes it from other apps.',
     exampleKo: '이 기능이 이 앱을 다른 앱들과 구별되게 해줘요.',
     usageNuance:
-      "'distinguish from'는 '누군가와 구별하다'라는 뜻으로, 공부 계획, 학습 상태, 이해 정도를 설명할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 distinguish + thing + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'distinguish from A는 ‘~와 구별하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘This feature distinguishes it from other apps.’라고 말하면 ‘이 기능이 이 앱을 다른 앱들과 구별되게 해줘요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15872,7 +15872,7 @@ export const wordBank = [
     example: 'Can I ask for a receipt?',
     exampleKo: '영수증을 받을 수 있을까요?',
     usageNuance:
-      "'ask for a receipt'는 '영수증을 요청하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'ask for a receipt는 ‘영수증을 요청하다’라는 뜻이에요. 도움, 휴가, 정보, 허락처럼 상대에게 원하는 것을 요청할 때 써요. 예문처럼 ‘Can I ask for a receipt?’라고 말하면 ‘영수증을 받을 수 있을까요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15885,7 +15885,7 @@ export const wordBank = [
     example: 'I borrowed money from my friend.',
     exampleKo: '친구에게 돈을 빌렸어요.',
     usageNuance:
-      "'borrow money from someone'는 '누구에게 돈을 빌리다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'borrow money from someone는 ‘누구에게 돈을 빌리다’라는 뜻이에요. 돈, 물건, 장비를 누구에게서 빌릴 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I borrowed money from my friend.’라고 말하면 ‘친구에게 돈을 빌렸어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15898,7 +15898,7 @@ export const wordBank = [
     example: 'I need to budget for groceries.',
     exampleKo: '식비 예산을 잡아야 해요.',
     usageNuance:
-      "'budget for groceries'는 '식비 예산을 잡다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'budget for groceries는 ‘식비 예산을 잡다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to budget for groceries.’라고 말하면 ‘식비 예산을 잡아야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15911,7 +15911,7 @@ export const wordBank = [
     example: 'Can I get a discount?',
     exampleKo: '할인받을 수 있나요?',
     usageNuance:
-      "'Can I get a discount?'는 '할인받을 수 있나요?'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I get a discount?는 ‘할인받을 수 있나요?’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I get a discount?’라고 말하면 ‘할인받을 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15924,7 +15924,7 @@ export const wordBank = [
     example: 'Can I pay later?',
     exampleKo: '나중에 결제할 수 있나요?',
     usageNuance:
-      "'Can I pay later?'는 '나중에 결제할 수 있나요?'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 허락을 구하거나 부탁할 때 부담 없이 쓸 수 있습니다.",
+      'Can I pay later?는 ‘나중에 결제할 수 있나요?’라는 뜻이에요. 카드, 현금, 계좌이체처럼 결제수단을 말할 때 써요. 예문처럼 ‘Can I pay later?’라고 말하면 ‘나중에 결제할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15937,7 +15937,7 @@ export const wordBank = [
     example: 'I need to check my balance.',
     exampleKo: '잔액을 확인해야 해요.',
     usageNuance:
-      "'check my balance'는 '잔액을 확인하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'check my balance는 ‘잔액을 확인하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to check my balance.’라고 말하면 ‘잔액을 확인해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15950,7 +15950,7 @@ export const wordBank = [
     example: 'I always compare prices.',
     exampleKo: '저는 항상 가격을 비교해요.',
     usageNuance:
-      "'compare prices'는 '가격을 비교하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'compare prices는 ‘가격을 비교하다’라는 뜻이에요. 두 대상의 차이점이나 비슷한 점을 말할 때 써요. 예문처럼 ‘I always compare prices.’라고 말하면 ‘저는 항상 가격을 비교해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15963,7 +15963,7 @@ export const wordBank = [
     example: 'I need to cut down on spending.',
     exampleKo: '지출을 줄여야 해요.',
     usageNuance:
-      "'cut down on spending'는 '지출을 줄이다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'cut down on spending는 ‘지출을 줄이다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to cut down on spending.’라고 말하면 ‘지출을 줄여야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15976,7 +15976,7 @@ export const wordBank = [
     example: 'I need to deposit money.',
     exampleKo: '돈을 입금해야 해요.',
     usageNuance:
-      "'deposit money'는 '돈을 입금하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'deposit money는 ‘돈을 입금하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to deposit money.’라고 말하면 ‘돈을 입금해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -15989,7 +15989,7 @@ export const wordBank = [
     example: 'I want to earn extra money.',
     exampleKo: '추가로 돈을 벌고 싶어요.',
     usageNuance:
-      "'earn extra money'는 '추가로 돈을 벌다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'earn extra money는 ‘추가로 돈을 벌다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I want to earn extra money.’라고 말하면 ‘추가로 돈을 벌고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16002,7 +16002,7 @@ export const wordBank = [
     example: 'Can I get a refund?',
     exampleKo: '환불받을 수 있나요?',
     usageNuance:
-      "'get a refund'는 '환불받다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get a refund는 ‘환불받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Can I get a refund?’라고 말하면 ‘환불받을 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16015,7 +16015,7 @@ export const wordBank = [
     example: 'I want to get my bond back.',
     exampleKo: '보증금을 돌려받고 싶어요.',
     usageNuance:
-      "'get my bond back'는 '보증금을 돌려받다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get my bond back는 ‘보증금을 돌려받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I want to get my bond back.’라고 말하면 ‘보증금을 돌려받고 싶어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16028,7 +16028,7 @@ export const wordBank = [
     example: 'I need to top up my card.',
     exampleKo: '카드를 충전해야 해요.',
     usageNuance:
-      "'I need to top up my card.'는 '카드를 충전해야 해요'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to top up my card.는 ‘카드를 충전해야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to top up my card.’라고 말하면 ‘카드를 충전해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16041,7 +16041,7 @@ export const wordBank = [
     example: 'I lent money to my friend.',
     exampleKo: '친구에게 돈을 빌려줬어요.',
     usageNuance:
-      "'lend money to someone'는 '누구에게 돈을 빌려주다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'lend money to someone는 ‘누구에게 돈을 빌려주다’라는 뜻이에요. 물건이나 돈을 다른 사람에게 빌려줄 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I lent money to my friend.’라고 말하면 ‘친구에게 돈을 빌려줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16054,7 +16054,7 @@ export const wordBank = [
     example: 'I’m living on savings for now.',
     exampleKo: '지금은 저축한 돈으로 생활하고 있어요.',
     usageNuance:
-      "'live on savings'는 '저축으로 생활하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'live on savings는 ‘저축으로 생활하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m living on savings for now.’라고 말하면 ‘지금은 저축한 돈으로 생활하고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16067,7 +16067,7 @@ export const wordBank = [
     example: 'I’m looking for a cheaper option.',
     exampleKo: '더 저렴한 선택지를 찾고 있어요.',
     usageNuance:
-      "'look for a cheaper option'는 '더 저렴한 선택지를 찾다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'look for a cheaper option는 ‘더 저렴한 선택지를 찾다’라는 뜻이에요. 잃어버린 물건, 일자리, 숙소, 정보처럼 필요한 대상을 찾을 때 써요. 예문처럼 ‘I’m looking for a cheaper option.’라고 말하면 ‘더 저렴한 선택지를 찾고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16080,7 +16080,7 @@ export const wordBank = [
     example: 'I owe him some money.',
     exampleKo: '그에게 돈을 조금 빚졌어요.',
     usageNuance:
-      "'owe money to someone'는 '누구에게 돈을 빚지다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'owe money to someone는 ‘누구에게 돈을 빚지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. someone 자리에는 대화 상대나 대상이 되는 사람을 넣으면 돼요. 예문처럼 ‘I owe him some money.’라고 말하면 ‘그에게 돈을 조금 빚졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16093,7 +16093,7 @@ export const wordBank = [
     example: 'I need to pay for transport.',
     exampleKo: '교통비를 내야 해요.',
     usageNuance:
-      "'pay for transport'는 '교통비를 내다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pay for transport는 ‘교통비를 내다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to pay for transport.’라고 말하면 ‘교통비를 내야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16106,7 +16106,7 @@ export const wordBank = [
     example: 'Can I pay in cash?',
     exampleKo: '현금으로 결제할 수 있나요?',
     usageNuance:
-      "'pay in cash'는 '현금으로 결제하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pay in cash는 ‘현금으로 결제하다’라는 뜻이에요. 카드, 현금, 계좌이체처럼 결제수단을 말할 때 써요. 예문처럼 ‘Can I pay in cash?’라고 말하면 ‘현금으로 결제할 수 있나요?’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16119,7 +16119,7 @@ export const wordBank = [
     example: 'I need to pay the deposit.',
     exampleKo: '보증금을 내야 해요.',
     usageNuance:
-      "'pay the deposit'는 '보증금을 내다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pay the deposit는 ‘보증금을 내다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to pay the deposit.’라고 말하면 ‘보증금을 내야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16132,7 +16132,7 @@ export const wordBank = [
     example: 'I pay weekly rent.',
     exampleKo: '저는 주 단위로 월세를 내요.',
     usageNuance:
-      "'pay weekly rent'는 '주 단위 월세를 내다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pay weekly rent는 ‘주 단위 월세를 내다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I pay weekly rent.’라고 말하면 ‘저는 주 단위로 월세를 내요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16145,7 +16145,7 @@ export const wordBank = [
     example: 'I’m running out of money.',
     exampleKo: '돈이 거의 떨어지고 있어요.',
     usageNuance:
-      "'run out of money'는 '돈이 떨어지다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'run out of money는 ‘돈이 떨어지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m running out of money.’라고 말하면 ‘돈이 거의 떨어지고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16158,7 +16158,7 @@ export const wordBank = [
     example: 'I save a little each week.',
     exampleKo: '매주 조금씩 저축해요.',
     usageNuance:
-      "'save a little each week'는 '매주 조금씩 저축하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'save a little each week는 ‘매주 조금씩 저축하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I save a little each week.’라고 말하면 ‘매주 조금씩 저축해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16171,7 +16171,7 @@ export const wordBank = [
     example: 'I’m saving up for rent.',
     exampleKo: '월세를 위해 돈을 모으고 있어요.',
     usageNuance:
-      "'save up for rent'는 '월세를 위해 돈을 모으다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'save up for rent는 ‘월세를 위해 돈을 모으다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I’m saving up for rent.’라고 말하면 ‘월세를 위해 돈을 모으고 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16184,7 +16184,7 @@ export const wordBank = [
     example: 'I set aside money for rent.',
     exampleKo: '월세를 위해 돈을 따로 빼둬요.',
     usageNuance:
-      "'set aside money'는 '돈을 따로 빼두다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'set aside money는 ‘돈을 따로 빼두다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I set aside money for rent.’라고 말하면 ‘월세를 위해 돈을 따로 빼둬요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16197,7 +16197,7 @@ export const wordBank = [
     example: 'I spend a lot of money on food.',
     exampleKo: '음식에 돈을 많이 써요.',
     usageNuance:
-      "'spend money on food'는 '음식에 돈을 쓰다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'spend money on food는 ‘음식에 돈을 쓰다’라는 뜻이에요. 시간이나 돈을 어디에 쓰는지 말할 때 써요. 예문처럼 ‘I spend a lot of money on food.’라고 말하면 ‘음식에 돈을 많이 써요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16210,7 +16210,7 @@ export const wordBank = [
     example: 'Let’s split the bill.',
     exampleKo: '계산서를 나눠 내요.',
     usageNuance:
-      "'split the bill'는 '계산서를 나눠 내다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'split the bill는 ‘계산서를 나눠 내다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘Let’s split the bill.’라고 말하면 ‘계산서를 나눠 내요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16223,7 +16223,7 @@ export const wordBank = [
     example: 'I track my spending every week.',
     exampleKo: '매주 지출을 기록해요.',
     usageNuance:
-      "'track my spending'는 '지출을 기록하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'track my spending는 ‘지출을 기록하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I track my spending every week.’라고 말하면 ‘매주 지출을 기록해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16236,7 +16236,7 @@ export const wordBank = [
     example: 'I need to transfer money.',
     exampleKo: '돈을 이체해야 해요.',
     usageNuance:
-      "'transfer money'는 '돈을 이체하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'transfer money는 ‘돈을 이체하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to transfer money.’라고 말하면 ‘돈을 이체해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16249,72 +16249,72 @@ export const wordBank = [
     example: 'I need to withdraw cash.',
     exampleKo: '현금을 인출해야 해요.',
     usageNuance:
-      "'withdraw cash'는 '현금을 인출하다'라는 의미로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'withdraw cash는 ‘현금을 인출하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to withdraw cash.’라고 말하면 ‘현금을 인출해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1251-live-on',
     sourceId: 1251,
-    phrase: 'live on',
+    phrase: 'live on A',
     meaningKo: '~으로 먹고살다',
     category: 'Daily',
     level: 'A2',
     example: 'You can’t live on instant noodles forever.',
     exampleKo: '영원히 라면만 먹고 살 수는 없어요.',
     usageNuance:
-      "'live on'는 '어떤 방향이나 방식으로 먹고살다'라는 뜻으로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 live + on + food/money처럼 잡으면 이해하기 쉽습니다.",
+      'live on A는 ‘~으로 먹고살다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘You can’t live on instant noodles forever.’라고 말하면 ‘영원히 라면만 먹고 살 수는 없어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1252-live-off',
     sourceId: 1252,
-    phrase: 'live off',
+    phrase: 'live off A',
     meaningKo: '~에 의지해 살다',
     category: 'Daily',
     level: 'B1',
     example: 'I lived off savings for a month.',
     exampleKo: '한 달 동안 저축한 돈으로 살았어요.',
     usageNuance:
-      "'live off'는 '어떤 대상이나 상황에 의지해 살다'라는 뜻으로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 live + off + money/food처럼 잡으면 이해하기 쉽습니다.",
+      'live off A는 ‘~에 의지해 살다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 문맥에 맞는 명사나 행동을 넣으면 돼요. 예문처럼 ‘I lived off savings for a month.’라고 말하면 ‘한 달 동안 저축한 돈으로 살았어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1253-price-at',
     sourceId: 1253,
-    phrase: 'price at',
+    phrase: 'price at A',
     meaningKo: '~의 가격으로 책정하다',
     category: 'Daily',
     level: 'B1',
     example: 'The room is priced at $80 a night.',
     exampleKo: '그 방은 1박에 80달러로 책정돼 있어요.',
     usageNuance:
-      "'price at'는 '무언가의 가격으로 책정하다'라는 뜻으로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 price + at + amount처럼 잡으면 이해하기 쉽습니다.",
+      'price at A는 ‘~의 가격으로 책정하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 바라보는 대상·도착 지점·시간을 넣으면 돼요. 예문처럼 ‘The room is priced at $80 a night.’라고 말하면 ‘그 방은 1박에 80달러로 책정돼 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1254-survive-on',
     sourceId: 1254,
-    phrase: 'survive on',
+    phrase: 'survive on A',
     meaningKo: '~으로 버티다',
     category: 'Daily',
     level: 'B1',
     example: 'I survived on instant noodles for a week.',
     exampleKo: '일주일 동안 라면으로 버텼어요.',
     usageNuance:
-      "'survive on'는 '어떤 방향이나 방식으로 버티다'라는 뜻으로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 survive + on + food/money처럼 잡으면 이해하기 쉽습니다.",
+      'survive on A는 ‘~으로 버티다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 집중하거나 의존하거나 작업하는 대상을 넣으면 돼요. 예문처럼 ‘I survived on instant noodles for a week.’라고 말하면 ‘일주일 동안 라면으로 버텼어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1255-withdraw-from',
     sourceId: 1255,
-    phrase: 'withdraw from',
+    phrase: 'withdraw from A',
     meaningKo: '~에서 철수하다, 인출하다',
     category: 'Daily',
     level: 'B1',
     example: 'I withdrew money from the ATM.',
     exampleKo: 'ATM에서 돈을 인출했어요.',
     usageNuance:
-      "'withdraw from'는 '어떤 대상이나 상황에 서 철수하다, 인출하다'라는 뜻으로, 결제, 환불, 계좌, 비용처럼 돈과 관련된 상황을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 withdraw + from + place/account처럼 잡으면 이해하기 쉽습니다.",
+      'withdraw from A는 ‘~에서 철수하다, 인출하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘I withdrew money from the ATM.’라고 말하면 ‘ATM에서 돈을 인출했어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16327,7 +16327,7 @@ export const wordBank = [
     example: 'I need to avoid the sun.',
     exampleKo: '햇볕을 피해야 해요.',
     usageNuance:
-      "'avoid the sun'는 '햇볕을 피하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'avoid the sun는 ‘햇볕을 피하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to avoid the sun.’라고 말하면 ‘햇볕을 피해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16340,7 +16340,7 @@ export const wordBank = [
     example: 'I need to book a doctor’s appointment.',
     exampleKo: '진료 예약을 해야 해요.',
     usageNuance:
-      "'book a doctor’s appointment'는 '진료 예약을 하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'book a doctor’s appointment는 ‘진료 예약을 하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to book a doctor’s appointment.’라고 말하면 ‘진료 예약을 해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16353,7 +16353,7 @@ export const wordBank = [
     example: 'I need to cancel my appointment.',
     exampleKo: '예약을 취소해야 해요.',
     usageNuance:
-      "'cancel my appointment'는 '예약을 취소하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'cancel my appointment는 ‘예약을 취소하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to cancel my appointment.’라고 말하면 ‘예약을 취소해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16366,7 +16366,7 @@ export const wordBank = [
     example: 'I need to drink more water.',
     exampleKo: '물을 더 마셔야 해요.',
     usageNuance:
-      "'drink more water'는 '물을 더 마시다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'drink more water는 ‘물을 더 마시다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to drink more water.’라고 말하면 ‘물을 더 마셔야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16379,7 +16379,7 @@ export const wordBank = [
     example: 'I feel anxious before interviews.',
     exampleKo: '면접 전에 불안해요.',
     usageNuance:
-      "'feel anxious'는 '불안하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel anxious는 ‘불안하다’라는 뜻이에요. 면접, 시험, 일정처럼 마음이 불안한 이유를 말할 때 써요. 예문처럼 ‘I feel anxious before interviews.’라고 말하면 ‘면접 전에 불안해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16392,7 +16392,7 @@ export const wordBank = [
     example: 'I feel better now.',
     exampleKo: '이제 좀 나아졌어요.',
     usageNuance:
-      "'feel better'는 '나아지다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel better는 ‘나아지다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel better now.’라고 말하면 ‘이제 좀 나아졌어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16405,7 +16405,7 @@ export const wordBank = [
     example: 'I feel dizzy.',
     exampleKo: '어지러워요.',
     usageNuance:
-      "'feel dizzy'는 '어지럽다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel dizzy는 ‘어지럽다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel dizzy.’라고 말하면 ‘어지러워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16418,7 +16418,7 @@ export const wordBank = [
     example: 'I feel nauseous.',
     exampleKo: '속이 메스꺼워요.',
     usageNuance:
-      "'feel nauseous'는 '속이 메스껍다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel nauseous는 ‘속이 메스껍다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel nauseous.’라고 말하면 ‘속이 메스꺼워요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16431,7 +16431,7 @@ export const wordBank = [
     example: 'I feel sick.',
     exampleKo: '몸이 안 좋아요.',
     usageNuance:
-      "'feel sick'는 '몸이 안 좋다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel sick는 ‘몸이 안 좋다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel sick.’라고 말하면 ‘몸이 안 좋아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16444,7 +16444,7 @@ export const wordBank = [
     example: 'I feel stressed these days.',
     exampleKo: '요즘 스트레스를 받아요.',
     usageNuance:
-      "'feel stressed'는 '스트레스를 받다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel stressed는 ‘스트레스를 받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel stressed these days.’라고 말하면 ‘요즘 스트레스를 받아요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16457,7 +16457,7 @@ export const wordBank = [
     example: 'I feel really tired.',
     exampleKo: '정말 피곤해요.',
     usageNuance:
-      "'feel tired'는 '피곤하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'feel tired는 ‘피곤하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I feel really tired.’라고 말하면 ‘정말 피곤해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16470,7 +16470,7 @@ export const wordBank = [
     example: 'I need to get a check-up.',
     exampleKo: '검진을 받아야 해요.',
     usageNuance:
-      "'get a check-up'는 '검진을 받다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get a check-up는 ‘검진을 받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to get a check-up.’라고 말하면 ‘검진을 받아야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16483,7 +16483,7 @@ export const wordBank = [
     example: 'I need to get a prescription.',
     exampleKo: '처방전을 받아야 해요.',
     usageNuance:
-      "'get a prescription'는 '처방전을 받다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get a prescription는 ‘처방전을 받다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to get a prescription.’라고 말하면 ‘처방전을 받아야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16496,7 +16496,7 @@ export const wordBank = [
     example: 'I need to get some rest.',
     exampleKo: '좀 쉬어야 해요.',
     usageNuance:
-      "'get some rest'는 '좀 쉬다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'get some rest는 ‘좀 쉬다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to get some rest.’라고 말하면 ‘좀 쉬어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16509,7 +16509,7 @@ export const wordBank = [
     example: 'I have a cough.',
     exampleKo: '기침이 나요.',
     usageNuance:
-      "'have a cough'는 '기침이 나다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have a cough는 ‘기침이 나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have a cough.’라고 말하면 ‘기침이 나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16522,7 +16522,7 @@ export const wordBank = [
     example: 'I have a fever.',
     exampleKo: '열이 있어요.',
     usageNuance:
-      "'have a fever'는 '열이 있다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have a fever는 ‘열이 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have a fever.’라고 말하면 ‘열이 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16535,7 +16535,7 @@ export const wordBank = [
     example: 'I have a runny nose.',
     exampleKo: '콧물이 나요.',
     usageNuance:
-      "'have a runny nose'는 '콧물이 나다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have a runny nose는 ‘콧물이 나다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have a runny nose.’라고 말하면 ‘콧물이 나요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16548,7 +16548,7 @@ export const wordBank = [
     example: 'I have a sore throat.',
     exampleKo: '목이 아파요.',
     usageNuance:
-      "'have a sore throat'는 '목이 아프다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have a sore throat는 ‘목이 아프다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have a sore throat.’라고 말하면 ‘목이 아파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16561,7 +16561,7 @@ export const wordBank = [
     example: 'I have allergies.',
     exampleKo: '알레르기가 있어요.',
     usageNuance:
-      "'have allergies'는 '알레르기가 있다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have allergies는 ‘알레르기가 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have allergies.’라고 말하면 ‘알레르기가 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16574,7 +16574,7 @@ export const wordBank = [
     example: 'I have hay fever.',
     exampleKo: '꽃가루 알레르기가 있어요.',
     usageNuance:
-      "'have hay fever'는 '꽃가루 알레르기가 있다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'have hay fever는 ‘꽃가루 알레르기가 있다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I have hay fever.’라고 말하면 ‘꽃가루 알레르기가 있어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16587,7 +16587,7 @@ export const wordBank = [
     example: 'I hurt my ankle.',
     exampleKo: '발목을 다쳤어요.',
     usageNuance:
-      "'hurt my ankle'는 '발목을 다치다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'hurt my ankle는 ‘발목을 다치다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I hurt my ankle.’라고 말하면 ‘발목을 다쳤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16600,7 +16600,7 @@ export const wordBank = [
     example: 'I hurt my back at work.',
     exampleKo: '일하다가 허리를 다쳤어요.',
     usageNuance:
-      "'hurt my back'는 '허리를 다치다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'hurt my back는 ‘허리를 다치다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I hurt my back at work.’라고 말하면 ‘일하다가 허리를 다쳤어요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16613,7 +16613,7 @@ export const wordBank = [
     example: 'I need some fresh air.',
     exampleKo: '바람을 좀 쐬어야 해요.',
     usageNuance:
-      "'I need some fresh air.'는 '바람을 좀 쐬어야 해요'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'I need some fresh air.는 ‘바람을 좀 쐬어야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need some fresh air.’라고 말하면 ‘바람을 좀 쐬어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16626,7 +16626,7 @@ export const wordBank = [
     example: 'I need to rest my voice.',
     exampleKo: '목소리를 쉬게 해야 해요.',
     usageNuance:
-      "'I need to rest my voice.'는 '목소리를 쉬게 해야 해요'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to rest my voice.는 ‘목소리를 쉬게 해야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to rest my voice.’라고 말하면 ‘목소리를 쉬게 해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16639,7 +16639,7 @@ export const wordBank = [
     example: 'I need to take a break.',
     exampleKo: '잠깐 쉬어야 해요.',
     usageNuance:
-      "'I need to take a break.'는 '잠깐 쉬어야 해요'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 해야 하는 일이나 필요한 행동을 분명하게 말할 때 좋습니다.",
+      'I need to take a break.는 ‘잠깐 쉬어야 해요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to take a break.’라고 말하면 ‘잠깐 쉬어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16652,7 +16652,7 @@ export const wordBank = [
     example: 'My stomach hurts.',
     exampleKo: '배가 아파요.',
     usageNuance:
-      "'My stomach hurts.'는 '배가 아파요'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'My stomach hurts.는 ‘배가 아파요’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘My stomach hurts.’라고 말하면 ‘배가 아파요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16665,7 +16665,7 @@ export const wordBank = [
     example: 'I need to pick up my medicine.',
     exampleKo: '약을 찾아와야 해요.',
     usageNuance:
-      "'pick up medicine'는 '약을 찾아오다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'pick up medicine는 ‘약을 찾아오다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to pick up my medicine.’라고 말하면 ‘약을 찾아와야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16678,7 +16678,7 @@ export const wordBank = [
     example: 'I need to put on sunscreen.',
     exampleKo: '선크림을 발라야 해요.',
     usageNuance:
-      "'put on sunscreen'는 '선크림을 바르다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'put on sunscreen는 ‘선크림을 바르다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to put on sunscreen.’라고 말하면 ‘선크림을 발라야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16691,7 +16691,7 @@ export const wordBank = [
     example: 'I need to see a doctor.',
     exampleKo: '병원에 가야 해요.',
     usageNuance:
-      "'see a doctor'는 '병원에 가다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'see a doctor는 ‘병원에 가다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to see a doctor.’라고 말하면 ‘병원에 가야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16704,7 +16704,7 @@ export const wordBank = [
     example: 'I need to stay hydrated.',
     exampleKo: '수분을 충분히 섭취해야 해요.',
     usageNuance:
-      "'stay hydrated'는 '수분을 충분히 섭취하다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'stay hydrated는 ‘수분을 충분히 섭취하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to stay hydrated.’라고 말하면 ‘수분을 충분히 섭취해야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16717,7 +16717,7 @@ export const wordBank = [
     example: 'I need to take a sick day.',
     exampleKo: '병가를 내야 해요.',
     usageNuance:
-      "'take a sick day'는 '병가를 내다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'take a sick day는 ‘병가를 내다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to take a sick day.’라고 말하면 ‘병가를 내야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
@@ -16730,46 +16730,46 @@ export const wordBank = [
     example: 'I need to take medicine.',
     exampleKo: '약을 먹어야 해요.',
     usageNuance:
-      "'take medicine'는 '약을 먹다'라는 의미로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자연스럽게 쓸 수 있습니다. 짧은 문장으로 통째로 익히면 실제 대화에서 바로 꺼내 쓰기 좋습니다.",
+      'take medicine는 ‘약을 먹다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. 예문처럼 ‘I need to take medicine.’라고 말하면 ‘약을 먹어야 해요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1288-heal-from',
     sourceId: 1288,
-    phrase: 'heal from',
+    phrase: 'heal from A',
     meaningKo: '~에서 회복하다',
     category: 'Daily',
     level: 'B1',
     example: 'It takes time to heal from stress.',
     exampleKo: '스트레스에서 회복하는 데 시간이 걸려요.',
     usageNuance:
-      "'heal from'는 '어떤 대상이나 상황에 서 회복하다'라는 뜻으로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 heal + from + thing처럼 잡으면 이해하기 쉽습니다.",
+      'heal from A는 ‘~에서 회복하다’라는 뜻이에요. 감기, 통증, 스트레스 같은 상태를 겪거나 회복할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘It takes time to heal from stress.’라고 말하면 ‘스트레스에서 회복하는 데 시간이 걸려요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1289-test-for',
     sourceId: 1289,
-    phrase: 'test for',
+    phrase: 'test for A',
     meaningKo: '~을 검사하다',
     category: 'Daily',
     level: 'B1',
     example: 'They tested me for allergies.',
     exampleKo: '그들은 알레르기 검사를 해줬어요.',
     usageNuance:
-      "'test for'는 '무언가를 검사하다'라는 뜻으로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 test + person + for + condition처럼 잡으면 이해하기 쉽습니다.",
+      'test for A는 ‘~을 검사하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 목적·이유·찾는 대상 중 문맥에 맞는 명사를 넣으면 돼요. 예문처럼 ‘They tested me for allergies.’라고 말하면 ‘그들은 알레르기 검사를 해줬어요.’라는 의미가 돼요.',
     note: '',
   },
   {
     id: 'wg4-1290-isolate-from',
     sourceId: 1290,
-    phrase: 'isolate from',
+    phrase: 'isolate from A',
     meaningKo: '~로부터 격리하다 / 분리하다',
     category: 'Daily',
     level: 'B2',
     example: 'The patient was isolated from others.',
     exampleKo: '환자는 다른 사람들과 격리됐어요.',
     usageNuance:
-      "'isolate from'는 '어떤 곳이나 방법으로 부터 격리하다 / 분리하다'라는 뜻으로, 몸 상태를 설명하거나 병원·약국에서 증상을 말할 때 자주 쓰입니다. 동사와 전치사를 한 덩어리로 외워야 실제 말할 때 자연스럽습니다. 구조는 isolate + from + group처럼 잡으면 이해하기 쉽습니다.",
+      'isolate from A는 ‘~로부터 격리하다 / 분리하다’라는 뜻이에요. 가벼운 일상 대화에서 상황을 짧게 설명할 때 써요. A 자리에는 출발점·출처·원인·분리되는 대상을 넣으면 돼요. 예문처럼 ‘The patient was isolated from others.’라고 말하면 ‘환자는 다른 사람들과 격리됐어요.’라는 의미가 돼요.',
     note: '',
   },
 ] satisfies DailyWord[];

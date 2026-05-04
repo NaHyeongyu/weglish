@@ -9,7 +9,7 @@ import {
   getWordStatus,
   moveWordToPending,
   selectNextTodayWord,
-  setApplicationSentence,
+  setApplicationSentences,
   setSelectedCategories,
   setWordStatus,
 } from '../data/wordScheduling';
@@ -18,6 +18,8 @@ import {
   loadWordProgress,
   saveWordProgress,
 } from '../storage/wordProgressStorage';
+
+const EMPTY_APPLICATION_SENTENCES: string[] = [];
 
 export function useWordProgress() {
   const [progress, setProgress] = useState<WordProgress | null>(null);
@@ -63,15 +65,15 @@ export function useWordProgress() {
   );
 
   const markAchieved = useCallback(
-    (wordId: string, applicationSentence?: string) => {
+    (wordId: string, applicationSentences?: string[]) => {
       updateProgress(currentProgress => {
         const progressWithSentence =
-          applicationSentence === undefined
+          applicationSentences === undefined
             ? currentProgress
-            : setApplicationSentence(
+            : setApplicationSentences(
                 currentProgress,
                 wordId,
-                applicationSentence,
+                applicationSentences,
               );
 
         const progressWithStatus = setWordStatus(
@@ -101,10 +103,10 @@ export function useWordProgress() {
     [updateProgress],
   );
 
-  const updateApplicationSentence = useCallback(
-    (wordId: string, sentence: string) => {
+  const updateApplicationSentences = useCallback(
+    (wordId: string, sentences: string[]) => {
       updateProgress(currentProgress =>
-        setApplicationSentence(currentProgress, wordId, sentence),
+        setApplicationSentences(currentProgress, wordId, sentences),
       );
     },
     [updateProgress],
@@ -135,9 +137,9 @@ export function useWordProgress() {
     option => !selectedCategorySet.has(option.category),
   );
   const needsCategorySelection = !isLoading && selectedCategories.length === 0;
-  const todayApplicationSentence = todayWord
-    ? applicationSentences[todayWord.id] ?? ''
-    : '';
+  const todayApplicationSentences = todayWord
+    ? applicationSentences[todayWord.id] ?? EMPTY_APPLICATION_SENTENCES
+    : EMPTY_APPLICATION_SENTENCES;
 
   return {
     achievedWordGroups: wordLists?.achievedWordGroups ?? [],
@@ -151,13 +153,13 @@ export function useWordProgress() {
     needsCategorySelection,
     pendingCount: wordLists?.pendingCount ?? 0,
     selectedCategories,
-    todayApplicationSentence,
+    todayApplicationSentences,
     todayDate,
     todayStatus,
     todayWord,
     totalCount: wordLists?.totalCount ?? 0,
     unselectedCategoryOptions,
-    updateApplicationSentence,
+    updateApplicationSentences,
     updateSelectedCategories,
   };
 }

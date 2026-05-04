@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import {
   type CategoryBadgeTone,
@@ -14,26 +14,96 @@ import { spacing } from '../../../shared/theme/spacing';
 import { AppText } from '../../../shared/ui';
 
 type DailyWordCardProps = {
-  applicationSentence: string;
-  onApplicationSentenceChange: (sentence: string) => void;
+  applicationSentences: string[];
+  onApplicationSentencesChange: (sentences: string[]) => void;
   onCopyText: (text: string) => void;
   onSpeakText: (text: string) => void;
   todayDate: string;
   word: DailyWord;
 };
 
+const DEFAULT_APPLICATION_SENTENCE_COUNT = 5;
+const APPLICATION_INPUT_MIN_HEIGHT = 28;
+const APPLICATION_SENTENCE_MAX_LENGTH = 200;
+const APPLICATION_SENTENCE_PLACEHOLDER =
+  '오늘 표현을 다양한 시제를 활용해서 작성해보세요';
+
 export function DailyWordCard({
-  applicationSentence,
-  onApplicationSentenceChange,
+  applicationSentences,
+  onApplicationSentencesChange,
   onCopyText,
   onSpeakText,
   todayDate,
   word,
 }: DailyWordCardProps) {
-  const [isApplicationInputFocused, setIsApplicationInputFocused] =
-    useState(false);
-  const applicationLength = applicationSentence.length;
+  const activeWordIdRef = useRef(word.id);
+  const [focusedApplicationInputIndex, setFocusedApplicationInputIndex] =
+    useState<number | null>(null);
+  const [applicationInputHeights, setApplicationInputHeights] = useState<
+    Record<number, number>
+  >({});
+  const [applicationInputCount, setApplicationInputCount] = useState(() =>
+    Math.max(DEFAULT_APPLICATION_SENTENCE_COUNT, applicationSentences.length),
+  );
   const tipText = buildWhenAndHowText(word);
+  const visibleApplicationInputCount = Math.max(
+    DEFAULT_APPLICATION_SENTENCE_COUNT,
+    applicationInputCount,
+    applicationSentences.length,
+  );
+
+  useEffect(() => {
+    if (activeWordIdRef.current !== word.id) {
+      activeWordIdRef.current = word.id;
+      setFocusedApplicationInputIndex(null);
+      setApplicationInputHeights({});
+      setApplicationInputCount(
+        Math.max(
+          DEFAULT_APPLICATION_SENTENCE_COUNT,
+          applicationSentences.length,
+        ),
+      );
+      return;
+    }
+
+    setApplicationInputCount(count =>
+      Math.max(
+        count,
+        DEFAULT_APPLICATION_SENTENCE_COUNT,
+        applicationSentences.length,
+      ),
+    );
+  }, [applicationSentences.length, word.id]);
+
+  const handleApplicationSentenceChange = (index: number, sentence: string) => {
+    const nextSentences = [...applicationSentences];
+
+    while (nextSentences.length <= index) {
+      nextSentences.push('');
+    }
+
+    nextSentences[index] = sentence;
+    onApplicationSentencesChange(
+      trimTrailingEmptyApplicationSentences(nextSentences),
+    );
+  };
+  const handleApplicationInputSizeChange = (index: number, height: number) => {
+    const nextHeight = Math.max(
+      APPLICATION_INPUT_MIN_HEIGHT,
+      Math.ceil(height),
+    );
+
+    setApplicationInputHeights(currentHeights => {
+      if (currentHeights[index] === nextHeight) {
+        return currentHeights;
+      }
+
+      return {
+        ...currentHeights,
+        [index]: nextHeight,
+      };
+    });
+  };
 
   return (
     <View style={styles.container}>
@@ -69,40 +139,97 @@ export function DailyWordCard({
       </View>
 
       <View style={styles.infoSection}>
-        <View
-          style={[
-            styles.applicationInputBox,
-            isApplicationInputFocused && styles.applicationInputBoxFocused,
-          ]}
-        >
+        <View style={styles.applicationInputBox}>
           <View style={styles.applicationInputHeader}>
             <SectionLabel icon="✎" label="응용문장 만들기" tone="accent" />
           </View>
-          <View style={styles.applicationInputInner}>
-            <TextInput
-              accessibilityLabel="응용문장 만들기"
-              autoCapitalize="sentences"
-              blurOnSubmit={false}
-              maxLength={200}
-              multiline
-              onBlur={() => setIsApplicationInputFocused(false)}
-              onChangeText={onApplicationSentenceChange}
-              onFocus={() => setIsApplicationInputFocused(true)}
-              placeholder="오늘 표현을 사용해서 내 문장을 만들어보세요."
-              placeholderTextColor={colors.textMuted}
-              returnKeyType="default"
-              style={styles.applicationInput}
-              textAlignVertical="top"
-              value={applicationSentence}
-            />
-            <AppText
-              color="textMuted"
-              style={styles.characterCount}
-              variant="caption"
-            >
-              {applicationLength} / 200
-            </AppText>
+          <View style={styles.applicationInputList}>
+            {Array.from(
+              { length: visibleApplicationInputCount },
+              (_, index) => {
+                const sentence = applicationSentences[index] ?? '';
+
+                return (
+                  <View
+                    key={`${word.id}-${index}`}
+                    style={[
+                      styles.applicationSentenceSlot,
+                      focusedApplicationInputIndex === index &&
+                        styles.applicationSentenceSlotFocused,
+                    ]}
+                  >
+                    <View style={styles.applicationSlotHeader}>
+                      <View style={styles.applicationSlotNumber}>
+                        <AppText
+                          color="accentPressed"
+                          style={styles.applicationSlotNumberText}
+                          variant="caption"
+                        >
+                          {index + 1}
+                        </AppText>
+                      </View>
+                      <AppText
+                        color="textMuted"
+                        style={styles.characterCount}
+                        variant="caption"
+                      >
+                        {sentence.length} / {APPLICATION_SENTENCE_MAX_LENGTH}
+                      </AppText>
+                    </View>
+                    <TextInput
+                      accessibilityLabel={`응용문장 만들기 ${index + 1}`}
+                      autoCapitalize="sentences"
+                      blurOnSubmit={false}
+                      maxLength={APPLICATION_SENTENCE_MAX_LENGTH}
+                      multiline
+                      onBlur={() => setFocusedApplicationInputIndex(null)}
+                      onChangeText={nextSentence =>
+                        handleApplicationSentenceChange(index, nextSentence)
+                      }
+                      onContentSizeChange={({ nativeEvent }) =>
+                        handleApplicationInputSizeChange(
+                          index,
+                          nativeEvent.contentSize.height,
+                        )
+                      }
+                      onFocus={() => setFocusedApplicationInputIndex(index)}
+                      placeholder={APPLICATION_SENTENCE_PLACEHOLDER}
+                      placeholderTextColor={colors.textMuted}
+                      returnKeyType="default"
+                      scrollEnabled={false}
+                      style={[
+                        styles.applicationInput,
+                        {
+                          height:
+                            applicationInputHeights[index] ??
+                            APPLICATION_INPUT_MIN_HEIGHT,
+                        },
+                      ]}
+                      textAlignVertical="top"
+                      value={sentence}
+                    />
+                  </View>
+                );
+              },
+            )}
           </View>
+          <Pressable
+            accessibilityLabel="응용문장 입력칸 추가"
+            accessibilityRole="button"
+            onPress={() => setApplicationInputCount(count => count + 1)}
+            style={({ pressed }) => [
+              styles.applicationAddButton,
+              pressed && styles.applicationAddButtonPressed,
+            ]}
+          >
+            <AppText
+              color="accentPressed"
+              style={styles.applicationAddButtonText}
+              variant="label"
+            >
+              + 문장 추가
+            </AppText>
+          </Pressable>
         </View>
       </View>
     </View>
@@ -194,6 +321,16 @@ function splitBadgeLabel(label: string) {
     icon: iconCandidate,
     text: textParts.join(' '),
   };
+}
+
+function trimTrailingEmptyApplicationSentences(sentences: string[]) {
+  let endIndex = sentences.length;
+
+  while (endIndex > 0 && sentences[endIndex - 1].length === 0) {
+    endIndex -= 1;
+  }
+
+  return sentences.slice(0, endIndex);
 }
 
 export function buildWhenAndHowText(word: DailyWord) {
@@ -447,9 +584,9 @@ const styles = StyleSheet.create({
   },
   applicationInput: {
     color: colors.textPrimary,
-    fontSize: 16,
-    lineHeight: 23,
-    minHeight: 74,
+    fontSize: 15,
+    lineHeight: 21,
+    minHeight: APPLICATION_INPUT_MIN_HEIGHT,
     paddingHorizontal: 0,
     paddingVertical: 0,
   },
@@ -458,13 +595,9 @@ const styles = StyleSheet.create({
     borderColor: '#EDF1F5',
     borderRadius: 8,
     borderWidth: 1,
-    gap: spacing.sm,
-    minHeight: 154,
-    paddingHorizontal: spacing.base,
-    paddingVertical: spacing.base,
-  },
-  applicationInputBoxFocused: {
-    borderColor: colors.accent,
+    gap: spacing.xs,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.sm,
   },
   applicationInputHeader: {
     alignItems: 'center',
@@ -472,14 +605,54 @@ const styles = StyleSheet.create({
     gap: spacing.s,
     justifyContent: 'space-between',
   },
-  applicationInputInner: {
+  applicationInputList: {
+    gap: spacing.xxs,
+  },
+  applicationSentenceSlot: {
     backgroundColor: colors.gray50,
     borderColor: colors.border,
     borderRadius: 8,
     borderWidth: 1,
-    gap: spacing.xs,
-    paddingHorizontal: spacing.base,
-    paddingVertical: spacing.sm,
+    gap: spacing.xxs,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+  },
+  applicationSentenceSlotFocused: {
+    backgroundColor: colors.surface,
+    borderColor: colors.accent,
+  },
+  applicationSlotHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  applicationSlotNumber: {
+    alignItems: 'center',
+    backgroundColor: colors.accentSoft,
+    borderRadius: 999,
+    height: 20,
+    justifyContent: 'center',
+    width: 20,
+  },
+  applicationSlotNumberText: {
+    fontSize: 11,
+    fontWeight: '800',
+    lineHeight: 15,
+  },
+  applicationAddButton: {
+    alignItems: 'center',
+    backgroundColor: colors.accentSoft,
+    borderRadius: 8,
+    justifyContent: 'center',
+    minHeight: 38,
+  },
+  applicationAddButtonPressed: {
+    opacity: 0.76,
+  },
+  applicationAddButtonText: {
+    fontSize: 14,
+    fontWeight: '800',
+    lineHeight: 19,
   },
   cardHeader: {
     alignItems: 'center',
