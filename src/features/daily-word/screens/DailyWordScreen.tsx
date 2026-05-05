@@ -70,6 +70,13 @@ export function DailyWordScreen() {
   const isTodayAchieved = todayStatus === 'achieve';
   const shouldShowTodayActions =
     !needsCategorySelection && activeView === 'today' && Boolean(todayWord);
+  const selectedCategoryOptions = useMemo(
+    () =>
+      categoryOptions.filter(option =>
+        selectedCategories.includes(option.category),
+      ),
+    [categoryOptions, selectedCategories],
+  );
 
   useEffect(() => {
     return () => {
@@ -141,6 +148,21 @@ export function DailyWordScreen() {
       updateSelectedCategories([...selectedCategories, category]);
     },
     [selectedCategories, updateSelectedCategories],
+  );
+  const handleRemoveCategory = useCallback(
+    (category: string) => {
+      if (selectedCategories.length <= 1) {
+        showToast('카테고리는 최소 1개가 필요해요.');
+        return;
+      }
+
+      updateSelectedCategories(
+        selectedCategories.filter(
+          selectedCategory => selectedCategory !== category,
+        ),
+      );
+    },
+    [selectedCategories, showToast, updateSelectedCategories],
   );
   const handleTodaySecondaryPress = useCallback(() => {
     if (!todayWord) {
@@ -232,8 +254,10 @@ export function DailyWordScreen() {
                 onAddCategory={handleAddCategory}
                 onCopyText={handleCopyText}
                 onMoveToPending={moveToPending}
+                onRemoveCategory={handleRemoveCategory}
                 onSpeakText={handleSpeakText}
                 pendingCount={pendingCount}
+                selectedCategoryOptions={selectedCategoryOptions}
                 unselectedCategoryOptions={unselectedCategoryOptions}
               />
             ) : (

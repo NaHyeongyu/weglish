@@ -45,8 +45,10 @@ type ReviewWordListProps = {
   onAddCategory: (category: string) => void;
   onCopyText: (text: string) => void;
   onMoveToPending: (wordId: string) => void;
+  onRemoveCategory: (category: string) => void;
   onSpeakText: (text: string) => void;
   pendingCount: number;
+  selectedCategoryOptions: CategoryOption[];
   unselectedCategoryOptions: CategoryOption[];
 };
 
@@ -58,8 +60,10 @@ export function ReviewWordList({
   onAddCategory,
   onCopyText,
   onMoveToPending,
+  onRemoveCategory,
   onSpeakText,
   pendingCount,
+  selectedCategoryOptions,
   unselectedCategoryOptions,
 }: ReviewWordListProps) {
   const [activeTab, setActiveTab] = useState<ReviewTab>('pending');
@@ -129,8 +133,10 @@ export function ReviewWordList({
       inProgressWords={filteredInProgressWords}
       listHeader={reviewHeader}
       onAddCategory={onAddCategory}
+      onRemoveCategory={onRemoveCategory}
       onSelectWord={word => setDetail({ mode: 'pending', word })}
       pendingCount={pendingCount}
+      selectedCategoryOptions={selectedCategoryOptions}
       unselectedCategoryOptions={unselectedCategoryOptions}
     />
   ) : (
@@ -215,10 +221,22 @@ function ReviewTabButton({
       <AppText
         color={isActive ? 'accentPressed' : 'textMuted'}
         numberOfLines={1}
-        variant="button"
+        style={styles.reviewTabLabel}
+        variant="label"
       >
-        {label}({count})
+        {label}
       </AppText>
+      <View
+        style={[styles.reviewTabCount, isActive && styles.reviewTabCountActive]}
+      >
+        <AppText
+          color={isActive ? 'accentPressed' : 'textMuted'}
+          style={styles.reviewTabCountText}
+          variant="caption"
+        >
+          {count}
+        </AppText>
+      </View>
     </Pressable>
   );
 }
@@ -228,8 +246,10 @@ type PendingReviewProps = {
   inProgressWords: DailyWord[];
   listHeader: ReactElement;
   onAddCategory: (category: string) => void;
+  onRemoveCategory: (category: string) => void;
   onSelectWord: (word: DailyWord) => void;
   pendingCount: number;
+  selectedCategoryOptions: CategoryOption[];
   unselectedCategoryOptions: CategoryOption[];
 };
 
@@ -238,8 +258,10 @@ function PendingReview({
   inProgressWords,
   listHeader,
   onAddCategory,
+  onRemoveCategory,
   onSelectWord,
   pendingCount,
+  selectedCategoryOptions,
   unselectedCategoryOptions,
 }: PendingReviewProps) {
   return (
@@ -265,7 +287,9 @@ function PendingReview({
           <PendingListIntro
             filteredCount={inProgressWords.length}
             onAddCategory={onAddCategory}
+            onRemoveCategory={onRemoveCategory}
             pendingCount={pendingCount}
+            selectedCategoryOptions={selectedCategoryOptions}
             unselectedCategoryOptions={unselectedCategoryOptions}
           />
         </View>
@@ -283,55 +307,151 @@ function PendingReview({
 type PendingListIntroProps = {
   filteredCount: number;
   onAddCategory: (category: string) => void;
+  onRemoveCategory: (category: string) => void;
   pendingCount: number;
+  selectedCategoryOptions: CategoryOption[];
   unselectedCategoryOptions: CategoryOption[];
 };
 
 function PendingListIntro({
   filteredCount,
   onAddCategory,
+  onRemoveCategory,
   pendingCount,
+  selectedCategoryOptions,
   unselectedCategoryOptions,
 }: PendingListIntroProps) {
+  const canRemoveCategory = selectedCategoryOptions.length > 1;
+
   return (
     <>
-      <View style={styles.summaryStrip}>
-        <SummaryStat label="대기중인 표현" value={pendingCount} />
+      <View style={styles.queueOverview}>
+        <View style={styles.queueOverviewText}>
+          <AppText color="textStrong" variant="sectionTitle">
+            대기중 표현
+          </AppText>
+          <AppText color="textMuted" variant="caption">
+            선택한 카테고리에서 무작위로 학습돼요.
+          </AppText>
+        </View>
+        <View style={styles.queueCountPill}>
+          <AppText style={styles.queueCountValue} variant="sectionTitle">
+            {pendingCount}
+          </AppText>
+        </View>
       </View>
 
-      {unselectedCategoryOptions.length > 0 ? (
-        <View style={styles.section}>
+      <View style={styles.categoryPanel}>
+        <View style={styles.categorySectionBlock}>
           <View style={styles.sectionHeader}>
-            <AppText color="textStrong" variant="sectionTitle">
-              카테고리 추가
-            </AppText>
+            <View>
+              <AppText color="textStrong" variant="sectionTitle">
+                학습 중인 카테고리
+              </AppText>
+              <AppText color="textMuted" variant="caption">
+                제거하면 대기 목록에서도 빠져요.
+              </AppText>
+            </View>
             <AppText color="textMuted" variant="label">
-              {unselectedCategoryOptions.length}
+              {selectedCategoryOptions.length}개
             </AppText>
           </View>
-          <View style={styles.categoryGrid}>
-            {unselectedCategoryOptions.map(option => (
-              <CategoryAddButton
+
+          <ScrollView
+            contentContainerStyle={styles.categoryScroller}
+            horizontal
+            showsHorizontalScrollIndicator={false}
+          >
+            {selectedCategoryOptions.map(option => (
+              <SelectedCategoryButton
+                canRemove={canRemoveCategory}
                 key={option.category}
-                onPress={() => onAddCategory(option.category)}
+                onPress={() => onRemoveCategory(option.category)}
                 option={option}
               />
             ))}
-          </View>
+          </ScrollView>
         </View>
-      ) : null}
 
-      <View style={styles.section}>
-        <View style={styles.sectionHeader}>
-          <AppText color="textStrong" variant="sectionTitle">
-            대기중
-          </AppText>
-          <AppText color="textMuted" variant="label">
-            {filteredCount}
-          </AppText>
+        <View style={styles.categorySectionBlock}>
+          <View style={styles.sectionHeader}>
+            <View>
+              <AppText color="textStrong" variant="sectionTitle">
+                추가 가능한 카테고리
+              </AppText>
+              <AppText color="textMuted" variant="caption">
+                누르면 대기 목록에 바로 추가돼요.
+              </AppText>
+            </View>
+            <AppText color="textMuted" variant="label">
+              {unselectedCategoryOptions.length}개
+            </AppText>
+          </View>
+
+          {unselectedCategoryOptions.length > 0 ? (
+            <ScrollView
+              contentContainerStyle={styles.categoryAddScroller}
+              horizontal
+              showsHorizontalScrollIndicator={false}
+            >
+              {unselectedCategoryOptions.map(option => (
+                <CategoryAddButton
+                  key={option.category}
+                  onPress={() => onAddCategory(option.category)}
+                  option={option}
+                />
+              ))}
+            </ScrollView>
+          ) : (
+            <View style={styles.categoryCompleteNotice}>
+              <AppText color="textMuted" variant="caption">
+                모든 카테고리를 학습 중이에요.
+              </AppText>
+            </View>
+          )}
+        </View>
+      </View>
+
+      <View style={styles.listSection}>
+        <View style={styles.listSectionHeader}>
+          <View>
+            <AppText color="textStrong" variant="sectionTitle">
+              대기중
+            </AppText>
+            <AppText color="textMuted" variant="caption">
+              아직 완료하지 않은 표현
+            </AppText>
+          </View>
+          <View style={styles.sectionCountPill}>
+            <AppText color="textSecondary" variant="label">
+              {filteredCount}
+            </AppText>
+          </View>
         </View>
       </View>
     </>
+  );
+}
+
+function AchievedSectionHeader({ section }: { section: AchievedWordSection }) {
+  return (
+    <View style={styles.dateSection}>
+      <View style={styles.dateSectionHeader}>
+        <View>
+          <AppText color="textStrong" variant="sectionTitle">
+            {section.title}
+          </AppText>
+          <AppText color="textMuted" variant="caption">
+            완료한 표현
+          </AppText>
+        </View>
+        <View style={styles.sectionCountPill}>
+          <AppText color="textSecondary" variant="label">
+            {section.data.length}
+          </AppText>
+        </View>
+      </View>
+    </View>
   );
 }
 
@@ -370,16 +490,7 @@ function AchievedReview({
         <WordListItem onPress={() => onSelectWord(item)} word={item} />
       )}
       renderSectionHeader={({ section }) => (
-        <View style={styles.section}>
-          <View style={styles.sectionHeader}>
-            <AppText color="textStrong" variant="sectionTitle">
-              {section.title}
-            </AppText>
-            <AppText color="textMuted" variant="label">
-              {section.data.length}
-            </AppText>
-          </View>
-        </View>
+        <AchievedSectionHeader section={section} />
       )}
       sections={achievedSections}
       SectionSeparatorComponent={ListSectionSeparator}
@@ -417,7 +528,7 @@ function SearchInput({ onChangeText, onClear, value }: SearchInputProps) {
         autoCorrect={false}
         clearButtonMode="never"
         onChangeText={onChangeText}
-        placeholder="영어 표현이나 해석 검색"
+        placeholder="표현이나 뜻 검색"
         placeholderTextColor={colors.textMuted}
         returnKeyType="search"
         style={styles.searchInput}
@@ -574,28 +685,73 @@ function ReviewWordDetail({
   );
 }
 
-type SummaryStatProps = {
-  label: string;
-  value: number;
-};
-
-function SummaryStat({ label, value }: SummaryStatProps) {
-  return (
-    <View style={styles.summaryStat}>
-      <AppText style={styles.summaryValue} variant="sectionTitle">
-        {value}
-      </AppText>
-      <AppText color="textMuted" variant="label">
-        {label}
-      </AppText>
-    </View>
-  );
-}
-
 type CategoryAddButtonProps = {
   onPress: () => void;
   option: CategoryOption;
 };
+
+type SelectedCategoryButtonProps = {
+  canRemove: boolean;
+  onPress: () => void;
+  option: CategoryOption;
+};
+
+function SelectedCategoryButton({
+  canRemove,
+  onPress,
+  option,
+}: SelectedCategoryButtonProps) {
+  const tone = getCategoryBadgeTone(option.category);
+
+  return (
+    <Pressable
+      accessibilityHint={
+        canRemove
+          ? '선택한 카테고리에서 제거합니다.'
+          : '카테고리는 최소 1개가 필요합니다.'
+      }
+      accessibilityRole="button"
+      onPress={onPress}
+      style={({ pressed }) => [
+        styles.selectedCategoryButton,
+        {
+          backgroundColor: tone.background,
+          borderColor: tone.text,
+        },
+        pressed && styles.pressed,
+      ]}
+    >
+      <View style={styles.selectedCategoryText}>
+        <AppText
+          adjustsFontSizeToFit
+          minimumFontScale={0.84}
+          numberOfLines={1}
+          style={[styles.categoryLabel, { color: tone.text }]}
+          variant="bodyStrong"
+        >
+          {getCategoryLabel(option.category)}
+        </AppText>
+        <AppText style={{ color: tone.text }} variant="caption">
+          {option.count}개 학습 중
+        </AppText>
+      </View>
+      <View
+        style={[
+          styles.categoryRemoveIcon,
+          !canRemove && styles.categoryRemoveIconDisabled,
+        ]}
+      >
+        <AppText
+          color="accentPressed"
+          style={styles.categoryRemoveText}
+          variant="caption"
+        >
+          제거
+        </AppText>
+      </View>
+    </Pressable>
+  );
+}
 
 function CategoryAddButton({ onPress, option }: CategoryAddButtonProps) {
   const tone = getCategoryBadgeTone(option.category);
@@ -635,6 +791,8 @@ type WordListItemProps = {
 };
 
 function WordListItem({ onPress, word }: WordListItemProps) {
+  const tone = getCategoryBadgeTone(word.category);
+
   return (
     <Pressable
       accessibilityRole="button"
@@ -642,6 +800,22 @@ function WordListItem({ onPress, word }: WordListItemProps) {
       style={({ pressed }) => [styles.item, pressed && styles.pressed]}
     >
       <View style={styles.itemText}>
+        <View style={styles.itemMetaRow}>
+          <View
+            style={[
+              styles.itemCategoryBadge,
+              { backgroundColor: tone.background },
+            ]}
+          >
+            <AppText
+              numberOfLines={1}
+              style={[styles.itemCategoryText, { color: tone.text }]}
+              variant="caption"
+            >
+              {getCategoryLabel(word.category)}
+            </AppText>
+          </View>
+        </View>
         <AppText
           color="textPrimary"
           numberOfLines={1}
@@ -654,7 +828,9 @@ function WordListItem({ onPress, word }: WordListItemProps) {
           {word.meaningKo}
         </AppText>
       </View>
-      <View style={styles.itemChevron} />
+      <View style={styles.itemChevronWrap}>
+        <View style={styles.itemChevron} />
+      </View>
     </Pressable>
   );
 }
@@ -741,21 +917,64 @@ function parseDateKey(dateKey: string) {
 
 const styles = StyleSheet.create({
   categoryButton: {
+    backgroundColor: colors.surface,
     borderRadius: 8,
-    borderWidth: 1,
-    flexBasis: '47%',
-    flexGrow: 1,
-    minHeight: 70,
+    borderWidth: StyleSheet.hairlineWidth,
+    gap: spacing.xxs,
+    minHeight: 58,
+    minWidth: 118,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.s,
+  },
+  categoryPanel: {
+    backgroundColor: colors.surface,
+    borderColor: '#EDF0F3',
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
+    gap: spacing.base,
+    marginTop: spacing.lg,
     padding: spacing.sm,
   },
-  categoryGrid: {
+  categoryAddScroller: {
     flexDirection: 'row',
-    flexWrap: 'wrap',
     gap: spacing.s,
     marginTop: spacing.s,
+    paddingRight: spacing.md,
+  },
+  categoryCompleteNotice: {
+    backgroundColor: colors.surfaceMuted,
+    borderRadius: 8,
+    marginTop: spacing.s,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.s,
+  },
+  categoryScroller: {
+    flexDirection: 'row',
+    gap: spacing.s,
+    marginTop: spacing.s,
+    paddingRight: spacing.md,
+  },
+  categorySectionBlock: {
+    gap: spacing.xxs,
   },
   categoryLabel: {
-    lineHeight: 24,
+    lineHeight: 21,
+  },
+  categoryRemoveIcon: {
+    alignItems: 'center',
+    backgroundColor: 'rgba(255,255,255,0.78)',
+    borderRadius: 999,
+    justifyContent: 'center',
+    paddingHorizontal: spacing.xs,
+    paddingVertical: 4,
+  },
+  categoryRemoveIconDisabled: {
+    opacity: 0.45,
+  },
+  categoryRemoveText: {
+    fontSize: 11,
+    fontWeight: '800',
+    lineHeight: 15,
   },
   completedCard: {
     backgroundColor: colors.surface,
@@ -816,6 +1035,14 @@ const styles = StyleSheet.create({
   },
   detailContent: {
     paddingBottom: 96,
+  },
+  dateSection: {
+    paddingTop: spacing.lg,
+  },
+  dateSectionHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
   },
   detailExampleCard: {
     backgroundColor: colors.surface,
@@ -932,41 +1159,79 @@ const styles = StyleSheet.create({
     marginTop: spacing.xs,
   },
   header: {
-    gap: spacing.base,
-    marginBottom: spacing.lg,
+    gap: spacing.s,
+    marginBottom: spacing.base,
   },
   item: {
     alignItems: 'center',
     backgroundColor: colors.surface,
-    borderColor: colors.border,
+    borderColor: '#EDF0F3',
     borderRadius: 8,
     borderWidth: StyleSheet.hairlineWidth,
     flexDirection: 'row',
-    gap: spacing.base,
-    minHeight: 76,
-    paddingHorizontal: spacing.base,
-    paddingVertical: spacing.sm,
+    gap: spacing.sm,
+    minHeight: 86,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.s,
+    shadowColor: colors.gray900,
+    shadowOffset: {
+      height: 4,
+      width: 0,
+    },
+    shadowOpacity: 0.035,
+    shadowRadius: 10,
+  },
+  itemCategoryBadge: {
+    borderRadius: 999,
+    maxWidth: 132,
+    paddingHorizontal: spacing.xs,
+    paddingVertical: 2,
+  },
+  itemCategoryText: {
+    fontSize: 11,
+    fontWeight: '800',
+    lineHeight: 15,
   },
   itemChevron: {
     borderRightColor: colors.textMuted,
-    borderRightWidth: 2,
+    borderRightWidth: 1.7,
     borderTopColor: colors.textMuted,
-    borderTopWidth: 2,
-    height: 9,
-    marginRight: spacing.xxs,
+    borderTopWidth: 1.7,
+    height: 8,
     transform: [{ rotate: '45deg' }],
-    width: 9,
+    width: 8,
+  },
+  itemChevronWrap: {
+    alignItems: 'center',
+    backgroundColor: colors.surfaceMuted,
+    borderRadius: 999,
+    height: 28,
+    justifyContent: 'center',
+    width: 28,
+  },
+  itemMetaRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
   },
   itemText: {
     flex: 1,
-    gap: spacing.xxs,
+    gap: 5,
     minWidth: 0,
   },
   itemTitle: {
-    lineHeight: 24,
+    fontSize: 18,
+    lineHeight: 25,
   },
   itemSeparator: {
-    height: spacing.xs,
+    height: spacing.s,
+  },
+  listSection: {
+    marginTop: spacing.lg,
+  },
+  listSectionHeader: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
   },
   list: {
     gap: spacing.xs,
@@ -980,13 +1245,42 @@ const styles = StyleSheet.create({
   },
   reviewTab: {
     alignItems: 'center',
-    borderRadius: 6,
+    borderRadius: 8,
     flex: 1,
+    flexDirection: 'row',
+    gap: spacing.xs,
     justifyContent: 'center',
-    minHeight: 40,
+    minHeight: 38,
   },
   reviewTabActive: {
     backgroundColor: colors.surface,
+    shadowColor: colors.gray900,
+    shadowOffset: {
+      height: 3,
+      width: 0,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+  },
+  reviewTabCount: {
+    alignItems: 'center',
+    backgroundColor: colors.gray200,
+    borderRadius: 999,
+    justifyContent: 'center',
+    minWidth: 24,
+    paddingHorizontal: 7,
+    paddingVertical: 2,
+  },
+  reviewTabCountActive: {
+    backgroundColor: colors.accentSoft,
+  },
+  reviewTabCountText: {
+    fontSize: 11,
+    fontWeight: '800',
+    lineHeight: 15,
+  },
+  reviewTabLabel: {
+    lineHeight: 18,
   },
   reviewTabs: {
     backgroundColor: colors.surfaceMuted,
@@ -1008,13 +1302,13 @@ const styles = StyleSheet.create({
   },
   searchBox: {
     alignItems: 'center',
-    backgroundColor: colors.surface,
-    borderColor: colors.border,
+    backgroundColor: colors.surfaceMuted,
+    borderColor: 'transparent',
     borderRadius: 8,
     borderWidth: StyleSheet.hairlineWidth,
     flexDirection: 'row',
     gap: spacing.xs,
-    minHeight: 46,
+    minHeight: 44,
     paddingHorizontal: spacing.sm,
   },
   searchClearButton: {
@@ -1066,26 +1360,64 @@ const styles = StyleSheet.create({
   searchInput: {
     color: colors.textPrimary,
     flex: 1,
-    fontSize: 16,
+    fontSize: 15,
     lineHeight: 22,
-    minHeight: 42,
+    minHeight: 40,
     paddingHorizontal: 0,
     paddingVertical: 0,
   },
-  summaryStat: {
-    alignItems: 'flex-start',
-    flex: 1,
-    gap: spacing.xxs,
+  queueCountPill: {
+    alignItems: 'center',
+    backgroundColor: colors.accentSoft,
+    borderRadius: 999,
+    justifyContent: 'center',
+    minWidth: 48,
+    paddingHorizontal: spacing.s,
+    paddingVertical: spacing.xs,
   },
-  summaryStrip: {
+  queueCountValue: {
+    color: colors.accentPressed,
+    lineHeight: 24,
+  },
+  queueOverview: {
+    alignItems: 'center',
     backgroundColor: colors.surface,
-    borderColor: colors.border,
+    borderColor: '#EDF0F3',
     borderRadius: 8,
     borderWidth: StyleSheet.hairlineWidth,
     flexDirection: 'row',
-    padding: spacing.base,
+    gap: spacing.base,
+    justifyContent: 'space-between',
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.s,
   },
-  summaryValue: {
-    lineHeight: 26,
+  queueOverviewText: {
+    flex: 1,
+    gap: spacing.xxs,
+    minWidth: 0,
+  },
+  sectionCountPill: {
+    alignItems: 'center',
+    backgroundColor: colors.surfaceMuted,
+    borderRadius: 999,
+    minWidth: 34,
+    paddingHorizontal: spacing.s,
+    paddingVertical: spacing.xxs,
+  },
+  selectedCategoryButton: {
+    alignItems: 'center',
+    borderRadius: 8,
+    borderWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    gap: spacing.s,
+    minHeight: 60,
+    minWidth: 168,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.s,
+  },
+  selectedCategoryText: {
+    flex: 1,
+    gap: spacing.xxs,
+    minWidth: 0,
   },
 });
