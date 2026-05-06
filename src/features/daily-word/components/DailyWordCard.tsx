@@ -569,16 +569,6 @@ const prepositions = new Set([
 ]);
 
 const styles = StyleSheet.create({
-  heroShadow: {
-    elevation: 4,
-    shadowColor: colors.gray900,
-    shadowOffset: {
-      height: 14,
-      width: 0,
-    },
-    shadowOpacity: 0.1,
-    shadowRadius: 28,
-  },
   container: {
     width: '100%',
   },
@@ -654,11 +644,6 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     lineHeight: 19,
   },
-  cardHeader: {
-    alignItems: 'center',
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-  },
   calendarGlyph: {
     borderColor: colors.textMuted,
     borderRadius: 3,
@@ -693,41 +678,9 @@ const styles = StyleSheet.create({
     alignSelf: 'flex-end',
     lineHeight: 18,
   },
-  exampleKo: {
-    fontSize: 15,
-    lineHeight: 22,
-  },
-  connectedExampleCard: {
-    backgroundColor: colors.surface,
-    borderTopColor: colors.border,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    gap: spacing.xs,
-    padding: spacing.base,
-  },
-  exampleText: {
-    flex: 1,
-    fontSize: 17,
-    lineHeight: 25,
-  },
-  exampleSentence: {
-    flex: 1,
-    minWidth: 0,
-  },
-  exampleSpeechButton: {
-    transform: [{ translateY: 0 }],
-  },
-  exampleTextRow: {
-    alignItems: 'center',
-    flexDirection: 'row',
-    gap: spacing.sm,
-  },
   infoSection: {
     gap: spacing.xs,
     marginTop: spacing.sm,
-  },
-  guideText: {
-    fontSize: 15,
-    lineHeight: 23,
   },
   headerRow: {
     alignItems: 'center',
@@ -756,22 +709,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '700',
     lineHeight: 22,
-  },
-  heroCard: {
-    gap: spacing.sm,
-    paddingHorizontal: spacing.xl,
-    paddingTop: spacing.xxl,
-  },
-  expressionGroup: {
-    backgroundColor: colors.surface,
-    borderColor: '#DCEBFF',
-    borderRadius: 8,
-    borderWidth: StyleSheet.hairlineWidth,
-  },
-  meaning: {
-    fontSize: 18,
-    fontWeight: '700',
-    lineHeight: 25,
   },
   metaBadge: {
     alignItems: 'center',
@@ -820,56 +757,10 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     lineHeight: 20,
   },
-  sectionHeader: {
-    alignItems: 'center',
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-  },
   sectionLabelRow: {
     alignItems: 'center',
     flexDirection: 'row',
     gap: spacing.xs,
-  },
-  tipToggleButton: {
-    alignSelf: 'flex-end',
-    paddingLeft: spacing.s,
-    paddingVertical: spacing.xxs,
-  },
-  tipTogglePressed: {
-    opacity: 0.72,
-  },
-  tipToggleText: {
-    fontSize: 14,
-    lineHeight: 19,
-  },
-  tipCard: {
-    backgroundColor: colors.surface,
-    borderColor: '#EDF1F5',
-    borderRadius: 8,
-    borderWidth: 1,
-    gap: spacing.s,
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.md,
-  },
-  wordBlock: {
-    alignItems: 'center',
-    flexDirection: 'row',
-    gap: spacing.base,
-    minHeight: 44,
-    paddingBottom: 0,
-  },
-  wordTextWrap: {
-    flex: 1,
-    justifyContent: 'center',
-  },
-  wordText: {
-    color: colors.textPrimary,
-    fontSize: 31,
-    letterSpacing: 0,
-    lineHeight: 38,
-  },
-  wordSpeechButton: {
-    transform: [{ translateY: 2 }],
   },
 });
 
