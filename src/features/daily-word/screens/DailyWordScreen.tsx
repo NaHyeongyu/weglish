@@ -23,6 +23,7 @@ import {
 import { ReviewWordList } from '../components/ReviewWordList';
 import { TodayActionBar } from '../components/TodayActionBar';
 import { useWordProgress } from '../hooks/useWordProgress';
+import type { DailyWord } from '../model/DailyWord';
 import { speakEnglish } from '../../../shared/native/englishSpeech';
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
@@ -43,6 +44,7 @@ export function DailyWordScreen() {
     isLoading,
     markAchieved,
     moveToPending,
+    moveToPendingWithCategory,
     needsCategorySelection,
     pendingCount,
     selectedCategories,
@@ -174,6 +176,19 @@ export function DailyWordScreen() {
 
     markAchieved(todayWord.id, todayApplicationSentences);
   }, [markAchieved, todayApplicationSentences, todayWord]);
+  const handleReviewMoveToPending = useCallback(
+    (word: DailyWord) => {
+      const shouldRestoreCategory = !selectedCategories.includes(word.category);
+
+      moveToPendingWithCategory(word.id);
+      showToast(
+        shouldRestoreCategory
+          ? '카테고리도 다시 학습에 추가했어요.'
+          : '다시 대기중에 넣었어요.',
+      );
+    },
+    [moveToPendingWithCategory, selectedCategories, showToast],
+  );
   const handleContentRequestPress = useCallback(() => {
     showToast('콘텐츠 추가 요청은 곧 연결할게요.');
   }, [showToast]);
@@ -249,7 +264,7 @@ export function DailyWordScreen() {
                 inProgressWords={inProgressWords}
                 onAddCategory={handleAddCategory}
                 onCopyText={handleCopyText}
-                onMoveToPending={moveToPending}
+                onMoveToPending={handleReviewMoveToPending}
                 onRemoveCategory={handleRemoveCategory}
                 onSpeakText={handleSpeakText}
                 pendingCount={pendingCount}

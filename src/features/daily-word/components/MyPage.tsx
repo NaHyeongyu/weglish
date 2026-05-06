@@ -74,7 +74,7 @@ export function MyPage({
       <View style={styles.myPageCompletionCard}>
         <View>
           <AppText color="textMuted" variant="label">
-            학습 완료
+            전체 학습 완료
           </AppText>
           <View style={styles.completionCountRow}>
             <AppText style={styles.completionCount}>{achievedCount}</AppText>
@@ -88,9 +88,9 @@ export function MyPage({
       <LearningGrass activityWeeks={activityWeeks} />
 
       <View style={styles.myPageSummary}>
-        <MyPageStat label="학습 범위" value={totalCount} />
-        <MyPageStat label="완료" value={achievedCount} />
-        <MyPageStat label="대기" value={pendingCount} />
+        <MyPageStat label="현재 범위" value={totalCount} />
+        <MyPageStat label="전체 완료" value={achievedCount} />
+        <MyPageStat label="현재 대기" value={pendingCount} />
       </View>
 
       <View style={styles.myPageSection}>

@@ -62,7 +62,7 @@ export function PendingReviewOverview({
                 학습 중인 카테고리
               </AppText>
               <AppText color="textMuted" variant="caption">
-                제거하면 대기 목록에서도 빠져요.
+                앞으로 학습에서 제외돼요. 완료 기록은 유지돼요.
               </AppText>
             </View>
             <AppText color="textMuted" variant="label">
@@ -157,7 +157,7 @@ function SelectedCategoryButton({
     <Pressable
       accessibilityHint={
         canRemove
-          ? '선택한 카테고리에서 제거합니다.'
+          ? '앞으로 학습할 카테고리에서 제외합니다.'
           : '카테고리는 최소 1개가 필요합니다.'
       }
       accessibilityRole="button"
@@ -196,7 +196,7 @@ function SelectedCategoryButton({
           style={styles.categoryRemoveText}
           variant="caption"
         >
-          제거
+          학습 제외
         </AppText>
       </View>
     </Pressable>
@@ -357,7 +357,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     gap: spacing.s,
     minHeight: 60,
-    minWidth: 168,
+    minWidth: 188,
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.s,
   },

@@ -135,9 +135,7 @@ export function buildWordLists(progress: WordProgress) {
   const pendingWords = getPendingWords(progress);
   const againWords = shuffleWords(pendingWords, progress.seed, 'pending');
   const achievedWords = shuffleWords(
-    eligibleWords.filter(
-      word => getWordStatus(progress, word.id) === 'achieve',
-    ),
+    wordBank.filter(word => getWordStatus(progress, word.id) === 'achieve'),
     progress.seed,
     'achieve',
   );

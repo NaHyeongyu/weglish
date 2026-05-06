@@ -45,7 +45,7 @@ type ReviewWordListProps = {
   inProgressWords: DailyWord[];
   onAddCategory: (category: string) => void;
   onCopyText: (text: string) => void;
-  onMoveToPending: (wordId: string) => void;
+  onMoveToPending: (word: DailyWord) => void;
   onRemoveCategory: (category: string) => void;
   onSpeakText: (text: string) => void;
   pendingCount: number;
@@ -117,7 +117,7 @@ export function ReviewWordList({
           onBack={() => setDetail(null)}
           onCopyText={onCopyText}
           onMoveToPending={() => {
-            onMoveToPending(detail.word.id);
+            onMoveToPending(detail.word);
             setActiveTab('pending');
             setDetail(null);
           }}

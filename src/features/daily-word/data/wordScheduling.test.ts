@@ -204,4 +204,38 @@ describe('word scheduling', () => {
       expect(selectedWord!.category).toBe('Work');
     }
   });
+
+  it('keeps completed history visible after removing its category', () => {
+    const workWord = wordBank.find(word => word.category === 'Work');
+
+    expect(workWord).toBeDefined();
+
+    let progress = setSelectedCategories(
+      {
+        ...createInitialProgress(),
+        seed: 'completed-history-seed',
+      },
+      ['Work', 'Daily'],
+    );
+
+    progress = setWordStatus(progress, workWord!.id, 'achieve', testDate(2));
+    progress = setSelectedCategories(progress, ['Daily']);
+
+    const lists = buildWordLists(progress);
+
+    expect(lists.achievedWords.some(word => word.id === workWord!.id)).toBe(
+      true,
+    );
+    expect(
+      lists.achievedWordGroups.some(group =>
+        group.words.some(word => word.id === workWord!.id),
+      ),
+    ).toBe(true);
+    expect(lists.againWords.some(word => word.id === workWord!.id)).toBe(false);
+    expect(lists.pendingCount).toBe(
+      wordBank.filter(
+        word => word.category === 'Daily' && word.id !== workWord!.id,
+      ).length,
+    );
+  });
 });

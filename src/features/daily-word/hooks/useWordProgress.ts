@@ -104,6 +104,30 @@ export function useWordProgress() {
     [updateProgress],
   );
 
+  const moveToPendingWithCategory = useCallback(
+    (wordId: string) => {
+      updateProgress(currentProgress => {
+        const word = getWordById(wordId);
+        const progressWithCategory =
+          word && !currentProgress.selectedCategories.includes(word.category)
+            ? setSelectedCategories(currentProgress, [
+                ...currentProgress.selectedCategories,
+                word.category,
+              ])
+            : currentProgress;
+        const progressWithStatus = moveWordToPending(
+          progressWithCategory,
+          wordId,
+        );
+
+        return currentProgress.todayWordId === wordId
+          ? selectNextTodayWord(progressWithStatus)
+          : ensureTodayWord(progressWithStatus);
+      });
+    },
+    [updateProgress],
+  );
+
   const updateApplicationSentences = useCallback(
     (wordId: string, sentences: string[]) => {
       updateProgress(currentProgress =>
@@ -166,6 +190,7 @@ export function useWordProgress() {
     isLoading,
     markAchieved,
     moveToPending,
+    moveToPendingWithCategory,
     needsCategorySelection,
     pendingCount: wordLists?.pendingCount ?? 0,
     selectedCategories,
