@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ClipboardStatic } from 'react-native';
 import {
+  Animated,
+  Easing,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
@@ -35,6 +37,8 @@ export function DailyWordScreen() {
   const [copyToastMessage, setCopyToastMessage] = useState<string | null>(null);
   const copyToastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const saveToastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const todayCardProgress = useRef(new Animated.Value(1)).current;
+  const isTodayCardTransitioningRef = useRef(false);
   const {
     achievedWordGroups,
     achievedWords,
@@ -74,6 +78,26 @@ export function DailyWordScreen() {
         selectedCategories.includes(option.category),
       ),
     [categoryOptions, selectedCategories],
+  );
+  const todayCardAnimatedStyle = useMemo(
+    () => ({
+      opacity: todayCardProgress,
+      transform: [
+        {
+          translateY: todayCardProgress.interpolate({
+            inputRange: [0, 1],
+            outputRange: [10, 0],
+          }),
+        },
+        {
+          scale: todayCardProgress.interpolate({
+            inputRange: [0, 1],
+            outputRange: [0.992, 1],
+          }),
+        },
+      ],
+    }),
+    [todayCardProgress],
   );
 
   useEffect(() => {
@@ -162,20 +186,65 @@ export function DailyWordScreen() {
     },
     [selectedCategories, showToast, updateSelectedCategories],
   );
+  const runTodayCardTransition = useCallback(
+    (action: () => void) => {
+      if (isTodayCardTransitioningRef.current) {
+        return;
+      }
+
+      isTodayCardTransitioningRef.current = true;
+
+      Animated.timing(todayCardProgress, {
+        duration: 115,
+        easing: Easing.out(Easing.quad),
+        toValue: 0,
+        useNativeDriver: true,
+      }).start(({ finished }) => {
+        if (!finished) {
+          todayCardProgress.setValue(1);
+          isTodayCardTransitioningRef.current = false;
+          return;
+        }
+
+        action();
+
+        requestAnimationFrame(() => {
+          Animated.timing(todayCardProgress, {
+            duration: 220,
+            easing: Easing.out(Easing.cubic),
+            toValue: 1,
+            useNativeDriver: true,
+          }).start(() => {
+            isTodayCardTransitioningRef.current = false;
+          });
+        });
+      });
+    },
+    [todayCardProgress],
+  );
   const handleTodaySecondaryPress = useCallback(() => {
     if (!todayWord) {
       return;
     }
 
-    moveToPending(todayWord.id);
-  }, [moveToPending, todayWord]);
+    runTodayCardTransition(() => {
+      moveToPending(todayWord.id);
+    });
+  }, [moveToPending, runTodayCardTransition, todayWord]);
   const handleTodayAchievedPress = useCallback(() => {
     if (!todayWord) {
       return;
     }
 
-    markAchieved(todayWord.id, todayApplicationSentences);
-  }, [markAchieved, todayApplicationSentences, todayWord]);
+    runTodayCardTransition(() => {
+      markAchieved(todayWord.id, todayApplicationSentences);
+    });
+  }, [
+    markAchieved,
+    runTodayCardTransition,
+    todayApplicationSentences,
+    todayWord,
+  ]);
   const handleReviewMoveToPending = useCallback(
     (word: DailyWord) => {
       const shouldRestoreCategory = !selectedCategories.includes(word.category);
@@ -244,16 +313,21 @@ export function DailyWordScreen() {
                   keyboardShouldPersistTaps="handled"
                   showsVerticalScrollIndicator={false}
                 >
-                  <DailyWordCard
-                    applicationSentences={todayApplicationSentences}
-                    onApplicationSentencesChange={sentences =>
-                      handleApplicationSentencesChange(todayWord.id, sentences)
-                    }
-                    onCopyText={handleCopyText}
-                    onSpeakText={handleSpeakText}
-                    todayDate={todayDate}
-                    word={todayWord}
-                  />
+                  <Animated.View style={todayCardAnimatedStyle}>
+                    <DailyWordCard
+                      applicationSentences={todayApplicationSentences}
+                      onApplicationSentencesChange={sentences =>
+                        handleApplicationSentencesChange(
+                          todayWord.id,
+                          sentences,
+                        )
+                      }
+                      onCopyText={handleCopyText}
+                      onSpeakText={handleSpeakText}
+                      todayDate={todayDate}
+                      word={todayWord}
+                    />
+                  </Animated.View>
                 </ScrollView>
               )
             ) : activeView === 'review' ? (

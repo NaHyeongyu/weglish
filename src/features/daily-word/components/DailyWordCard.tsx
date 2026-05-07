@@ -168,13 +168,6 @@ export function DailyWordCard({
                           {index + 1}
                         </AppText>
                       </View>
-                      <AppText
-                        color="textMuted"
-                        style={styles.characterCount}
-                        variant="caption"
-                      >
-                        {sentence.length} / {APPLICATION_SENTENCE_MAX_LENGTH}
-                      </AppText>
                     </View>
                     <TextInput
                       accessibilityLabel={`응용문장 만들기 ${index + 1}`}
@@ -614,7 +607,6 @@ const styles = StyleSheet.create({
   applicationSlotHeader: {
     alignItems: 'center',
     flexDirection: 'row',
-    justifyContent: 'space-between',
   },
   applicationSlotNumber: {
     alignItems: 'center',
@@ -673,10 +665,6 @@ const styles = StyleSheet.create({
     backgroundColor: colors.textMuted,
     height: 4,
     width: '100%',
-  },
-  characterCount: {
-    alignSelf: 'flex-end',
-    lineHeight: 18,
   },
   infoSection: {
     gap: spacing.xs,

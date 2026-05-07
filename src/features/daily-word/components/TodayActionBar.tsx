@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, View } from 'react-native';
+import { useCallback, useRef } from 'react';
+import { Animated, Easing, Pressable, StyleSheet, View } from 'react-native';
 
 import { colors } from '../../../shared/theme/colors';
 import { spacing } from '../../../shared/theme/spacing';
@@ -9,6 +10,16 @@ type TodayActionBarProps = {
   isAchieved: boolean;
   onMarkAchieved: () => void;
   onSecondaryPress: () => void;
+};
+
+type FloatingActionButtonProps = {
+  accessibilityLabel: string;
+  disabled?: boolean;
+  icon: string;
+  label: string;
+  onPress: () => void;
+  textColor: 'accentPressed' | 'textSecondary' | 'white';
+  variant: 'primary' | 'secondary';
 };
 
 export function TodayActionBar({
@@ -24,50 +35,142 @@ export function TodayActionBar({
       pointerEvents="box-none"
       style={[styles.todayActionBar, { bottom: bottomOffset }]}
     >
-      <Pressable
+      <FloatingActionButton
         accessibilityLabel="한번 더 볼래요"
-        accessibilityRole="button"
+        icon="↻"
+        label="한번 더"
         onPress={onSecondaryPress}
-        style={({ pressed }) => [
-          styles.floatingSecondaryAction,
-          pressed && styles.floatingActionPressed,
-        ]}
-      >
-        <AppText color="textSecondary" style={styles.floatingActionIcon}>
-          ↻
-        </AppText>
-        <AppText
-          color="textSecondary"
-          style={styles.floatingActionText}
-          variant="label"
-        >
-          한번 더
-        </AppText>
-      </Pressable>
-      <Pressable
+        textColor="textSecondary"
+        variant="secondary"
+      />
+      <FloatingActionButton
         accessibilityLabel="이해했어요"
-        accessibilityRole="button"
-        accessibilityState={{ disabled: isAchieved }}
         disabled={isAchieved}
+        icon="✓"
+        label="이해했어요"
         onPress={onMarkAchieved}
+        textColor={primaryTextColor}
+        variant="primary"
+      />
+    </View>
+  );
+}
+
+function FloatingActionButton({
+  accessibilityLabel,
+  disabled = false,
+  icon,
+  label,
+  onPress,
+  textColor,
+  variant,
+}: FloatingActionButtonProps) {
+  const scale = useRef(new Animated.Value(1)).current;
+  const pulseOpacity = useRef(new Animated.Value(0)).current;
+  const pulseScale = useRef(new Animated.Value(0.78)).current;
+  const isAnimatingRef = useRef(false);
+  const isPrimary = variant === 'primary';
+
+  const handlePress = useCallback(() => {
+    if (disabled || isAnimatingRef.current) {
+      return;
+    }
+
+    isAnimatingRef.current = true;
+    scale.setValue(1);
+    pulseOpacity.setValue(0);
+    pulseScale.setValue(0.94);
+
+    const pressBounce = Animated.sequence([
+      Animated.spring(scale, {
+        damping: 20,
+        mass: 0.55,
+        stiffness: 420,
+        toValue: 0.97,
+        useNativeDriver: true,
+      }),
+      Animated.spring(scale, {
+        damping: 18,
+        mass: 0.65,
+        stiffness: 360,
+        toValue: 1,
+        useNativeDriver: true,
+      }),
+    ]);
+    const pulse = Animated.sequence([
+      Animated.timing(pulseOpacity, {
+        duration: 24,
+        toValue: isPrimary ? 0.16 : 0,
+        useNativeDriver: true,
+      }),
+      Animated.parallel([
+        Animated.timing(pulseScale, {
+          duration: 180,
+          easing: Easing.out(Easing.quad),
+          toValue: 1.14,
+          useNativeDriver: true,
+        }),
+        Animated.timing(pulseOpacity, {
+          duration: 180,
+          easing: Easing.out(Easing.quad),
+          toValue: 0,
+          useNativeDriver: true,
+        }),
+      ]),
+    ]);
+
+    Animated.parallel(isPrimary ? [pressBounce, pulse] : [pressBounce]).start(
+      () => {
+        isAnimatingRef.current = false;
+      },
+    );
+    onPress();
+  }, [disabled, isPrimary, onPress, pulseOpacity, pulseScale, scale]);
+
+  return (
+    <Animated.View
+      style={[styles.floatingActionWrap, { transform: [{ scale }] }]}
+    >
+      {isPrimary ? (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            styles.floatingActionPulse,
+            {
+              opacity: pulseOpacity,
+              transform: [{ scale: pulseScale }],
+            },
+          ]}
+        />
+      ) : null}
+      <Pressable
+        accessibilityLabel={accessibilityLabel}
+        accessibilityRole="button"
+        accessibilityState={{ disabled }}
+        disabled={disabled}
+        onPress={handlePress}
         style={({ pressed }) => [
-          styles.floatingPrimaryAction,
-          isAchieved && styles.floatingPrimaryActionDone,
-          pressed && !isAchieved && styles.floatingActionPressed,
+          isPrimary
+            ? styles.floatingPrimaryAction
+            : styles.floatingSecondaryAction,
+          disabled && styles.floatingPrimaryActionDone,
+          pressed && !disabled && styles.floatingActionPressed,
         ]}
       >
-        <AppText color={primaryTextColor} style={styles.floatingActionIcon}>
-          ✓
+        <AppText color={textColor} style={styles.floatingActionIcon}>
+          {icon}
         </AppText>
         <AppText
-          color={primaryTextColor}
-          style={styles.floatingPrimaryText}
+          color={textColor}
+          style={
+            isPrimary ? styles.floatingPrimaryText : styles.floatingActionText
+          }
           variant="label"
         >
-          이해했어요
+          {label}
         </AppText>
       </Pressable>
-    </View>
+    </Animated.View>
   );
 }
 
@@ -82,13 +185,25 @@ const styles = StyleSheet.create({
     right: 0,
     zIndex: 8,
   },
+  floatingActionPulse: {
+    backgroundColor: colors.accent,
+    borderRadius: 999,
+    bottom: -2,
+    left: -2,
+    position: 'absolute',
+    right: -2,
+    top: -2,
+  },
+  floatingActionWrap: {
+    position: 'relative',
+  },
   floatingActionIcon: {
     fontSize: 17,
     fontWeight: '800',
     lineHeight: 20,
   },
   floatingActionPressed: {
-    opacity: 0.76,
+    opacity: 0.9,
   },
   floatingActionText: {
     fontSize: 14,
